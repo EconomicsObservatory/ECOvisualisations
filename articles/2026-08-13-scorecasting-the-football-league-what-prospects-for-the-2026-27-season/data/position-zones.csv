@@ -1,0 +1,73 @@
+league,league_code,position,band,band_order
+Championship,ch,1,Automatic promotion,0
+Championship,ch,2,Automatic promotion,0
+Championship,ch,3,Playoffs,1
+Championship,ch,4,Playoffs,1
+Championship,ch,5,Playoffs,1
+Championship,ch,6,Playoffs,1
+Championship,ch,7,Playoff eliminators,2
+Championship,ch,8,Playoff eliminators,2
+Championship,ch,9,Mid-table,3
+Championship,ch,10,Mid-table,3
+Championship,ch,11,Mid-table,3
+Championship,ch,12,Mid-table,3
+Championship,ch,13,Mid-table,3
+Championship,ch,14,Mid-table,3
+Championship,ch,15,Mid-table,3
+Championship,ch,16,Mid-table,3
+Championship,ch,17,Mid-table,3
+Championship,ch,18,Mid-table,3
+Championship,ch,19,Mid-table,3
+Championship,ch,20,Mid-table,3
+Championship,ch,21,Mid-table,3
+Championship,ch,22,Relegation,4
+Championship,ch,23,Relegation,4
+Championship,ch,24,Relegation,4
+League One,l1,1,Automatic promotion,0
+League One,l1,2,Automatic promotion,0
+League One,l1,3,Playoffs,1
+League One,l1,4,Playoffs,1
+League One,l1,5,Playoffs,1
+League One,l1,6,Playoffs,1
+League One,l1,7,Mid-table,3
+League One,l1,8,Mid-table,3
+League One,l1,9,Mid-table,3
+League One,l1,10,Mid-table,3
+League One,l1,11,Mid-table,3
+League One,l1,12,Mid-table,3
+League One,l1,13,Mid-table,3
+League One,l1,14,Mid-table,3
+League One,l1,15,Mid-table,3
+League One,l1,16,Mid-table,3
+League One,l1,17,Mid-table,3
+League One,l1,18,Mid-table,3
+League One,l1,19,Mid-table,3
+League One,l1,20,Mid-table,3
+League One,l1,21,Relegation,4
+League One,l1,22,Relegation,4
+League One,l1,23,Relegation,4
+League One,l1,24,Relegation,4
+League Two,l2,1,Automatic promotion,0
+League Two,l2,2,Automatic promotion,0
+League Two,l2,3,Automatic promotion,0
+League Two,l2,4,Playoffs,1
+League Two,l2,5,Playoffs,1
+League Two,l2,6,Playoffs,1
+League Two,l2,7,Playoffs,1
+League Two,l2,8,Mid-table,3
+League Two,l2,9,Mid-table,3
+League Two,l2,10,Mid-table,3
+League Two,l2,11,Mid-table,3
+League Two,l2,12,Mid-table,3
+League Two,l2,13,Mid-table,3
+League Two,l2,14,Mid-table,3
+League Two,l2,15,Mid-table,3
+League Two,l2,16,Mid-table,3
+League Two,l2,17,Mid-table,3
+League Two,l2,18,Mid-table,3
+League Two,l2,19,Mid-table,3
+League Two,l2,20,Mid-table,3
+League Two,l2,21,Mid-table,3
+League Two,l2,22,Mid-table,3
+League Two,l2,23,Relegation,4
+League Two,l2,24,Relegation,4

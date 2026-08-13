@@ -1,0 +1,1729 @@
+league,league_code,team,position,probability,expected_position
+Championship,ch,Birmingham City,1,7e-05,14.90178
+Championship,ch,Birmingham City,2,0.00089,14.90178
+Championship,ch,Birmingham City,3,0.00341,14.90178
+Championship,ch,Birmingham City,4,0.00931,14.90178
+Championship,ch,Birmingham City,5,0.01595,14.90178
+Championship,ch,Birmingham City,6,0.02411,14.90178
+Championship,ch,Birmingham City,7,0.03113,14.90178
+Championship,ch,Birmingham City,8,0.03874,14.90178
+Championship,ch,Birmingham City,9,0.04483,14.90178
+Championship,ch,Birmingham City,10,0.04868,14.90178
+Championship,ch,Birmingham City,11,0.05489,14.90178
+Championship,ch,Birmingham City,12,0.05694,14.90178
+Championship,ch,Birmingham City,13,0.06045,14.90178
+Championship,ch,Birmingham City,14,0.06426,14.90178
+Championship,ch,Birmingham City,15,0.06869,14.90178
+Championship,ch,Birmingham City,16,0.06632,14.90178
+Championship,ch,Birmingham City,17,0.0667,14.90178
+Championship,ch,Birmingham City,18,0.06664,14.90178
+Championship,ch,Birmingham City,19,0.06362,14.90178
+Championship,ch,Birmingham City,20,0.06165,14.90178
+Championship,ch,Birmingham City,21,0.05505,14.90178
+Championship,ch,Birmingham City,22,0.04806,14.90178
+Championship,ch,Birmingham City,23,0.03329,14.90178
+Championship,ch,Birmingham City,24,0.01632,14.90178
+Championship,ch,Blackburn Rovers,1,0.00035,12.54033
+Championship,ch,Blackburn Rovers,2,0.00334,12.54033
+Championship,ch,Blackburn Rovers,3,0.01125,12.54033
+Championship,ch,Blackburn Rovers,4,0.02374,12.54033
+Championship,ch,Blackburn Rovers,5,0.03778,12.54033
+Championship,ch,Blackburn Rovers,6,0.04951,12.54033
+Championship,ch,Blackburn Rovers,7,0.05708,12.54033
+Championship,ch,Blackburn Rovers,8,0.06393,12.54033
+Championship,ch,Blackburn Rovers,9,0.0652,12.54033
+Championship,ch,Blackburn Rovers,10,0.06975,12.54033
+Championship,ch,Blackburn Rovers,11,0.06762,12.54033
+Championship,ch,Blackburn Rovers,12,0.06679,12.54033
+Championship,ch,Blackburn Rovers,13,0.06451,12.54033
+Championship,ch,Blackburn Rovers,14,0.06202,12.54033
+Championship,ch,Blackburn Rovers,15,0.05957,12.54033
+Championship,ch,Blackburn Rovers,16,0.05492,12.54033
+Championship,ch,Blackburn Rovers,17,0.05066,12.54033
+Championship,ch,Blackburn Rovers,18,0.04724,12.54033
+Championship,ch,Blackburn Rovers,19,0.04087,12.54033
+Championship,ch,Blackburn Rovers,20,0.0346,12.54033
+Championship,ch,Blackburn Rovers,21,0.02936,12.54033
+Championship,ch,Blackburn Rovers,22,0.02115,12.54033
+Championship,ch,Blackburn Rovers,23,0.01332,12.54033
+Championship,ch,Blackburn Rovers,24,0.00544,12.54033
+Championship,ch,Bolton Wanderers,1,0.0,22.357409999999998
+Championship,ch,Bolton Wanderers,2,2e-05,22.357409999999998
+Championship,ch,Bolton Wanderers,3,0.0,22.357409999999998
+Championship,ch,Bolton Wanderers,4,0.0,22.357409999999998
+Championship,ch,Bolton Wanderers,5,7e-05,22.357409999999998
+Championship,ch,Bolton Wanderers,6,0.0001,22.357409999999998
+Championship,ch,Bolton Wanderers,7,0.00028,22.357409999999998
+Championship,ch,Bolton Wanderers,8,0.00049,22.357409999999998
+Championship,ch,Bolton Wanderers,9,0.00091,22.357409999999998
+Championship,ch,Bolton Wanderers,10,0.00145,22.357409999999998
+Championship,ch,Bolton Wanderers,11,0.00204,22.357409999999998
+Championship,ch,Bolton Wanderers,12,0.003,22.357409999999998
+Championship,ch,Bolton Wanderers,13,0.00402,22.357409999999998
+Championship,ch,Bolton Wanderers,14,0.00572,22.357409999999998
+Championship,ch,Bolton Wanderers,15,0.00809,22.357409999999998
+Championship,ch,Bolton Wanderers,16,0.01238,22.357409999999998
+Championship,ch,Bolton Wanderers,17,0.01599,22.357409999999998
+Championship,ch,Bolton Wanderers,18,0.02244,22.357409999999998
+Championship,ch,Bolton Wanderers,19,0.03268,22.357409999999998
+Championship,ch,Bolton Wanderers,20,0.04771,22.357409999999998
+Championship,ch,Bolton Wanderers,21,0.0705,22.357409999999998
+Championship,ch,Bolton Wanderers,22,0.11509,22.357409999999998
+Championship,ch,Bolton Wanderers,23,0.21419,22.357409999999998
+Championship,ch,Bolton Wanderers,24,0.44283,22.357409999999998
+Championship,ch,Bristol City,1,0.00028,12.910530000000001
+Championship,ch,Bristol City,2,0.00302,12.910530000000001
+Championship,ch,Bristol City,3,0.00943,12.910530000000001
+Championship,ch,Bristol City,4,0.0215,12.910530000000001
+Championship,ch,Bristol City,5,0.0334,12.910530000000001
+Championship,ch,Bristol City,6,0.04399,12.910530000000001
+Championship,ch,Bristol City,7,0.05375,12.910530000000001
+Championship,ch,Bristol City,8,0.05907,12.910530000000001
+Championship,ch,Bristol City,9,0.06349,12.910530000000001
+Championship,ch,Bristol City,10,0.06537,12.910530000000001
+Championship,ch,Bristol City,11,0.06708,12.910530000000001
+Championship,ch,Bristol City,12,0.06639,12.910530000000001
+Championship,ch,Bristol City,13,0.06567,12.910530000000001
+Championship,ch,Bristol City,14,0.062,12.910530000000001
+Championship,ch,Bristol City,15,0.06073,12.910530000000001
+Championship,ch,Bristol City,16,0.05759,12.910530000000001
+Championship,ch,Bristol City,17,0.05298,12.910530000000001
+Championship,ch,Bristol City,18,0.04989,12.910530000000001
+Championship,ch,Bristol City,19,0.04581,12.910530000000001
+Championship,ch,Bristol City,20,0.03849,12.910530000000001
+Championship,ch,Bristol City,21,0.03295,12.910530000000001
+Championship,ch,Bristol City,22,0.02493,12.910530000000001
+Championship,ch,Bristol City,23,0.01544,12.910530000000001
+Championship,ch,Bristol City,24,0.00675,12.910530000000001
+Championship,ch,Burnley,1,0.10567,3.5653200000000003
+Championship,ch,Burnley,2,0.24643,3.5653200000000003
+Championship,ch,Burnley,3,0.26249,3.5653200000000003
+Championship,ch,Burnley,4,0.15265,3.5653200000000003
+Championship,ch,Burnley,5,0.0889,3.5653200000000003
+Championship,ch,Burnley,6,0.05227,3.5653200000000003
+Championship,ch,Burnley,7,0.03253,3.5653200000000003
+Championship,ch,Burnley,8,0.02093,3.5653200000000003
+Championship,ch,Burnley,9,0.01317,3.5653200000000003
+Championship,ch,Burnley,10,0.00839,3.5653200000000003
+Championship,ch,Burnley,11,0.00543,3.5653200000000003
+Championship,ch,Burnley,12,0.00381,3.5653200000000003
+Championship,ch,Burnley,13,0.0024,3.5653200000000003
+Championship,ch,Burnley,14,0.00185,3.5653200000000003
+Championship,ch,Burnley,15,0.00135,3.5653200000000003
+Championship,ch,Burnley,16,0.00064,3.5653200000000003
+Championship,ch,Burnley,17,0.00043,3.5653200000000003
+Championship,ch,Burnley,18,0.00027,3.5653200000000003
+Championship,ch,Burnley,19,0.00018,3.5653200000000003
+Championship,ch,Burnley,20,0.0001,3.5653200000000003
+Championship,ch,Burnley,21,5e-05,3.5653200000000003
+Championship,ch,Burnley,22,4e-05,3.5653200000000003
+Championship,ch,Burnley,23,2e-05,3.5653200000000003
+Championship,ch,Burnley,24,0.0,3.5653200000000003
+Championship,ch,Cardiff City,1,0.00099,11.20724
+Championship,ch,Cardiff City,2,0.00736,11.20724
+Championship,ch,Cardiff City,3,0.01961,11.20724
+Championship,ch,Cardiff City,4,0.03884,11.20724
+Championship,ch,Cardiff City,5,0.05635,11.20724
+Championship,ch,Cardiff City,6,0.06769,11.20724
+Championship,ch,Cardiff City,7,0.07463,11.20724
+Championship,ch,Cardiff City,8,0.07504,11.20724
+Championship,ch,Cardiff City,9,0.07495,11.20724
+Championship,ch,Cardiff City,10,0.07428,11.20724
+Championship,ch,Cardiff City,11,0.07003,11.20724
+Championship,ch,Cardiff City,12,0.06517,11.20724
+Championship,ch,Cardiff City,13,0.05903,11.20724
+Championship,ch,Cardiff City,14,0.05541,11.20724
+Championship,ch,Cardiff City,15,0.04854,11.20724
+Championship,ch,Cardiff City,16,0.04394,11.20724
+Championship,ch,Cardiff City,17,0.04015,11.20724
+Championship,ch,Cardiff City,18,0.03449,11.20724
+Championship,ch,Cardiff City,19,0.0281,11.20724
+Championship,ch,Cardiff City,20,0.02362,11.20724
+Championship,ch,Cardiff City,21,0.01876,11.20724
+Championship,ch,Cardiff City,22,0.01305,11.20724
+Championship,ch,Cardiff City,23,0.00728,11.20724
+Championship,ch,Cardiff City,24,0.00269,11.20724
+Championship,ch,Charlton Athletic,1,2e-05,17.13821
+Championship,ch,Charlton Athletic,2,0.00019,17.13821
+Championship,ch,Charlton Athletic,3,0.00106,17.13821
+Championship,ch,Charlton Athletic,4,0.00315,17.13821
+Championship,ch,Charlton Athletic,5,0.00635,17.13821
+Championship,ch,Charlton Athletic,6,0.00953,17.13821
+Championship,ch,Charlton Athletic,7,0.0146,17.13821
+Championship,ch,Charlton Athletic,8,0.01891,17.13821
+Championship,ch,Charlton Athletic,9,0.02419,17.13821
+Championship,ch,Charlton Athletic,10,0.02933,17.13821
+Championship,ch,Charlton Athletic,11,0.03402,17.13821
+Championship,ch,Charlton Athletic,12,0.04055,17.13821
+Championship,ch,Charlton Athletic,13,0.04545,17.13821
+Championship,ch,Charlton Athletic,14,0.05167,17.13821
+Championship,ch,Charlton Athletic,15,0.05712,17.13821
+Championship,ch,Charlton Athletic,16,0.063,17.13821
+Championship,ch,Charlton Athletic,17,0.06855,17.13821
+Championship,ch,Charlton Athletic,18,0.07591,17.13821
+Championship,ch,Charlton Athletic,19,0.08123,17.13821
+Championship,ch,Charlton Athletic,20,0.08545,17.13821
+Championship,ch,Charlton Athletic,21,0.08746,17.13821
+Championship,ch,Charlton Athletic,22,0.08681,17.13821
+Championship,ch,Charlton Athletic,23,0.07262,17.13821
+Championship,ch,Charlton Athletic,24,0.04283,17.13821
+Championship,ch,Derby County,1,4e-05,16.69123
+Championship,ch,Derby County,2,0.0003,16.69123
+Championship,ch,Derby County,3,0.00123,16.69123
+Championship,ch,Derby County,4,0.00343,16.69123
+Championship,ch,Derby County,5,0.00671,16.69123
+Championship,ch,Derby County,6,0.01097,16.69123
+Championship,ch,Derby County,7,0.01578,16.69123
+Championship,ch,Derby County,8,0.02252,16.69123
+Championship,ch,Derby County,9,0.02808,16.69123
+Championship,ch,Derby County,10,0.03354,16.69123
+Championship,ch,Derby County,11,0.03898,16.69123
+Championship,ch,Derby County,12,0.04356,16.69123
+Championship,ch,Derby County,13,0.05055,16.69123
+Championship,ch,Derby County,14,0.05504,16.69123
+Championship,ch,Derby County,15,0.06139,16.69123
+Championship,ch,Derby County,16,0.06687,16.69123
+Championship,ch,Derby County,17,0.07096,16.69123
+Championship,ch,Derby County,18,0.07554,16.69123
+Championship,ch,Derby County,19,0.08008,16.69123
+Championship,ch,Derby County,20,0.08179,16.69123
+Championship,ch,Derby County,21,0.08144,16.69123
+Championship,ch,Derby County,22,0.07805,16.69123
+Championship,ch,Derby County,23,0.06121,16.69123
+Championship,ch,Derby County,24,0.03194,16.69123
+Championship,ch,Lincoln City,1,0.0,21.33918
+Championship,ch,Lincoln City,2,1e-05,21.33918
+Championship,ch,Lincoln City,3,3e-05,21.33918
+Championship,ch,Lincoln City,4,0.00014,21.33918
+Championship,ch,Lincoln City,5,0.00044,21.33918
+Championship,ch,Lincoln City,6,0.00051,21.33918
+Championship,ch,Lincoln City,7,0.00109,21.33918
+Championship,ch,Lincoln City,8,0.0016,21.33918
+Championship,ch,Lincoln City,9,0.00247,21.33918
+Championship,ch,Lincoln City,10,0.00368,21.33918
+Championship,ch,Lincoln City,11,0.00559,21.33918
+Championship,ch,Lincoln City,12,0.0073,21.33918
+Championship,ch,Lincoln City,13,0.00993,21.33918
+Championship,ch,Lincoln City,14,0.01285,21.33918
+Championship,ch,Lincoln City,15,0.01775,21.33918
+Championship,ch,Lincoln City,16,0.02265,21.33918
+Championship,ch,Lincoln City,17,0.0308,21.33918
+Championship,ch,Lincoln City,18,0.03817,21.33918
+Championship,ch,Lincoln City,19,0.05051,21.33918
+Championship,ch,Lincoln City,20,0.06844,21.33918
+Championship,ch,Lincoln City,21,0.0972,21.33918
+Championship,ch,Lincoln City,22,0.1401,21.33918
+Championship,ch,Lincoln City,23,0.22525,21.33918
+Championship,ch,Lincoln City,24,0.26349,21.33918
+Championship,ch,Middlesbrough,1,0.00415,8.68435
+Championship,ch,Middlesbrough,2,0.02192,8.68435
+Championship,ch,Middlesbrough,3,0.05284,8.68435
+Championship,ch,Middlesbrough,4,0.08882,8.68435
+Championship,ch,Middlesbrough,5,0.10593,8.68435
+Championship,ch,Middlesbrough,6,0.1038,8.68435
+Championship,ch,Middlesbrough,7,0.09671,8.68435
+Championship,ch,Middlesbrough,8,0.08559,8.68435
+Championship,ch,Middlesbrough,9,0.07571,8.68435
+Championship,ch,Middlesbrough,10,0.06546,8.68435
+Championship,ch,Middlesbrough,11,0.05629,8.68435
+Championship,ch,Middlesbrough,12,0.04885,8.68435
+Championship,ch,Middlesbrough,13,0.04187,8.68435
+Championship,ch,Middlesbrough,14,0.03472,8.68435
+Championship,ch,Middlesbrough,15,0.02811,8.68435
+Championship,ch,Middlesbrough,16,0.02295,8.68435
+Championship,ch,Middlesbrough,17,0.01854,8.68435
+Championship,ch,Middlesbrough,18,0.01574,8.68435
+Championship,ch,Middlesbrough,19,0.01165,8.68435
+Championship,ch,Middlesbrough,20,0.0086,8.68435
+Championship,ch,Middlesbrough,21,0.00568,8.68435
+Championship,ch,Middlesbrough,22,0.00355,8.68435
+Championship,ch,Middlesbrough,23,0.00191,8.68435
+Championship,ch,Middlesbrough,24,0.00061,8.68435
+Championship,ch,Millwall,1,0.00125,10.77546
+Championship,ch,Millwall,2,0.00734,10.77546
+Championship,ch,Millwall,3,0.02198,10.77546
+Championship,ch,Millwall,4,0.04404,10.77546
+Championship,ch,Millwall,5,0.06215,10.77546
+Championship,ch,Millwall,6,0.0742,10.77546
+Championship,ch,Millwall,7,0.07871,10.77546
+Championship,ch,Millwall,8,0.08192,10.77546
+Championship,ch,Millwall,9,0.07922,10.77546
+Championship,ch,Millwall,10,0.0761,10.77546
+Championship,ch,Millwall,11,0.06986,10.77546
+Championship,ch,Millwall,12,0.06368,10.77546
+Championship,ch,Millwall,13,0.05737,10.77546
+Championship,ch,Millwall,14,0.05295,10.77546
+Championship,ch,Millwall,15,0.0465,10.77546
+Championship,ch,Millwall,16,0.03997,10.77546
+Championship,ch,Millwall,17,0.03548,10.77546
+Championship,ch,Millwall,18,0.03033,10.77546
+Championship,ch,Millwall,19,0.02409,10.77546
+Championship,ch,Millwall,20,0.02011,10.77546
+Championship,ch,Millwall,21,0.01473,10.77546
+Championship,ch,Millwall,22,0.01029,10.77546
+Championship,ch,Millwall,23,0.00582,10.77546
+Championship,ch,Millwall,24,0.00191,10.77546
+Championship,ch,Norwich City,1,0.00011,14.07957
+Championship,ch,Norwich City,2,0.00155,14.07957
+Championship,ch,Norwich City,3,0.00577,14.07957
+Championship,ch,Norwich City,4,0.0141,14.07957
+Championship,ch,Norwich City,5,0.02281,14.07957
+Championship,ch,Norwich City,6,0.03246,14.07957
+Championship,ch,Norwich City,7,0.03907,14.07957
+Championship,ch,Norwich City,8,0.04612,14.07957
+Championship,ch,Norwich City,9,0.05265,14.07957
+Championship,ch,Norwich City,10,0.05629,14.07957
+Championship,ch,Norwich City,11,0.06018,14.07957
+Championship,ch,Norwich City,12,0.06266,14.07957
+Championship,ch,Norwich City,13,0.06403,14.07957
+Championship,ch,Norwich City,14,0.06408,14.07957
+Championship,ch,Norwich City,15,0.06398,14.07957
+Championship,ch,Norwich City,16,0.06442,14.07957
+Championship,ch,Norwich City,17,0.0614,14.07957
+Championship,ch,Norwich City,18,0.05956,14.07957
+Championship,ch,Norwich City,19,0.05637,14.07957
+Championship,ch,Norwich City,20,0.05156,14.07957
+Championship,ch,Norwich City,21,0.04521,14.07957
+Championship,ch,Norwich City,22,0.03769,14.07957
+Championship,ch,Norwich City,23,0.02621,14.07957
+Championship,ch,Norwich City,24,0.01172,14.07957
+Championship,ch,Portsmouth,1,5e-05,15.843960000000001
+Championship,ch,Portsmouth,2,0.00054,15.843960000000001
+Championship,ch,Portsmouth,3,0.00235,15.843960000000001
+Championship,ch,Portsmouth,4,0.00592,15.843960000000001
+Championship,ch,Portsmouth,5,0.01113,15.843960000000001
+Championship,ch,Portsmouth,6,0.01713,15.843960000000001
+Championship,ch,Portsmouth,7,0.02357,15.843960000000001
+Championship,ch,Portsmouth,8,0.03004,15.843960000000001
+Championship,ch,Portsmouth,9,0.03419,15.843960000000001
+Championship,ch,Portsmouth,10,0.04061,15.843960000000001
+Championship,ch,Portsmouth,11,0.04804,15.843960000000001
+Championship,ch,Portsmouth,12,0.05082,15.843960000000001
+Championship,ch,Portsmouth,13,0.05549,15.843960000000001
+Championship,ch,Portsmouth,14,0.05924,15.843960000000001
+Championship,ch,Portsmouth,15,0.06423,15.843960000000001
+Championship,ch,Portsmouth,16,0.06684,15.843960000000001
+Championship,ch,Portsmouth,17,0.06994,15.843960000000001
+Championship,ch,Portsmouth,18,0.07037,15.843960000000001
+Championship,ch,Portsmouth,19,0.07198,15.843960000000001
+Championship,ch,Portsmouth,20,0.07152,15.843960000000001
+Championship,ch,Portsmouth,21,0.07093,15.843960000000001
+Championship,ch,Portsmouth,22,0.06223,15.843960000000001
+Championship,ch,Portsmouth,23,0.04776,15.843960000000001
+Championship,ch,Portsmouth,24,0.02508,15.843960000000001
+Championship,ch,Preston North End,1,0.00014,15.322499999999998
+Championship,ch,Preston North End,2,0.00072,15.322499999999998
+Championship,ch,Preston North End,3,0.00296,15.322499999999998
+Championship,ch,Preston North End,4,0.00795,15.322499999999998
+Championship,ch,Preston North End,5,0.01384,15.322499999999998
+Championship,ch,Preston North End,6,0.02013,15.322499999999998
+Championship,ch,Preston North End,7,0.02779,15.322499999999998
+Championship,ch,Preston North End,8,0.03477,15.322499999999998
+Championship,ch,Preston North End,9,0.04047,15.322499999999998
+Championship,ch,Preston North End,10,0.04502,15.322499999999998
+Championship,ch,Preston North End,11,0.05056,15.322499999999998
+Championship,ch,Preston North End,12,0.05529,15.322499999999998
+Championship,ch,Preston North End,13,0.0588,15.322499999999998
+Championship,ch,Preston North End,14,0.062,15.322499999999998
+Championship,ch,Preston North End,15,0.06573,15.322499999999998
+Championship,ch,Preston North End,16,0.06702,15.322499999999998
+Championship,ch,Preston North End,17,0.06812,15.322499999999998
+Championship,ch,Preston North End,18,0.06962,15.322499999999998
+Championship,ch,Preston North End,19,0.0672,15.322499999999998
+Championship,ch,Preston North End,20,0.06666,15.322499999999998
+Championship,ch,Preston North End,21,0.06184,15.322499999999998
+Championship,ch,Preston North End,22,0.05396,15.322499999999998
+Championship,ch,Preston North End,23,0.03997,15.322499999999998
+Championship,ch,Preston North End,24,0.01944,15.322499999999998
+Championship,ch,Queens Park Rangers,1,3e-05,17.06799
+Championship,ch,Queens Park Rangers,2,0.00025,17.06799
+Championship,ch,Queens Park Rangers,3,0.00108,17.06799
+Championship,ch,Queens Park Rangers,4,0.00339,17.06799
+Championship,ch,Queens Park Rangers,5,0.00617,17.06799
+Championship,ch,Queens Park Rangers,6,0.01051,17.06799
+Championship,ch,Queens Park Rangers,7,0.01509,17.06799
+Championship,ch,Queens Park Rangers,8,0.01948,17.06799
+Championship,ch,Queens Park Rangers,9,0.02569,17.06799
+Championship,ch,Queens Park Rangers,10,0.03053,17.06799
+Championship,ch,Queens Park Rangers,11,0.03391,17.06799
+Championship,ch,Queens Park Rangers,12,0.04126,17.06799
+Championship,ch,Queens Park Rangers,13,0.04716,17.06799
+Championship,ch,Queens Park Rangers,14,0.05167,17.06799
+Championship,ch,Queens Park Rangers,15,0.05701,17.06799
+Championship,ch,Queens Park Rangers,16,0.06281,17.06799
+Championship,ch,Queens Park Rangers,17,0.0687,17.06799
+Championship,ch,Queens Park Rangers,18,0.07204,17.06799
+Championship,ch,Queens Park Rangers,19,0.07933,17.06799
+Championship,ch,Queens Park Rangers,20,0.08596,17.06799
+Championship,ch,Queens Park Rangers,21,0.08732,17.06799
+Championship,ch,Queens Park Rangers,22,0.08672,17.06799
+Championship,ch,Queens Park Rangers,23,0.07194,17.06799
+Championship,ch,Queens Park Rangers,24,0.04195,17.06799
+Championship,ch,Sheffield United,1,0.00302,9.08803
+Championship,ch,Sheffield United,2,0.01746,9.08803
+Championship,ch,Sheffield United,3,0.04397,9.08803
+Championship,ch,Sheffield United,4,0.07736,9.08803
+Championship,ch,Sheffield United,5,0.09318,9.08803
+Championship,ch,Sheffield United,6,0.10244,9.08803
+Championship,ch,Sheffield United,7,0.09619,9.08803
+Championship,ch,Sheffield United,8,0.08792,9.08803
+Championship,ch,Sheffield United,9,0.0793,9.08803
+Championship,ch,Sheffield United,10,0.06786,9.08803
+Championship,ch,Sheffield United,11,0.06138,9.08803
+Championship,ch,Sheffield United,12,0.0526,9.08803
+Championship,ch,Sheffield United,13,0.04512,9.08803
+Championship,ch,Sheffield United,14,0.03816,9.08803
+Championship,ch,Sheffield United,15,0.03096,9.08803
+Championship,ch,Sheffield United,16,0.02644,9.08803
+Championship,ch,Sheffield United,17,0.02213,9.08803
+Championship,ch,Sheffield United,18,0.01713,9.08803
+Championship,ch,Sheffield United,19,0.01293,9.08803
+Championship,ch,Sheffield United,20,0.00996,9.08803
+Championship,ch,Sheffield United,21,0.00727,9.08803
+Championship,ch,Sheffield United,22,0.00435,9.08803
+Championship,ch,Sheffield United,23,0.00208,9.08803
+Championship,ch,Sheffield United,24,0.00079,9.08803
+Championship,ch,Southampton,1,0.02285,5.81372
+Championship,ch,Southampton,2,0.08437,5.81372
+Championship,ch,Southampton,3,0.14681,5.81372
+Championship,ch,Southampton,4,0.17906,5.81372
+Championship,ch,Southampton,5,0.14358,5.81372
+Championship,ch,Southampton,6,0.10456,5.81372
+Championship,ch,Southampton,7,0.08033,5.81372
+Championship,ch,Southampton,8,0.05943,5.81372
+Championship,ch,Southampton,9,0.04545,5.81372
+Championship,ch,Southampton,10,0.03435,5.81372
+Championship,ch,Southampton,11,0.02679,5.81372
+Championship,ch,Southampton,12,0.01933,5.81372
+Championship,ch,Southampton,13,0.01479,5.81372
+Championship,ch,Southampton,14,0.01189,5.81372
+Championship,ch,Southampton,15,0.00826,5.81372
+Championship,ch,Southampton,16,0.00586,5.81372
+Championship,ch,Southampton,17,0.00438,5.81372
+Championship,ch,Southampton,18,0.00294,5.81372
+Championship,ch,Southampton,19,0.0022,5.81372
+Championship,ch,Southampton,20,0.00137,5.81372
+Championship,ch,Southampton,21,0.00073,5.81372
+Championship,ch,Southampton,22,0.00049,5.81372
+Championship,ch,Southampton,23,0.00015,5.81372
+Championship,ch,Southampton,24,3e-05,5.81372
+Championship,ch,Stoke City,1,0.0,17.40965
+Championship,ch,Stoke City,2,0.00017,17.40965
+Championship,ch,Stoke City,3,0.00069,17.40965
+Championship,ch,Stoke City,4,0.00243,17.40965
+Championship,ch,Stoke City,5,0.00489,17.40965
+Championship,ch,Stoke City,6,0.00879,17.40965
+Championship,ch,Stoke City,7,0.01328,17.40965
+Championship,ch,Stoke City,8,0.01683,17.40965
+Championship,ch,Stoke City,9,0.02274,17.40965
+Championship,ch,Stoke City,10,0.02679,17.40965
+Championship,ch,Stoke City,11,0.03245,17.40965
+Championship,ch,Stoke City,12,0.03703,17.40965
+Championship,ch,Stoke City,13,0.04307,17.40965
+Championship,ch,Stoke City,14,0.05007,17.40965
+Championship,ch,Stoke City,15,0.05594,17.40965
+Championship,ch,Stoke City,16,0.06158,17.40965
+Championship,ch,Stoke City,17,0.06835,17.40965
+Championship,ch,Stoke City,18,0.07417,17.40965
+Championship,ch,Stoke City,19,0.08121,17.40965
+Championship,ch,Stoke City,20,0.08688,17.40965
+Championship,ch,Stoke City,21,0.09317,17.40965
+Championship,ch,Stoke City,22,0.09487,17.40965
+Championship,ch,Stoke City,23,0.07812,17.40965
+Championship,ch,Stoke City,24,0.04648,17.40965
+Championship,ch,Swansea City,1,8e-05,15.02056
+Championship,ch,Swansea City,2,0.00094,15.02056
+Championship,ch,Swansea City,3,0.00362,15.02056
+Championship,ch,Swansea City,4,0.0087,15.02056
+Championship,ch,Swansea City,5,0.01572,15.02056
+Championship,ch,Swansea City,6,0.02311,15.02056
+Championship,ch,Swansea City,7,0.02962,15.02056
+Championship,ch,Swansea City,8,0.03731,15.02056
+Championship,ch,Swansea City,9,0.04186,15.02056
+Championship,ch,Swansea City,10,0.04825,15.02056
+Championship,ch,Swansea City,11,0.05382,15.02056
+Championship,ch,Swansea City,12,0.0588,15.02056
+Championship,ch,Swansea City,13,0.06124,15.02056
+Championship,ch,Swansea City,14,0.0632,15.02056
+Championship,ch,Swansea City,15,0.06483,15.02056
+Championship,ch,Swansea City,16,0.06794,15.02056
+Championship,ch,Swansea City,17,0.06677,15.02056
+Championship,ch,Swansea City,18,0.06641,15.02056
+Championship,ch,Swansea City,19,0.06639,15.02056
+Championship,ch,Swansea City,20,0.06206,15.02056
+Championship,ch,Swansea City,21,0.05636,15.02056
+Championship,ch,Swansea City,22,0.0495,15.02056
+Championship,ch,Swansea City,23,0.03633,15.02056
+Championship,ch,Swansea City,24,0.01714,15.02056
+Championship,ch,Watford,1,0.00012,15.206299999999999
+Championship,ch,Watford,2,0.00077,15.206299999999999
+Championship,ch,Watford,3,0.00321,15.206299999999999
+Championship,ch,Watford,4,0.0075,15.206299999999999
+Championship,ch,Watford,5,0.01432,15.206299999999999
+Championship,ch,Watford,6,0.02161,15.206299999999999
+Championship,ch,Watford,7,0.02924,15.206299999999999
+Championship,ch,Watford,8,0.03485,15.206299999999999
+Championship,ch,Watford,9,0.04194,15.206299999999999
+Championship,ch,Watford,10,0.04731,15.206299999999999
+Championship,ch,Watford,11,0.05074,15.206299999999999
+Championship,ch,Watford,12,0.056,15.206299999999999
+Championship,ch,Watford,13,0.06058,15.206299999999999
+Championship,ch,Watford,14,0.06369,15.206299999999999
+Championship,ch,Watford,15,0.06404,15.206299999999999
+Championship,ch,Watford,16,0.06722,15.206299999999999
+Championship,ch,Watford,17,0.06839,15.206299999999999
+Championship,ch,Watford,18,0.06738,15.206299999999999
+Championship,ch,Watford,19,0.06717,15.206299999999999
+Championship,ch,Watford,20,0.06419,15.206299999999999
+Championship,ch,Watford,21,0.0608,15.206299999999999
+Championship,ch,Watford,22,0.05245,15.206299999999999
+Championship,ch,Watford,23,0.03747,15.206299999999999
+Championship,ch,Watford,24,0.01901,15.206299999999999
+Championship,ch,West Bromwich Albion,1,0.00073,11.66646
+Championship,ch,West Bromwich Albion,2,0.00526,11.66646
+Championship,ch,West Bromwich Albion,3,0.016,11.66646
+Championship,ch,West Bromwich Albion,4,0.03247,11.66646
+Championship,ch,West Bromwich Albion,5,0.04971,11.66646
+Championship,ch,West Bromwich Albion,6,0.0615,11.66646
+Championship,ch,West Bromwich Albion,7,0.06875,11.66646
+Championship,ch,West Bromwich Albion,8,0.07152,11.66646
+Championship,ch,West Bromwich Albion,9,0.07357,11.66646
+Championship,ch,West Bromwich Albion,10,0.07287,11.66646
+Championship,ch,West Bromwich Albion,11,0.06877,11.66646
+Championship,ch,West Bromwich Albion,12,0.06678,11.66646
+Championship,ch,West Bromwich Albion,13,0.063,11.66646
+Championship,ch,West Bromwich Albion,14,0.05781,11.66646
+Championship,ch,West Bromwich Albion,15,0.05266,11.66646
+Championship,ch,West Bromwich Albion,16,0.04759,11.66646
+Championship,ch,West Bromwich Albion,17,0.04287,11.66646
+Championship,ch,West Bromwich Albion,18,0.03821,11.66646
+Championship,ch,West Bromwich Albion,19,0.03257,11.66646
+Championship,ch,West Bromwich Albion,20,0.02693,11.66646
+Championship,ch,West Bromwich Albion,21,0.0218,11.66646
+Championship,ch,West Bromwich Albion,22,0.01574,11.66646
+Championship,ch,West Bromwich Albion,23,0.00941,11.66646
+Championship,ch,West Bromwich Albion,24,0.00348,11.66646
+Championship,ch,West Ham United,1,0.66594,1.5338700000000003
+Championship,ch,West Ham United,2,0.2115,1.5338700000000003
+Championship,ch,West Ham United,3,0.07759,1.5338700000000003
+Championship,ch,West Ham United,4,0.02705,1.5338700000000003
+Championship,ch,West Ham United,5,0.01028,1.5338700000000003
+Championship,ch,West Ham United,6,0.00432,1.5338700000000003
+Championship,ch,West Ham United,7,0.00159,1.5338700000000003
+Championship,ch,West Ham United,8,0.00086,1.5338700000000003
+Championship,ch,West Ham United,9,0.00043,1.5338700000000003
+Championship,ch,West Ham United,10,0.00025,1.5338700000000003
+Championship,ch,West Ham United,11,8e-05,1.5338700000000003
+Championship,ch,West Ham United,12,7e-05,1.5338700000000003
+Championship,ch,West Ham United,13,3e-05,1.5338700000000003
+Championship,ch,West Ham United,14,0.0,1.5338700000000003
+Championship,ch,West Ham United,15,1e-05,1.5338700000000003
+Championship,ch,West Ham United,16,0.0,1.5338700000000003
+Championship,ch,West Ham United,17,0.0,1.5338700000000003
+Championship,ch,West Ham United,18,0.0,1.5338700000000003
+Championship,ch,West Ham United,19,0.0,1.5338700000000003
+Championship,ch,West Ham United,20,0.0,1.5338700000000003
+Championship,ch,West Ham United,21,0.0,1.5338700000000003
+Championship,ch,West Ham United,22,0.0,1.5338700000000003
+Championship,ch,West Ham United,23,0.0,1.5338700000000003
+Championship,ch,West Ham United,24,0.0,1.5338700000000003
+Championship,ch,Wolverhampton Wanderers,1,0.18609,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,2,0.34591,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,3,0.22367,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,4,0.11236,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,5,0.05711,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,6,0.03176,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,7,0.01682,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,8,0.01026,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,9,0.00585,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,10,0.00395,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,11,0.0023,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,12,0.00159,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,13,0.00086,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,14,0.00048,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,15,0.00041,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,16,0.0002,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,17,0.00017,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,18,0.0001,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,19,5e-05,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,20,4e-05,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,21,2e-05,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,22,0.0,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,23,0.0,2.8449299999999997
+Championship,ch,Wolverhampton Wanderers,24,0.0,2.8449299999999997
+Championship,ch,Wrexham,1,0.00802,6.99142
+Championship,ch,Wrexham,2,0.03974,6.99142
+Championship,ch,Wrexham,3,0.08895,6.99142
+Championship,ch,Wrexham,4,0.13609,6.99142
+Championship,ch,Wrexham,5,0.14323,6.99142
+Championship,ch,Wrexham,6,0.125,6.99142
+Championship,ch,Wrexham,7,0.10237,6.99142
+Championship,ch,Wrexham,8,0.08187,6.99142
+Championship,ch,Wrexham,9,0.06364,6.99142
+Championship,ch,Wrexham,10,0.04989,6.99142
+Championship,ch,Wrexham,11,0.03915,6.99142
+Championship,ch,Wrexham,12,0.03173,6.99142
+Championship,ch,Wrexham,13,0.02458,6.99142
+Championship,ch,Wrexham,14,0.01922,6.99142
+Championship,ch,Wrexham,15,0.0141,6.99142
+Championship,ch,Wrexham,16,0.01085,6.99142
+Championship,ch,Wrexham,17,0.00754,6.99142
+Championship,ch,Wrexham,18,0.00541,6.99142
+Championship,ch,Wrexham,19,0.00378,6.99142
+Championship,ch,Wrexham,20,0.00231,6.99142
+Championship,ch,Wrexham,21,0.00137,6.99142
+Championship,ch,Wrexham,22,0.00088,6.99142
+Championship,ch,Wrexham,23,0.00021,6.99142
+Championship,ch,Wrexham,24,7e-05,6.99142
+League One,l1,AFC Wimbledon,1,0.0,19.94874
+League One,l1,AFC Wimbledon,2,1e-05,19.94874
+League One,l1,AFC Wimbledon,3,2e-05,19.94874
+League One,l1,AFC Wimbledon,4,0.00014,19.94874
+League One,l1,AFC Wimbledon,5,0.0002,19.94874
+League One,l1,AFC Wimbledon,6,0.00051,19.94874
+League One,l1,AFC Wimbledon,7,0.00065,19.94874
+League One,l1,AFC Wimbledon,8,0.00102,19.94874
+League One,l1,AFC Wimbledon,9,0.00193,19.94874
+League One,l1,AFC Wimbledon,10,0.00334,19.94874
+League One,l1,AFC Wimbledon,11,0.00556,19.94874
+League One,l1,AFC Wimbledon,12,0.00842,19.94874
+League One,l1,AFC Wimbledon,13,0.0132,19.94874
+League One,l1,AFC Wimbledon,14,0.02068,19.94874
+League One,l1,AFC Wimbledon,15,0.02982,19.94874
+League One,l1,AFC Wimbledon,16,0.04246,19.94874
+League One,l1,AFC Wimbledon,17,0.05864,19.94874
+League One,l1,AFC Wimbledon,18,0.07882,19.94874
+League One,l1,AFC Wimbledon,19,0.10241,19.94874
+League One,l1,AFC Wimbledon,20,0.12534,19.94874
+League One,l1,AFC Wimbledon,21,0.14845,19.94874
+League One,l1,AFC Wimbledon,22,0.16262,19.94874
+League One,l1,AFC Wimbledon,23,0.13098,19.94874
+League One,l1,AFC Wimbledon,24,0.06478,19.94874
+League One,l1,Barnsley,1,0.03259,7.52201
+League One,l1,Barnsley,2,0.06525,7.52201
+League One,l1,Barnsley,3,0.08259,7.52201
+League One,l1,Barnsley,4,0.0897,7.52201
+League One,l1,Barnsley,5,0.09312,7.52201
+League One,l1,Barnsley,6,0.08921,7.52201
+League One,l1,Barnsley,7,0.08742,7.52201
+League One,l1,Barnsley,8,0.08122,7.52201
+League One,l1,Barnsley,9,0.07622,7.52201
+League One,l1,Barnsley,10,0.0676,7.52201
+League One,l1,Barnsley,11,0.05831,7.52201
+League One,l1,Barnsley,12,0.04807,7.52201
+League One,l1,Barnsley,13,0.03922,7.52201
+League One,l1,Barnsley,14,0.02943,7.52201
+League One,l1,Barnsley,15,0.02165,7.52201
+League One,l1,Barnsley,16,0.01517,7.52201
+League One,l1,Barnsley,17,0.01017,7.52201
+League One,l1,Barnsley,18,0.00614,7.52201
+League One,l1,Barnsley,19,0.00379,7.52201
+League One,l1,Barnsley,20,0.00165,7.52201
+League One,l1,Barnsley,21,0.00094,7.52201
+League One,l1,Barnsley,22,0.0004,7.52201
+League One,l1,Barnsley,23,0.00011,7.52201
+League One,l1,Barnsley,24,3e-05,7.52201
+League One,l1,Blackpool,1,0.00712,10.325149999999999
+League One,l1,Blackpool,2,0.0198,10.325149999999999
+League One,l1,Blackpool,3,0.03016,10.325149999999999
+League One,l1,Blackpool,4,0.0416,10.325149999999999
+League One,l1,Blackpool,5,0.05098,10.325149999999999
+League One,l1,Blackpool,6,0.06003,10.325149999999999
+League One,l1,Blackpool,7,0.06943,10.325149999999999
+League One,l1,Blackpool,8,0.07542,10.325149999999999
+League One,l1,Blackpool,9,0.08226,10.325149999999999
+League One,l1,Blackpool,10,0.08395,10.325149999999999
+League One,l1,Blackpool,11,0.08104,10.325149999999999
+League One,l1,Blackpool,12,0.08109,10.325149999999999
+League One,l1,Blackpool,13,0.07291,10.325149999999999
+League One,l1,Blackpool,14,0.06386,10.325149999999999
+League One,l1,Blackpool,15,0.05364,10.325149999999999
+League One,l1,Blackpool,16,0.04182,10.325149999999999
+League One,l1,Blackpool,17,0.03158,10.325149999999999
+League One,l1,Blackpool,18,0.02155,10.325149999999999
+League One,l1,Blackpool,19,0.01481,10.325149999999999
+League One,l1,Blackpool,20,0.00899,10.325149999999999
+League One,l1,Blackpool,21,0.00494,10.325149999999999
+League One,l1,Blackpool,22,0.00216,10.325149999999999
+League One,l1,Blackpool,23,0.0007,10.325149999999999
+League One,l1,Blackpool,24,0.00016,10.325149999999999
+League One,l1,Bradford City,1,0.0,19.1071
+League One,l1,Bradford City,2,2e-05,19.1071
+League One,l1,Bradford City,3,2e-05,19.1071
+League One,l1,Bradford City,4,0.00024,19.1071
+League One,l1,Bradford City,5,0.00033,19.1071
+League One,l1,Bradford City,6,0.00076,19.1071
+League One,l1,Bradford City,7,0.00167,19.1071
+League One,l1,Bradford City,8,0.00235,19.1071
+League One,l1,Bradford City,9,0.00348,19.1071
+League One,l1,Bradford City,10,0.00582,19.1071
+League One,l1,Bradford City,11,0.00925,19.1071
+League One,l1,Bradford City,12,0.01474,19.1071
+League One,l1,Bradford City,13,0.02115,19.1071
+League One,l1,Bradford City,14,0.03098,19.1071
+League One,l1,Bradford City,15,0.04235,19.1071
+League One,l1,Bradford City,16,0.05779,19.1071
+League One,l1,Bradford City,17,0.07861,19.1071
+League One,l1,Bradford City,18,0.09692,19.1071
+League One,l1,Bradford City,19,0.11709,19.1071
+League One,l1,Bradford City,20,0.12909,19.1071
+League One,l1,Bradford City,21,0.13654,19.1071
+League One,l1,Bradford City,22,0.12727,19.1071
+League One,l1,Bradford City,23,0.08681,19.1071
+League One,l1,Bradford City,24,0.03672,19.1071
+League One,l1,Bromley,1,0.00043,14.778970000000001
+League One,l1,Bromley,2,0.0018,14.778970000000001
+League One,l1,Bromley,3,0.00338,14.778970000000001
+League One,l1,Bromley,4,0.0062,14.778970000000001
+League One,l1,Bromley,5,0.00967,14.778970000000001
+League One,l1,Bromley,6,0.01398,14.778970000000001
+League One,l1,Bromley,7,0.01947,14.778970000000001
+League One,l1,Bromley,8,0.02619,14.778970000000001
+League One,l1,Bromley,9,0.03374,14.778970000000001
+League One,l1,Bromley,10,0.04313,14.778970000000001
+League One,l1,Bromley,11,0.05436,14.778970000000001
+League One,l1,Bromley,12,0.06657,14.778970000000001
+League One,l1,Bromley,13,0.07735,14.778970000000001
+League One,l1,Bromley,14,0.08878,14.778970000000001
+League One,l1,Bromley,15,0.09403,14.778970000000001
+League One,l1,Bromley,16,0.09519,14.778970000000001
+League One,l1,Bromley,17,0.08988,14.778970000000001
+League One,l1,Bromley,18,0.08018,14.778970000000001
+League One,l1,Bromley,19,0.06624,14.778970000000001
+League One,l1,Bromley,20,0.05326,14.778970000000001
+League One,l1,Bromley,21,0.03866,14.778970000000001
+League One,l1,Bromley,22,0.02405,14.778970000000001
+League One,l1,Bromley,23,0.01072,14.778970000000001
+League One,l1,Bromley,24,0.00274,14.778970000000001
+League One,l1,Burton Albion,1,0.00012,16.40334
+League One,l1,Burton Albion,2,0.00047,16.40334
+League One,l1,Burton Albion,3,0.00113,16.40334
+League One,l1,Burton Albion,4,0.00232,16.40334
+League One,l1,Burton Albion,5,0.00378,16.40334
+League One,l1,Burton Albion,6,0.00653,16.40334
+League One,l1,Burton Albion,7,0.00993,16.40334
+League One,l1,Burton Albion,8,0.01327,16.40334
+League One,l1,Burton Albion,9,0.01955,16.40334
+League One,l1,Burton Albion,10,0.02544,16.40334
+League One,l1,Burton Albion,11,0.03462,16.40334
+League One,l1,Burton Albion,12,0.04503,16.40334
+League One,l1,Burton Albion,13,0.05612,16.40334
+League One,l1,Burton Albion,14,0.07039,16.40334
+League One,l1,Burton Albion,15,0.0834,16.40334
+League One,l1,Burton Albion,16,0.0967,16.40334
+League One,l1,Burton Albion,17,0.10214,16.40334
+League One,l1,Burton Albion,18,0.10065,16.40334
+League One,l1,Burton Albion,19,0.09651,16.40334
+League One,l1,Burton Albion,20,0.08406,16.40334
+League One,l1,Burton Albion,21,0.06657,16.40334
+League One,l1,Burton Albion,22,0.0471,16.40334
+League One,l1,Burton Albion,23,0.02611,16.40334
+League One,l1,Burton Albion,24,0.00806,16.40334
+League One,l1,Cambridge United,1,2e-05,18.39282
+League One,l1,Cambridge United,2,8e-05,18.39282
+League One,l1,Cambridge United,3,0.00023,18.39282
+League One,l1,Cambridge United,4,0.00033,18.39282
+League One,l1,Cambridge United,5,0.00071,18.39282
+League One,l1,Cambridge United,6,0.00129,18.39282
+League One,l1,Cambridge United,7,0.00225,18.39282
+League One,l1,Cambridge United,8,0.00401,18.39282
+League One,l1,Cambridge United,9,0.00617,18.39282
+League One,l1,Cambridge United,10,0.0098,18.39282
+League One,l1,Cambridge United,11,0.01398,18.39282
+League One,l1,Cambridge United,12,0.02062,18.39282
+League One,l1,Cambridge United,13,0.03013,18.39282
+League One,l1,Cambridge United,14,0.04187,18.39282
+League One,l1,Cambridge United,15,0.05526,18.39282
+League One,l1,Cambridge United,16,0.07102,18.39282
+League One,l1,Cambridge United,17,0.09105,18.39282
+League One,l1,Cambridge United,18,0.1077,18.39282
+League One,l1,Cambridge United,19,0.1182,18.39282
+League One,l1,Cambridge United,20,0.12407,18.39282
+League One,l1,Cambridge United,21,0.11697,18.39282
+League One,l1,Cambridge United,22,0.09751,18.39282
+League One,l1,Cambridge United,23,0.06309,18.39282
+League One,l1,Cambridge United,24,0.02364,18.39282
+League One,l1,Doncaster Rovers,1,3e-05,17.70504
+League One,l1,Doncaster Rovers,2,0.00019,17.70504
+League One,l1,Doncaster Rovers,3,0.00046,17.70504
+League One,l1,Doncaster Rovers,4,0.00075,17.70504
+League One,l1,Doncaster Rovers,5,0.00158,17.70504
+League One,l1,Doncaster Rovers,6,0.00259,17.70504
+League One,l1,Doncaster Rovers,7,0.00436,17.70504
+League One,l1,Doncaster Rovers,8,0.00651,17.70504
+League One,l1,Doncaster Rovers,9,0.0103,17.70504
+League One,l1,Doncaster Rovers,10,0.01482,17.70504
+League One,l1,Doncaster Rovers,11,0.01987,17.70504
+League One,l1,Doncaster Rovers,12,0.02858,17.70504
+League One,l1,Doncaster Rovers,13,0.03902,17.70504
+League One,l1,Doncaster Rovers,14,0.05261,17.70504
+League One,l1,Doncaster Rovers,15,0.06776,17.70504
+League One,l1,Doncaster Rovers,16,0.08155,17.70504
+League One,l1,Doncaster Rovers,17,0.09691,17.70504
+League One,l1,Doncaster Rovers,18,0.10958,17.70504
+League One,l1,Doncaster Rovers,19,0.1107,17.70504
+League One,l1,Doncaster Rovers,20,0.10876,17.70504
+League One,l1,Doncaster Rovers,21,0.0999,17.70504
+League One,l1,Doncaster Rovers,22,0.07947,17.70504
+League One,l1,Doncaster Rovers,23,0.04667,17.70504
+League One,l1,Doncaster Rovers,24,0.01703,17.70504
+League One,l1,Huddersfield Town,1,0.02489,8.055150000000001
+League One,l1,Huddersfield Town,2,0.05125,8.055150000000001
+League One,l1,Huddersfield Town,3,0.06801,8.055150000000001
+League One,l1,Huddersfield Town,4,0.07911,8.055150000000001
+League One,l1,Huddersfield Town,5,0.0854,8.055150000000001
+League One,l1,Huddersfield Town,6,0.08961,8.055150000000001
+League One,l1,Huddersfield Town,7,0.08606,8.055150000000001
+League One,l1,Huddersfield Town,8,0.08547,8.055150000000001
+League One,l1,Huddersfield Town,9,0.08025,8.055150000000001
+League One,l1,Huddersfield Town,10,0.0739,8.055150000000001
+League One,l1,Huddersfield Town,11,0.06552,8.055150000000001
+League One,l1,Huddersfield Town,12,0.05495,8.055150000000001
+League One,l1,Huddersfield Town,13,0.04581,8.055150000000001
+League One,l1,Huddersfield Town,14,0.0359,8.055150000000001
+League One,l1,Huddersfield Town,15,0.02639,8.055150000000001
+League One,l1,Huddersfield Town,16,0.01839,8.055150000000001
+League One,l1,Huddersfield Town,17,0.01232,8.055150000000001
+League One,l1,Huddersfield Town,18,0.00786,8.055150000000001
+League One,l1,Huddersfield Town,19,0.00476,8.055150000000001
+League One,l1,Huddersfield Town,20,0.00231,8.055150000000001
+League One,l1,Huddersfield Town,21,0.0013,8.055150000000001
+League One,l1,Huddersfield Town,22,0.00043,8.055150000000001
+League One,l1,Huddersfield Town,23,0.0001,8.055150000000001
+League One,l1,Huddersfield Town,24,1e-05,8.055150000000001
+League One,l1,Leicester City,1,0.5232,2.22795
+League One,l1,Leicester City,2,0.19789,2.22795
+League One,l1,Leicester City,3,0.10594,2.22795
+League One,l1,Leicester City,4,0.06266,2.22795
+League One,l1,Leicester City,5,0.0401,2.22795
+League One,l1,Leicester City,6,0.02488,2.22795
+League One,l1,Leicester City,7,0.0159,2.22795
+League One,l1,Leicester City,8,0.01111,2.22795
+League One,l1,Leicester City,9,0.00758,2.22795
+League One,l1,Leicester City,10,0.0041,2.22795
+League One,l1,Leicester City,11,0.00273,2.22795
+League One,l1,Leicester City,12,0.0017,2.22795
+League One,l1,Leicester City,13,0.00107,2.22795
+League One,l1,Leicester City,14,0.00054,2.22795
+League One,l1,Leicester City,15,0.00032,2.22795
+League One,l1,Leicester City,16,0.00017,2.22795
+League One,l1,Leicester City,17,7e-05,2.22795
+League One,l1,Leicester City,18,4e-05,2.22795
+League One,l1,Leicester City,19,0.0,2.22795
+League One,l1,Leicester City,20,0.0,2.22795
+League One,l1,Leicester City,21,0.0,2.22795
+League One,l1,Leicester City,22,0.0,2.22795
+League One,l1,Leicester City,23,0.0,2.22795
+League One,l1,Leicester City,24,0.0,2.22795
+League One,l1,Leyton Orient,1,0.0,23.103329999999996
+League One,l1,Leyton Orient,2,0.0,23.103329999999996
+League One,l1,Leyton Orient,3,0.0,23.103329999999996
+League One,l1,Leyton Orient,4,0.0,23.103329999999996
+League One,l1,Leyton Orient,5,0.0,23.103329999999996
+League One,l1,Leyton Orient,6,0.0,23.103329999999996
+League One,l1,Leyton Orient,7,2e-05,23.103329999999996
+League One,l1,Leyton Orient,8,0.0,23.103329999999996
+League One,l1,Leyton Orient,9,1e-05,23.103329999999996
+League One,l1,Leyton Orient,10,5e-05,23.103329999999996
+League One,l1,Leyton Orient,11,0.00011,23.103329999999996
+League One,l1,Leyton Orient,12,0.00017,23.103329999999996
+League One,l1,Leyton Orient,13,0.00026,23.103329999999996
+League One,l1,Leyton Orient,14,0.0005,23.103329999999996
+League One,l1,Leyton Orient,15,0.00116,23.103329999999996
+League One,l1,Leyton Orient,16,0.00244,23.103329999999996
+League One,l1,Leyton Orient,17,0.00421,23.103329999999996
+League One,l1,Leyton Orient,18,0.00856,23.103329999999996
+League One,l1,Leyton Orient,19,0.0159,23.103329999999996
+League One,l1,Leyton Orient,20,0.02772,23.103329999999996
+League One,l1,Leyton Orient,21,0.05236,23.103329999999996
+League One,l1,Leyton Orient,22,0.101,23.103329999999996
+League One,l1,Leyton Orient,23,0.2239,23.103329999999996
+League One,l1,Leyton Orient,24,0.56163,23.103329999999996
+League One,l1,Luton Town,1,0.10919,4.95916
+League One,l1,Luton Town,2,0.1602,4.95916
+League One,l1,Luton Town,3,0.14737,4.95916
+League One,l1,Luton Town,4,0.12423,4.95916
+League One,l1,Luton Town,5,0.10286,4.95916
+League One,l1,Luton Town,6,0.08425,4.95916
+League One,l1,Luton Town,7,0.06728,4.95916
+League One,l1,Luton Town,8,0.05415,4.95916
+League One,l1,Luton Town,9,0.04191,4.95916
+League One,l1,Luton Town,10,0.03287,4.95916
+League One,l1,Luton Town,11,0.02489,4.95916
+League One,l1,Luton Town,12,0.01811,4.95916
+League One,l1,Luton Town,13,0.01263,4.95916
+League One,l1,Luton Town,14,0.00822,4.95916
+League One,l1,Luton Town,15,0.0052,4.95916
+League One,l1,Luton Town,16,0.00327,4.95916
+League One,l1,Luton Town,17,0.00187,4.95916
+League One,l1,Luton Town,18,0.00074,4.95916
+League One,l1,Luton Town,19,0.00045,4.95916
+League One,l1,Luton Town,20,0.00022,4.95916
+League One,l1,Luton Town,21,6e-05,4.95916
+League One,l1,Luton Town,22,2e-05,4.95916
+League One,l1,Luton Town,23,1e-05,4.95916
+League One,l1,Luton Town,24,0.0,4.95916
+League One,l1,Mansfield Town,1,0.0,19.26706
+League One,l1,Mansfield Town,2,4e-05,19.26706
+League One,l1,Mansfield Town,3,9e-05,19.26706
+League One,l1,Mansfield Town,4,0.00019,19.26706
+League One,l1,Mansfield Town,5,0.00038,19.26706
+League One,l1,Mansfield Town,6,0.00086,19.26706
+League One,l1,Mansfield Town,7,0.00139,19.26706
+League One,l1,Mansfield Town,8,0.00219,19.26706
+League One,l1,Mansfield Town,9,0.00399,19.26706
+League One,l1,Mansfield Town,10,0.00602,19.26706
+League One,l1,Mansfield Town,11,0.00875,19.26706
+League One,l1,Mansfield Town,12,0.01307,19.26706
+League One,l1,Mansfield Town,13,0.01921,19.26706
+League One,l1,Mansfield Town,14,0.0292,19.26706
+League One,l1,Mansfield Town,15,0.04087,19.26706
+League One,l1,Mansfield Town,16,0.05509,19.26706
+League One,l1,Mansfield Town,17,0.07329,19.26706
+League One,l1,Mansfield Town,18,0.09179,19.26706
+League One,l1,Mansfield Town,19,0.11151,19.26706
+League One,l1,Mansfield Town,20,0.12937,19.26706
+League One,l1,Mansfield Town,21,0.13835,19.26706
+League One,l1,Mansfield Town,22,0.13422,19.26706
+League One,l1,Mansfield Town,23,0.09613,19.26706
+League One,l1,Mansfield Town,24,0.044,19.26706
+League One,l1,Milton Keynes Dons,1,0.01531,9.098939999999999
+League One,l1,Milton Keynes Dons,2,0.03416,9.098939999999999
+League One,l1,Milton Keynes Dons,3,0.048,9.098939999999999
+League One,l1,Milton Keynes Dons,4,0.061,9.098939999999999
+League One,l1,Milton Keynes Dons,5,0.0701,9.098939999999999
+League One,l1,Milton Keynes Dons,6,0.07514,9.098939999999999
+League One,l1,Milton Keynes Dons,7,0.08283,9.098939999999999
+League One,l1,Milton Keynes Dons,8,0.08394,9.098939999999999
+League One,l1,Milton Keynes Dons,9,0.08242,9.098939999999999
+League One,l1,Milton Keynes Dons,10,0.08083,9.098939999999999
+League One,l1,Milton Keynes Dons,11,0.07465,9.098939999999999
+League One,l1,Milton Keynes Dons,12,0.06797,9.098939999999999
+League One,l1,Milton Keynes Dons,13,0.05698,9.098939999999999
+League One,l1,Milton Keynes Dons,14,0.04779,9.098939999999999
+League One,l1,Milton Keynes Dons,15,0.03879,9.098939999999999
+League One,l1,Milton Keynes Dons,16,0.0286,9.098939999999999
+League One,l1,Milton Keynes Dons,17,0.02047,9.098939999999999
+League One,l1,Milton Keynes Dons,18,0.01404,9.098939999999999
+League One,l1,Milton Keynes Dons,19,0.00788,9.098939999999999
+League One,l1,Milton Keynes Dons,20,0.0051,9.098939999999999
+League One,l1,Milton Keynes Dons,21,0.0024,9.098939999999999
+League One,l1,Milton Keynes Dons,22,0.00119,9.098939999999999
+League One,l1,Milton Keynes Dons,23,0.00033,9.098939999999999
+League One,l1,Milton Keynes Dons,24,8e-05,9.098939999999999
+League One,l1,Notts County,1,0.00327,11.57503
+League One,l1,Notts County,2,0.01014,11.57503
+League One,l1,Notts County,3,0.01804,11.57503
+League One,l1,Notts County,4,0.0263,11.57503
+League One,l1,Notts County,5,0.03471,11.57503
+League One,l1,Notts County,6,0.04405,11.57503
+League One,l1,Notts County,7,0.05319,11.57503
+League One,l1,Notts County,8,0.0631,11.57503
+League One,l1,Notts County,9,0.07127,11.57503
+League One,l1,Notts County,10,0.07794,11.57503
+League One,l1,Notts County,11,0.08371,11.57503
+League One,l1,Notts County,12,0.08611,11.57503
+League One,l1,Notts County,13,0.08506,11.57503
+League One,l1,Notts County,14,0.07901,11.57503
+League One,l1,Notts County,15,0.06986,11.57503
+League One,l1,Notts County,16,0.05812,11.57503
+League One,l1,Notts County,17,0.04681,11.57503
+League One,l1,Notts County,18,0.03415,11.57503
+League One,l1,Notts County,19,0.02446,11.57503
+League One,l1,Notts County,20,0.01548,11.57503
+League One,l1,Notts County,21,0.00913,11.57503
+League One,l1,Notts County,22,0.00437,11.57503
+League One,l1,Notts County,23,0.00148,11.57503
+League One,l1,Notts County,24,0.00024,11.57503
+League One,l1,Oxford United,1,0.03779,7.221259999999999
+League One,l1,Oxford United,2,0.07229,7.221259999999999
+League One,l1,Oxford United,3,0.08776,7.221259999999999
+League One,l1,Oxford United,4,0.09501,7.221259999999999
+League One,l1,Oxford United,5,0.09474,7.221259999999999
+League One,l1,Oxford United,6,0.09343,7.221259999999999
+League One,l1,Oxford United,7,0.08913,7.221259999999999
+League One,l1,Oxford United,8,0.08311,7.221259999999999
+League One,l1,Oxford United,9,0.07338,7.221259999999999
+League One,l1,Oxford United,10,0.06415,7.221259999999999
+League One,l1,Oxford United,11,0.05356,7.221259999999999
+League One,l1,Oxford United,12,0.04332,7.221259999999999
+League One,l1,Oxford United,13,0.03418,7.221259999999999
+League One,l1,Oxford United,14,0.02666,7.221259999999999
+League One,l1,Oxford United,15,0.01898,7.221259999999999
+League One,l1,Oxford United,16,0.01343,7.221259999999999
+League One,l1,Oxford United,17,0.00841,7.221259999999999
+League One,l1,Oxford United,18,0.00542,7.221259999999999
+League One,l1,Oxford United,19,0.00273,7.221259999999999
+League One,l1,Oxford United,20,0.00135,7.221259999999999
+League One,l1,Oxford United,21,0.00077,7.221259999999999
+League One,l1,Oxford United,22,0.00035,7.221259999999999
+League One,l1,Oxford United,23,5e-05,7.221259999999999
+League One,l1,Oxford United,24,0.0,7.221259999999999
+League One,l1,Peterborough United,1,0.0007,14.15852
+League One,l1,Peterborough United,2,0.00254,14.15852
+League One,l1,Peterborough United,3,0.00503,14.15852
+League One,l1,Peterborough United,4,0.0092,14.15852
+League One,l1,Peterborough United,5,0.01281,14.15852
+League One,l1,Peterborough United,6,0.01805,14.15852
+League One,l1,Peterborough United,7,0.02537,14.15852
+League One,l1,Peterborough United,8,0.03307,14.15852
+League One,l1,Peterborough United,9,0.0412,14.15852
+League One,l1,Peterborough United,10,0.05186,14.15852
+League One,l1,Peterborough United,11,0.06132,14.15852
+League One,l1,Peterborough United,12,0.07201,14.15852
+League One,l1,Peterborough United,13,0.08294,14.15852
+League One,l1,Peterborough United,14,0.08932,14.15852
+League One,l1,Peterborough United,15,0.09151,14.15852
+League One,l1,Peterborough United,16,0.08981,14.15852
+League One,l1,Peterborough United,17,0.08147,14.15852
+League One,l1,Peterborough United,18,0.07175,14.15852
+League One,l1,Peterborough United,19,0.05793,14.15852
+League One,l1,Peterborough United,20,0.04305,14.15852
+League One,l1,Peterborough United,21,0.03008,14.15852
+League One,l1,Peterborough United,22,0.01832,14.15852
+League One,l1,Peterborough United,23,0.00872,14.15852
+League One,l1,Peterborough United,24,0.00194,14.15852
+League One,l1,Plymouth Argyle,1,0.03712,7.08229
+League One,l1,Plymouth Argyle,2,0.07382,7.08229
+League One,l1,Plymouth Argyle,3,0.09188,7.08229
+League One,l1,Plymouth Argyle,4,0.0992,7.08229
+League One,l1,Plymouth Argyle,5,0.09809,7.08229
+League One,l1,Plymouth Argyle,6,0.09711,7.08229
+League One,l1,Plymouth Argyle,7,0.08873,7.08229
+League One,l1,Plymouth Argyle,8,0.08143,7.08229
+League One,l1,Plymouth Argyle,9,0.0718,7.08229
+League One,l1,Plymouth Argyle,10,0.06143,7.08229
+League One,l1,Plymouth Argyle,11,0.05355,7.08229
+League One,l1,Plymouth Argyle,12,0.04253,7.08229
+League One,l1,Plymouth Argyle,13,0.03337,7.08229
+League One,l1,Plymouth Argyle,14,0.02437,7.08229
+League One,l1,Plymouth Argyle,15,0.01754,7.08229
+League One,l1,Plymouth Argyle,16,0.01183,7.08229
+League One,l1,Plymouth Argyle,17,0.00747,7.08229
+League One,l1,Plymouth Argyle,18,0.00421,7.08229
+League One,l1,Plymouth Argyle,19,0.00229,7.08229
+League One,l1,Plymouth Argyle,20,0.00139,7.08229
+League One,l1,Plymouth Argyle,21,0.00051,7.08229
+League One,l1,Plymouth Argyle,22,0.00025,7.08229
+League One,l1,Plymouth Argyle,23,6e-05,7.08229
+League One,l1,Plymouth Argyle,24,2e-05,7.08229
+League One,l1,Reading,1,0.00149,13.050999999999998
+League One,l1,Reading,2,0.00469,13.050999999999998
+League One,l1,Reading,3,0.00922,13.050999999999998
+League One,l1,Reading,4,0.01458,13.050999999999998
+League One,l1,Reading,5,0.02119,13.050999999999998
+League One,l1,Reading,6,0.02864,13.050999999999998
+League One,l1,Reading,7,0.03639,13.050999999999998
+League One,l1,Reading,8,0.04426,13.050999999999998
+League One,l1,Reading,9,0.05353,13.050999999999998
+League One,l1,Reading,10,0.06309,13.050999999999998
+League One,l1,Reading,11,0.07287,13.050999999999998
+League One,l1,Reading,12,0.08317,13.050999999999998
+League One,l1,Reading,13,0.08825,13.050999999999998
+League One,l1,Reading,14,0.08804,13.050999999999998
+League One,l1,Reading,15,0.08477,13.050999999999998
+League One,l1,Reading,16,0.07989,13.050999999999998
+League One,l1,Reading,17,0.06664,13.050999999999998
+League One,l1,Reading,18,0.05459,13.050999999999998
+League One,l1,Reading,19,0.04068,13.050999999999998
+League One,l1,Reading,20,0.02957,13.050999999999998
+League One,l1,Reading,21,0.01836,13.050999999999998
+League One,l1,Reading,22,0.01081,13.050999999999998
+League One,l1,Reading,23,0.00425,13.050999999999998
+League One,l1,Reading,24,0.00103,13.050999999999998
+League One,l1,Sheffield Wednesday,1,0.00104,13.39227
+League One,l1,Sheffield Wednesday,2,0.00351,13.39227
+League One,l1,Sheffield Wednesday,3,0.00746,13.39227
+League One,l1,Sheffield Wednesday,4,0.01176,13.39227
+League One,l1,Sheffield Wednesday,5,0.01818,13.39227
+League One,l1,Sheffield Wednesday,6,0.0238,13.39227
+League One,l1,Sheffield Wednesday,7,0.03209,13.39227
+League One,l1,Sheffield Wednesday,8,0.04083,13.39227
+League One,l1,Sheffield Wednesday,9,0.04906,13.39227
+League One,l1,Sheffield Wednesday,10,0.06223,13.39227
+League One,l1,Sheffield Wednesday,11,0.07163,13.39227
+League One,l1,Sheffield Wednesday,12,0.07988,13.39227
+League One,l1,Sheffield Wednesday,13,0.0876,13.39227
+League One,l1,Sheffield Wednesday,14,0.0905,13.39227
+League One,l1,Sheffield Wednesday,15,0.08985,13.39227
+League One,l1,Sheffield Wednesday,16,0.08303,13.39227
+League One,l1,Sheffield Wednesday,17,0.07214,13.39227
+League One,l1,Sheffield Wednesday,18,0.05789,13.39227
+League One,l1,Sheffield Wednesday,19,0.04613,13.39227
+League One,l1,Sheffield Wednesday,20,0.03228,13.39227
+League One,l1,Sheffield Wednesday,21,0.02091,13.39227
+League One,l1,Sheffield Wednesday,22,0.01179,13.39227
+League One,l1,Sheffield Wednesday,23,0.00534,13.39227
+League One,l1,Sheffield Wednesday,24,0.00107,13.39227
+League One,l1,Stevenage,1,0.0,22.008590000000005
+League One,l1,Stevenage,2,0.0,22.008590000000005
+League One,l1,Stevenage,3,0.0,22.008590000000005
+League One,l1,Stevenage,4,0.0,22.008590000000005
+League One,l1,Stevenage,5,0.0,22.008590000000005
+League One,l1,Stevenage,6,3e-05,22.008590000000005
+League One,l1,Stevenage,7,5e-05,22.008590000000005
+League One,l1,Stevenage,8,0.00012,22.008590000000005
+League One,l1,Stevenage,9,0.00021,22.008590000000005
+League One,l1,Stevenage,10,0.00027,22.008590000000005
+League One,l1,Stevenage,11,0.00056,22.008590000000005
+League One,l1,Stevenage,12,0.00108,22.008590000000005
+League One,l1,Stevenage,13,0.00192,22.008590000000005
+League One,l1,Stevenage,14,0.0036,22.008590000000005
+League One,l1,Stevenage,15,0.00599,22.008590000000005
+League One,l1,Stevenage,16,0.01057,22.008590000000005
+League One,l1,Stevenage,17,0.01692,22.008590000000005
+League One,l1,Stevenage,18,0.02849,22.008590000000005
+League One,l1,Stevenage,19,0.04429,22.008590000000005
+League One,l1,Stevenage,20,0.07027,22.008590000000005
+League One,l1,Stevenage,21,0.10968,22.008590000000005
+League One,l1,Stevenage,22,0.17515,22.008590000000005
+League One,l1,Stevenage,23,0.29409,22.008590000000005
+League One,l1,Stevenage,24,0.23671,22.008590000000005
+League One,l1,Stockport County,1,0.1561,4.2310300000000005
+League One,l1,Stockport County,2,0.20023,4.2310300000000005
+League One,l1,Stockport County,3,0.15653,4.2310300000000005
+League One,l1,Stockport County,4,0.12258,4.2310300000000005
+League One,l1,Stockport County,5,0.09289,4.2310300000000005
+League One,l1,Stockport County,6,0.07354,4.2310300000000005
+League One,l1,Stockport County,7,0.05584,4.2310300000000005
+League One,l1,Stockport County,8,0.04248,4.2310300000000005
+League One,l1,Stockport County,9,0.03172,4.2310300000000005
+League One,l1,Stockport County,10,0.02341,4.2310300000000005
+League One,l1,Stockport County,11,0.01616,4.2310300000000005
+League One,l1,Stockport County,12,0.01119,4.2310300000000005
+League One,l1,Stockport County,13,0.00726,4.2310300000000005
+League One,l1,Stockport County,14,0.00444,4.2310300000000005
+League One,l1,Stockport County,15,0.00267,4.2310300000000005
+League One,l1,Stockport County,16,0.00141,4.2310300000000005
+League One,l1,Stockport County,17,0.00089,4.2310300000000005
+League One,l1,Stockport County,18,0.0004,4.2310300000000005
+League One,l1,Stockport County,19,0.00017,4.2310300000000005
+League One,l1,Stockport County,20,8e-05,4.2310300000000005
+League One,l1,Stockport County,21,0.0,4.2310300000000005
+League One,l1,Stockport County,22,1e-05,4.2310300000000005
+League One,l1,Stockport County,23,0.0,4.2310300000000005
+League One,l1,Stockport County,24,0.0,4.2310300000000005
+League One,l1,Wigan Athletic,1,0.01416,9.12319
+League One,l1,Wigan Athletic,2,0.03278,9.12319
+League One,l1,Wigan Athletic,3,0.04988,9.12319
+League One,l1,Wigan Athletic,4,0.05907,9.12319
+League One,l1,Wigan Athletic,5,0.07065,9.12319
+League One,l1,Wigan Athletic,6,0.07678,9.12319
+League One,l1,Wigan Athletic,7,0.08088,9.12319
+League One,l1,Wigan Athletic,8,0.08238,9.12319
+League One,l1,Wigan Athletic,9,0.08424,9.12319
+League One,l1,Wigan Athletic,10,0.07963,9.12319
+League One,l1,Wigan Athletic,11,0.07691,9.12319
+League One,l1,Wigan Athletic,12,0.06656,9.12319
+League One,l1,Wigan Athletic,13,0.05941,9.12319
+League One,l1,Wigan Athletic,14,0.04754,9.12319
+League One,l1,Wigan Athletic,15,0.03895,9.12319
+League One,l1,Wigan Athletic,16,0.02934,9.12319
+League One,l1,Wigan Athletic,17,0.02007,9.12319
+League One,l1,Wigan Athletic,18,0.01337,9.12319
+League One,l1,Wigan Athletic,19,0.00832,9.12319
+League One,l1,Wigan Athletic,20,0.00505,9.12319
+League One,l1,Wigan Athletic,21,0.00241,9.12319
+League One,l1,Wigan Athletic,22,0.00124,9.12319
+League One,l1,Wigan Athletic,23,0.00029,9.12319
+League One,l1,Wigan Athletic,24,9e-05,9.12319
+League One,l1,Wycombe Wanderers,1,0.03543,7.26206
+League One,l1,Wycombe Wanderers,2,0.06884,7.26206
+League One,l1,Wycombe Wanderers,3,0.0868,7.26206
+League One,l1,Wycombe Wanderers,4,0.09383,7.26206
+League One,l1,Wycombe Wanderers,5,0.09753,7.26206
+League One,l1,Wycombe Wanderers,6,0.09493,7.26206
+League One,l1,Wycombe Wanderers,7,0.08967,7.26206
+League One,l1,Wycombe Wanderers,8,0.08237,7.26206
+League One,l1,Wycombe Wanderers,9,0.07378,7.26206
+League One,l1,Wycombe Wanderers,10,0.06432,7.26206
+League One,l1,Wycombe Wanderers,11,0.05609,7.26206
+League One,l1,Wycombe Wanderers,12,0.04506,7.26206
+League One,l1,Wycombe Wanderers,13,0.03495,7.26206
+League One,l1,Wycombe Wanderers,14,0.02577,7.26206
+League One,l1,Wycombe Wanderers,15,0.01924,7.26206
+League One,l1,Wycombe Wanderers,16,0.01291,7.26206
+League One,l1,Wycombe Wanderers,17,0.00797,7.26206
+League One,l1,Wycombe Wanderers,18,0.00516,7.26206
+League One,l1,Wycombe Wanderers,19,0.00275,7.26206
+League One,l1,Wycombe Wanderers,20,0.00154,7.26206
+League One,l1,Wycombe Wanderers,21,0.00071,7.26206
+League One,l1,Wycombe Wanderers,22,0.00027,7.26206
+League One,l1,Wycombe Wanderers,23,6e-05,7.26206
+League One,l1,Wycombe Wanderers,24,2e-05,7.26206
+League Two,l2,Accrington Stanley,1,5e-05,19.71084
+League Two,l2,Accrington Stanley,2,0.00021,19.71084
+League Two,l2,Accrington Stanley,3,0.00048,19.71084
+League Two,l2,Accrington Stanley,4,0.00072,19.71084
+League Two,l2,Accrington Stanley,5,0.00123,19.71084
+League Two,l2,Accrington Stanley,6,0.00201,19.71084
+League Two,l2,Accrington Stanley,7,0.00294,19.71084
+League Two,l2,Accrington Stanley,8,0.00452,19.71084
+League Two,l2,Accrington Stanley,9,0.00591,19.71084
+League Two,l2,Accrington Stanley,10,0.00818,19.71084
+League Two,l2,Accrington Stanley,11,0.01117,19.71084
+League Two,l2,Accrington Stanley,12,0.01495,19.71084
+League Two,l2,Accrington Stanley,13,0.02052,19.71084
+League Two,l2,Accrington Stanley,14,0.02639,19.71084
+League Two,l2,Accrington Stanley,15,0.03531,19.71084
+League Two,l2,Accrington Stanley,16,0.04614,19.71084
+League Two,l2,Accrington Stanley,17,0.05897,19.71084
+League Two,l2,Accrington Stanley,18,0.07181,19.71084
+League Two,l2,Accrington Stanley,19,0.08516,19.71084
+League Two,l2,Accrington Stanley,20,0.09834,19.71084
+League Two,l2,Accrington Stanley,21,0.11097,19.71084
+League Two,l2,Accrington Stanley,22,0.12141,19.71084
+League Two,l2,Accrington Stanley,23,0.13421,19.71084
+League Two,l2,Accrington Stanley,24,0.1384,19.71084
+League Two,l2,Barnet,1,0.23718,4.45961
+League Two,l2,Barnet,2,0.16523,4.45961
+League Two,l2,Barnet,3,0.12285,4.45961
+League Two,l2,Barnet,4,0.09624,4.45961
+League Two,l2,Barnet,5,0.07749,4.45961
+League Two,l2,Barnet,6,0.06234,4.45961
+League Two,l2,Barnet,7,0.05222,4.45961
+League Two,l2,Barnet,8,0.04169,4.45961
+League Two,l2,Barnet,9,0.03428,4.45961
+League Two,l2,Barnet,10,0.02841,4.45961
+League Two,l2,Barnet,11,0.02181,4.45961
+League Two,l2,Barnet,12,0.01734,4.45961
+League Two,l2,Barnet,13,0.0133,4.45961
+League Two,l2,Barnet,14,0.0096,4.45961
+League Two,l2,Barnet,15,0.00752,4.45961
+League Two,l2,Barnet,16,0.00479,4.45961
+League Two,l2,Barnet,17,0.00303,4.45961
+League Two,l2,Barnet,18,0.00216,4.45961
+League Two,l2,Barnet,19,0.00128,4.45961
+League Two,l2,Barnet,20,0.00061,4.45961
+League Two,l2,Barnet,21,0.00034,4.45961
+League Two,l2,Barnet,22,0.00018,4.45961
+League Two,l2,Barnet,23,9e-05,4.45961
+League Two,l2,Barnet,24,2e-05,4.45961
+League Two,l2,Bristol Rovers,1,0.08092,7.04779
+League Two,l2,Bristol Rovers,2,0.09267,7.04779
+League Two,l2,Bristol Rovers,3,0.09239,7.04779
+League Two,l2,Bristol Rovers,4,0.09081,7.04779
+League Two,l2,Bristol Rovers,5,0.08463,7.04779
+League Two,l2,Bristol Rovers,6,0.07795,7.04779
+League Two,l2,Bristol Rovers,7,0.07293,7.04779
+League Two,l2,Bristol Rovers,8,0.06695,7.04779
+League Two,l2,Bristol Rovers,9,0.06082,7.04779
+League Two,l2,Bristol Rovers,10,0.05424,7.04779
+League Two,l2,Bristol Rovers,11,0.04755,7.04779
+League Two,l2,Bristol Rovers,12,0.03989,7.04779
+League Two,l2,Bristol Rovers,13,0.03446,7.04779
+League Two,l2,Bristol Rovers,14,0.02885,7.04779
+League Two,l2,Bristol Rovers,15,0.02253,7.04779
+League Two,l2,Bristol Rovers,16,0.01768,7.04779
+League Two,l2,Bristol Rovers,17,0.01272,7.04779
+League Two,l2,Bristol Rovers,18,0.00872,7.04779
+League Two,l2,Bristol Rovers,19,0.00562,7.04779
+League Two,l2,Bristol Rovers,20,0.0037,7.04779
+League Two,l2,Bristol Rovers,21,0.00221,7.04779
+League Two,l2,Bristol Rovers,22,0.00108,7.04779
+League Two,l2,Bristol Rovers,23,0.00053,7.04779
+League Two,l2,Bristol Rovers,24,0.00015,7.04779
+League Two,l2,Cheltenham Town,1,0.01096,12.08971
+League Two,l2,Cheltenham Town,2,0.01762,12.08971
+League Two,l2,Cheltenham Town,3,0.02441,12.08971
+League Two,l2,Cheltenham Town,4,0.03098,12.08971
+League Two,l2,Cheltenham Town,5,0.03753,12.08971
+League Two,l2,Cheltenham Town,6,0.04392,12.08971
+League Two,l2,Cheltenham Town,7,0.047,12.08971
+League Two,l2,Cheltenham Town,8,0.05285,12.08971
+League Two,l2,Cheltenham Town,9,0.05789,12.08971
+League Two,l2,Cheltenham Town,10,0.06126,12.08971
+League Two,l2,Cheltenham Town,11,0.06589,12.08971
+League Two,l2,Cheltenham Town,12,0.06852,12.08971
+League Two,l2,Cheltenham Town,13,0.06847,12.08971
+League Two,l2,Cheltenham Town,14,0.06953,12.08971
+League Two,l2,Cheltenham Town,15,0.0661,12.08971
+League Two,l2,Cheltenham Town,16,0.06011,12.08971
+League Two,l2,Cheltenham Town,17,0.05457,12.08971
+League Two,l2,Cheltenham Town,18,0.04558,12.08971
+League Two,l2,Cheltenham Town,19,0.03741,12.08971
+League Two,l2,Cheltenham Town,20,0.02858,12.08971
+League Two,l2,Cheltenham Town,21,0.02124,12.08971
+League Two,l2,Cheltenham Town,22,0.01556,12.08971
+League Two,l2,Cheltenham Town,23,0.0094,12.08971
+League Two,l2,Cheltenham Town,24,0.00462,12.08971
+League Two,l2,Chesterfield,1,0.03311,9.500960000000001
+League Two,l2,Chesterfield,2,0.04568,9.500960000000001
+League Two,l2,Chesterfield,3,0.05338,9.500960000000001
+League Two,l2,Chesterfield,4,0.05845,9.500960000000001
+League Two,l2,Chesterfield,5,0.0634,9.500960000000001
+League Two,l2,Chesterfield,6,0.06683,9.500960000000001
+League Two,l2,Chesterfield,7,0.06633,9.500960000000001
+League Two,l2,Chesterfield,8,0.06837,9.500960000000001
+League Two,l2,Chesterfield,9,0.06674,9.500960000000001
+League Two,l2,Chesterfield,10,0.06546,9.500960000000001
+League Two,l2,Chesterfield,11,0.06422,9.500960000000001
+League Two,l2,Chesterfield,12,0.06046,9.500960000000001
+League Two,l2,Chesterfield,13,0.05656,9.500960000000001
+League Two,l2,Chesterfield,14,0.05035,9.500960000000001
+League Two,l2,Chesterfield,15,0.04341,9.500960000000001
+League Two,l2,Chesterfield,16,0.03696,9.500960000000001
+League Two,l2,Chesterfield,17,0.03038,9.500960000000001
+League Two,l2,Chesterfield,18,0.02258,9.500960000000001
+League Two,l2,Chesterfield,19,0.01738,9.500960000000001
+League Two,l2,Chesterfield,20,0.01281,9.500960000000001
+League Two,l2,Chesterfield,21,0.00818,9.500960000000001
+League Two,l2,Chesterfield,22,0.00508,9.500960000000001
+League Two,l2,Chesterfield,23,0.00257,9.500960000000001
+League Two,l2,Chesterfield,24,0.00131,9.500960000000001
+League Two,l2,Colchester United,1,0.01332,11.38104
+League Two,l2,Colchester United,2,0.02318,11.38104
+League Two,l2,Colchester United,3,0.031,11.38104
+League Two,l2,Colchester United,4,0.03763,11.38104
+League Two,l2,Colchester United,5,0.04429,11.38104
+League Two,l2,Colchester United,6,0.04844,11.38104
+League Two,l2,Colchester United,7,0.05443,11.38104
+League Two,l2,Colchester United,8,0.05878,11.38104
+League Two,l2,Colchester United,9,0.06205,11.38104
+League Two,l2,Colchester United,10,0.06534,11.38104
+League Two,l2,Colchester United,11,0.06853,11.38104
+League Two,l2,Colchester United,12,0.06715,11.38104
+League Two,l2,Colchester United,13,0.06746,11.38104
+League Two,l2,Colchester United,14,0.06628,11.38104
+League Two,l2,Colchester United,15,0.06122,11.38104
+League Two,l2,Colchester United,16,0.05436,11.38104
+League Two,l2,Colchester United,17,0.04773,11.38104
+League Two,l2,Colchester United,18,0.03869,11.38104
+League Two,l2,Colchester United,19,0.03089,11.38104
+League Two,l2,Colchester United,20,0.02257,11.38104
+League Two,l2,Colchester United,21,0.01575,11.38104
+League Two,l2,Colchester United,22,0.01107,11.38104
+League Two,l2,Colchester United,23,0.00653,11.38104
+League Two,l2,Colchester United,24,0.00331,11.38104
+League Two,l2,Crawley Town,1,0.00012,19.09893
+League Two,l2,Crawley Town,2,0.00031,19.09893
+League Two,l2,Crawley Town,3,0.00073,19.09893
+League Two,l2,Crawley Town,4,0.00119,19.09893
+League Two,l2,Crawley Town,5,0.00221,19.09893
+League Two,l2,Crawley Town,6,0.00302,19.09893
+League Two,l2,Crawley Town,7,0.0044,19.09893
+League Two,l2,Crawley Town,8,0.0058,19.09893
+League Two,l2,Crawley Town,9,0.00869,19.09893
+League Two,l2,Crawley Town,10,0.01212,19.09893
+League Two,l2,Crawley Town,11,0.01458,19.09893
+League Two,l2,Crawley Town,12,0.02037,19.09893
+League Two,l2,Crawley Town,13,0.02523,19.09893
+League Two,l2,Crawley Town,14,0.03453,19.09893
+League Two,l2,Crawley Town,15,0.04353,19.09893
+League Two,l2,Crawley Town,16,0.05288,19.09893
+League Two,l2,Crawley Town,17,0.06578,19.09893
+League Two,l2,Crawley Town,18,0.0773,19.09893
+League Two,l2,Crawley Town,19,0.08932,19.09893
+League Two,l2,Crawley Town,20,0.09851,19.09893
+League Two,l2,Crawley Town,21,0.10573,19.09893
+League Two,l2,Crawley Town,22,0.11167,19.09893
+League Two,l2,Crawley Town,23,0.11133,19.09893
+League Two,l2,Crawley Town,24,0.11065,19.09893
+League Two,l2,Crewe Alexandra,1,0.02931,9.79593
+League Two,l2,Crewe Alexandra,2,0.04048,9.79593
+League Two,l2,Crewe Alexandra,3,0.04829,9.79593
+League Two,l2,Crewe Alexandra,4,0.05573,9.79593
+League Two,l2,Crewe Alexandra,5,0.06009,9.79593
+League Two,l2,Crewe Alexandra,6,0.06404,9.79593
+League Two,l2,Crewe Alexandra,7,0.06579,9.79593
+League Two,l2,Crewe Alexandra,8,0.0672,9.79593
+League Two,l2,Crewe Alexandra,9,0.06644,9.79593
+League Two,l2,Crewe Alexandra,10,0.06853,9.79593
+League Two,l2,Crewe Alexandra,11,0.06393,9.79593
+League Two,l2,Crewe Alexandra,12,0.0614,9.79593
+League Two,l2,Crewe Alexandra,13,0.0595,9.79593
+League Two,l2,Crewe Alexandra,14,0.05372,9.79593
+League Two,l2,Crewe Alexandra,15,0.04709,9.79593
+League Two,l2,Crewe Alexandra,16,0.04045,9.79593
+League Two,l2,Crewe Alexandra,17,0.03154,9.79593
+League Two,l2,Crewe Alexandra,18,0.02507,9.79593
+League Two,l2,Crewe Alexandra,19,0.01895,9.79593
+League Two,l2,Crewe Alexandra,20,0.01285,9.79593
+League Two,l2,Crewe Alexandra,21,0.0094,9.79593
+League Two,l2,Crewe Alexandra,22,0.00554,9.79593
+League Two,l2,Crewe Alexandra,23,0.00298,9.79593
+League Two,l2,Crewe Alexandra,24,0.00168,9.79593
+League Two,l2,Exeter City,1,0.02677,9.88017
+League Two,l2,Exeter City,2,0.03956,9.88017
+League Two,l2,Exeter City,3,0.04845,9.88017
+League Two,l2,Exeter City,4,0.05395,9.88017
+League Two,l2,Exeter City,5,0.05884,9.88017
+League Two,l2,Exeter City,6,0.06182,9.88017
+League Two,l2,Exeter City,7,0.06644,9.88017
+League Two,l2,Exeter City,8,0.06644,9.88017
+League Two,l2,Exeter City,9,0.06862,9.88017
+League Two,l2,Exeter City,10,0.06841,9.88017
+League Two,l2,Exeter City,11,0.06451,9.88017
+League Two,l2,Exeter City,12,0.06326,9.88017
+League Two,l2,Exeter City,13,0.05856,9.88017
+League Two,l2,Exeter City,14,0.056,9.88017
+League Two,l2,Exeter City,15,0.04798,9.88017
+League Two,l2,Exeter City,16,0.04113,9.88017
+League Two,l2,Exeter City,17,0.0317,9.88017
+League Two,l2,Exeter City,18,0.02485,9.88017
+League Two,l2,Exeter City,19,0.01924,9.88017
+League Two,l2,Exeter City,20,0.01348,9.88017
+League Two,l2,Exeter City,21,0.00929,9.88017
+League Two,l2,Exeter City,22,0.00591,9.88017
+League Two,l2,Exeter City,23,0.00349,9.88017
+League Two,l2,Exeter City,24,0.0013,9.88017
+League Two,l2,Fleetwood Town,1,0.03664,9.19028
+League Two,l2,Fleetwood Town,2,0.04983,9.19028
+League Two,l2,Fleetwood Town,3,0.05803,9.19028
+League Two,l2,Fleetwood Town,4,0.06307,9.19028
+League Two,l2,Fleetwood Town,5,0.06723,9.19028
+League Two,l2,Fleetwood Town,6,0.06913,9.19028
+League Two,l2,Fleetwood Town,7,0.06878,9.19028
+League Two,l2,Fleetwood Town,8,0.06757,9.19028
+League Two,l2,Fleetwood Town,9,0.0681,9.19028
+League Two,l2,Fleetwood Town,10,0.06483,9.19028
+League Two,l2,Fleetwood Town,11,0.06105,9.19028
+League Two,l2,Fleetwood Town,12,0.05894,9.19028
+League Two,l2,Fleetwood Town,13,0.05475,9.19028
+League Two,l2,Fleetwood Town,14,0.04669,9.19028
+League Two,l2,Fleetwood Town,15,0.04088,9.19028
+League Two,l2,Fleetwood Town,16,0.03544,9.19028
+League Two,l2,Fleetwood Town,17,0.0279,9.19028
+League Two,l2,Fleetwood Town,18,0.02014,9.19028
+League Two,l2,Fleetwood Town,19,0.01517,9.19028
+League Two,l2,Fleetwood Town,20,0.01095,9.19028
+League Two,l2,Fleetwood Town,21,0.00705,9.19028
+League Two,l2,Fleetwood Town,22,0.00438,9.19028
+League Two,l2,Fleetwood Town,23,0.00228,9.19028
+League Two,l2,Fleetwood Town,24,0.00117,9.19028
+League Two,l2,Gillingham,1,0.00017,18.776200000000003
+League Two,l2,Gillingham,2,0.00055,18.776200000000003
+League Two,l2,Gillingham,3,0.00093,18.776200000000003
+League Two,l2,Gillingham,4,0.00127,18.776200000000003
+League Two,l2,Gillingham,5,0.00226,18.776200000000003
+League Two,l2,Gillingham,6,0.00371,18.776200000000003
+League Two,l2,Gillingham,7,0.00503,18.776200000000003
+League Two,l2,Gillingham,8,0.00747,18.776200000000003
+League Two,l2,Gillingham,9,0.0098,18.776200000000003
+League Two,l2,Gillingham,10,0.013,18.776200000000003
+League Two,l2,Gillingham,11,0.017,18.776200000000003
+League Two,l2,Gillingham,12,0.02231,18.776200000000003
+League Two,l2,Gillingham,13,0.02895,18.776200000000003
+League Two,l2,Gillingham,14,0.03646,18.776200000000003
+League Two,l2,Gillingham,15,0.04709,18.776200000000003
+League Two,l2,Gillingham,16,0.05707,18.776200000000003
+League Two,l2,Gillingham,17,0.07131,18.776200000000003
+League Two,l2,Gillingham,18,0.08304,18.776200000000003
+League Two,l2,Gillingham,19,0.09205,18.776200000000003
+League Two,l2,Gillingham,20,0.09816,18.776200000000003
+League Two,l2,Gillingham,21,0.10157,18.776200000000003
+League Two,l2,Gillingham,22,0.10497,18.776200000000003
+League Two,l2,Gillingham,23,0.10202,18.776200000000003
+League Two,l2,Gillingham,24,0.09381,18.776200000000003
+League Two,l2,Grimsby Town,1,0.04501,8.75798
+League Two,l2,Grimsby Town,2,0.05696,8.75798
+League Two,l2,Grimsby Town,3,0.06463,8.75798
+League Two,l2,Grimsby Town,4,0.06986,8.75798
+League Two,l2,Grimsby Town,5,0.07018,8.75798
+League Two,l2,Grimsby Town,6,0.07139,8.75798
+League Two,l2,Grimsby Town,7,0.07088,8.75798
+League Two,l2,Grimsby Town,8,0.06789,8.75798
+League Two,l2,Grimsby Town,9,0.06596,8.75798
+League Two,l2,Grimsby Town,10,0.06332,8.75798
+League Two,l2,Grimsby Town,11,0.06001,8.75798
+League Two,l2,Grimsby Town,12,0.055,8.75798
+League Two,l2,Grimsby Town,13,0.04976,8.75798
+League Two,l2,Grimsby Town,14,0.04368,8.75798
+League Two,l2,Grimsby Town,15,0.03673,8.75798
+League Two,l2,Grimsby Town,16,0.03111,8.75798
+League Two,l2,Grimsby Town,17,0.02487,8.75798
+League Two,l2,Grimsby Town,18,0.01782,8.75798
+League Two,l2,Grimsby Town,19,0.01273,8.75798
+League Two,l2,Grimsby Town,20,0.00913,8.75798
+League Two,l2,Grimsby Town,21,0.00624,8.75798
+League Two,l2,Grimsby Town,22,0.00402,8.75798
+League Two,l2,Grimsby Town,23,0.00204,8.75798
+League Two,l2,Grimsby Town,24,0.00078,8.75798
+League Two,l2,Newport County,1,5e-05,20.041619999999998
+League Two,l2,Newport County,2,0.00017,20.041619999999998
+League Two,l2,Newport County,3,0.00031,20.041619999999998
+League Two,l2,Newport County,4,0.00057,20.041619999999998
+League Two,l2,Newport County,5,0.00091,20.041619999999998
+League Two,l2,Newport County,6,0.00159,20.041619999999998
+League Two,l2,Newport County,7,0.00254,20.041619999999998
+League Two,l2,Newport County,8,0.00318,20.041619999999998
+League Two,l2,Newport County,9,0.00496,20.041619999999998
+League Two,l2,Newport County,10,0.00721,20.041619999999998
+League Two,l2,Newport County,11,0.00972,20.041619999999998
+League Two,l2,Newport County,12,0.0131,20.041619999999998
+League Two,l2,Newport County,13,0.01791,20.041619999999998
+League Two,l2,Newport County,14,0.02338,20.041619999999998
+League Two,l2,Newport County,15,0.03133,20.041619999999998
+League Two,l2,Newport County,16,0.04285,20.041619999999998
+League Two,l2,Newport County,17,0.05279,20.041619999999998
+League Two,l2,Newport County,18,0.0672,20.041619999999998
+League Two,l2,Newport County,19,0.07995,20.041619999999998
+League Two,l2,Newport County,20,0.09584,20.041619999999998
+League Two,l2,Newport County,21,0.11125,20.041619999999998
+League Two,l2,Newport County,22,0.12408,20.041619999999998
+League Two,l2,Newport County,23,0.14338,20.041619999999998
+League Two,l2,Newport County,24,0.16573,20.041619999999998
+League Two,l2,Northampton Town,1,0.01592,11.15475
+League Two,l2,Northampton Town,2,0.02572,11.15475
+League Two,l2,Northampton Town,3,0.03293,11.15475
+League Two,l2,Northampton Town,4,0.04028,11.15475
+League Two,l2,Northampton Town,5,0.04772,11.15475
+League Two,l2,Northampton Town,6,0.05052,11.15475
+League Two,l2,Northampton Town,7,0.05653,11.15475
+League Two,l2,Northampton Town,8,0.05983,11.15475
+League Two,l2,Northampton Town,9,0.06327,11.15475
+League Two,l2,Northampton Town,10,0.06482,11.15475
+League Two,l2,Northampton Town,11,0.06696,11.15475
+League Two,l2,Northampton Town,12,0.06679,11.15475
+League Two,l2,Northampton Town,13,0.06439,11.15475
+League Two,l2,Northampton Town,14,0.06379,11.15475
+League Two,l2,Northampton Town,15,0.05985,11.15475
+League Two,l2,Northampton Town,16,0.0539,11.15475
+League Two,l2,Northampton Town,17,0.04488,11.15475
+League Two,l2,Northampton Town,18,0.03651,11.15475
+League Two,l2,Northampton Town,19,0.02871,11.15475
+League Two,l2,Northampton Town,20,0.02204,11.15475
+League Two,l2,Northampton Town,21,0.01521,11.15475
+League Two,l2,Northampton Town,22,0.01029,11.15475
+League Two,l2,Northampton Town,23,0.00612,11.15475
+League Two,l2,Northampton Town,24,0.00302,11.15475
+League Two,l2,Oldham Athletic,1,0.01872,10.64927
+League Two,l2,Oldham Athletic,2,0.03033,10.64927
+League Two,l2,Oldham Athletic,3,0.03835,10.64927
+League Two,l2,Oldham Athletic,4,0.04569,10.64927
+League Two,l2,Oldham Athletic,5,0.05117,10.64927
+League Two,l2,Oldham Athletic,6,0.05712,10.64927
+League Two,l2,Oldham Athletic,7,0.06029,10.64927
+League Two,l2,Oldham Athletic,8,0.06376,10.64927
+League Two,l2,Oldham Athletic,9,0.065,10.64927
+League Two,l2,Oldham Athletic,10,0.06723,10.64927
+League Two,l2,Oldham Athletic,11,0.06526,10.64927
+League Two,l2,Oldham Athletic,12,0.06769,10.64927
+League Two,l2,Oldham Athletic,13,0.06458,10.64927
+League Two,l2,Oldham Athletic,14,0.05996,10.64927
+League Two,l2,Oldham Athletic,15,0.05495,10.64927
+League Two,l2,Oldham Athletic,16,0.04752,10.64927
+League Two,l2,Oldham Athletic,17,0.03977,10.64927
+League Two,l2,Oldham Athletic,18,0.03249,10.64927
+League Two,l2,Oldham Athletic,19,0.02424,10.64927
+League Two,l2,Oldham Athletic,20,0.01833,10.64927
+League Two,l2,Oldham Athletic,21,0.01269,10.64927
+League Two,l2,Oldham Athletic,22,0.00794,10.64927
+League Two,l2,Oldham Athletic,23,0.00491,10.64927
+League Two,l2,Oldham Athletic,24,0.00201,10.64927
+League Two,l2,Port Vale,1,0.02796,9.872330000000002
+League Two,l2,Port Vale,2,0.03932,9.872330000000002
+League Two,l2,Port Vale,3,0.04737,9.872330000000002
+League Two,l2,Port Vale,4,0.055,9.872330000000002
+League Two,l2,Port Vale,5,0.06015,9.872330000000002
+League Two,l2,Port Vale,6,0.06279,9.872330000000002
+League Two,l2,Port Vale,7,0.0656,9.872330000000002
+League Two,l2,Port Vale,8,0.06748,9.872330000000002
+League Two,l2,Port Vale,9,0.06702,9.872330000000002
+League Two,l2,Port Vale,10,0.06565,9.872330000000002
+League Two,l2,Port Vale,11,0.066,9.872330000000002
+League Two,l2,Port Vale,12,0.06257,9.872330000000002
+League Two,l2,Port Vale,13,0.05812,9.872330000000002
+League Two,l2,Port Vale,14,0.05467,9.872330000000002
+League Two,l2,Port Vale,15,0.04808,9.872330000000002
+League Two,l2,Port Vale,16,0.04027,9.872330000000002
+League Two,l2,Port Vale,17,0.03322,9.872330000000002
+League Two,l2,Port Vale,18,0.02636,9.872330000000002
+League Two,l2,Port Vale,19,0.01903,9.872330000000002
+League Two,l2,Port Vale,20,0.01345,9.872330000000002
+League Two,l2,Port Vale,21,0.0094,9.872330000000002
+League Two,l2,Port Vale,22,0.00579,9.872330000000002
+League Two,l2,Port Vale,23,0.00326,9.872330000000002
+League Two,l2,Port Vale,24,0.00144,9.872330000000002
+League Two,l2,Rochdale,1,0.00035,17.969589999999997
+League Two,l2,Rochdale,2,0.00081,17.969589999999997
+League Two,l2,Rochdale,3,0.00171,17.969589999999997
+League Two,l2,Rochdale,4,0.00286,17.969589999999997
+League Two,l2,Rochdale,5,0.00411,17.969589999999997
+League Two,l2,Rochdale,6,0.00618,17.969589999999997
+League Two,l2,Rochdale,7,0.00784,17.969589999999997
+League Two,l2,Rochdale,8,0.01043,17.969589999999997
+League Two,l2,Rochdale,9,0.01487,17.969589999999997
+League Two,l2,Rochdale,10,0.0184,17.969589999999997
+League Two,l2,Rochdale,11,0.02335,17.969589999999997
+League Two,l2,Rochdale,12,0.03004,17.969589999999997
+League Two,l2,Rochdale,13,0.03685,17.969589999999997
+League Two,l2,Rochdale,14,0.04509,17.969589999999997
+League Two,l2,Rochdale,15,0.05558,17.969589999999997
+League Two,l2,Rochdale,16,0.06701,17.969589999999997
+League Two,l2,Rochdale,17,0.07693,17.969589999999997
+League Two,l2,Rochdale,18,0.08328,17.969589999999997
+League Two,l2,Rochdale,19,0.08949,17.969589999999997
+League Two,l2,Rochdale,20,0.09091,17.969589999999997
+League Two,l2,Rochdale,21,0.09229,17.969589999999997
+League Two,l2,Rochdale,22,0.08839,17.969589999999997
+League Two,l2,Rochdale,23,0.08178,17.969589999999997
+League Two,l2,Rochdale,24,0.07145,17.969589999999997
+League Two,l2,Rotherham United,1,0.17211,5.24189
+League Two,l2,Rotherham United,2,0.14266,5.24189
+League Two,l2,Rotherham United,3,0.1193,5.24189
+League Two,l2,Rotherham United,4,0.09984,5.24189
+League Two,l2,Rotherham United,5,0.08487,5.24189
+League Two,l2,Rotherham United,6,0.06998,5.24189
+League Two,l2,Rotherham United,7,0.06199,5.24189
+League Two,l2,Rotherham United,8,0.05185,5.24189
+League Two,l2,Rotherham United,9,0.04327,5.24189
+League Two,l2,Rotherham United,10,0.03521,5.24189
+League Two,l2,Rotherham United,11,0.0297,5.24189
+League Two,l2,Rotherham United,12,0.02346,5.24189
+League Two,l2,Rotherham United,13,0.01871,5.24189
+League Two,l2,Rotherham United,14,0.01509,5.24189
+League Two,l2,Rotherham United,15,0.01097,5.24189
+League Two,l2,Rotherham United,16,0.00782,5.24189
+League Two,l2,Rotherham United,17,0.00522,5.24189
+League Two,l2,Rotherham United,18,0.0034,5.24189
+League Two,l2,Rotherham United,19,0.00216,5.24189
+League Two,l2,Rotherham United,20,0.00133,5.24189
+League Two,l2,Rotherham United,21,0.00067,5.24189
+League Two,l2,Rotherham United,22,0.00031,5.24189
+League Two,l2,Rotherham United,23,6e-05,5.24189
+League Two,l2,Rotherham United,24,2e-05,5.24189
+League Two,l2,Salford City,1,0.06608,7.750109999999999
+League Two,l2,Salford City,2,0.07664,7.750109999999999
+League Two,l2,Salford City,3,0.08252,7.750109999999999
+League Two,l2,Salford City,4,0.08106,7.750109999999999
+League Two,l2,Salford City,5,0.07865,7.750109999999999
+League Two,l2,Salford City,6,0.07671,7.750109999999999
+League Two,l2,Salford City,7,0.07064,7.750109999999999
+League Two,l2,Salford City,8,0.06856,7.750109999999999
+League Two,l2,Salford City,9,0.0619,7.750109999999999
+League Two,l2,Salford City,10,0.05794,7.750109999999999
+League Two,l2,Salford City,11,0.05392,7.750109999999999
+League Two,l2,Salford City,12,0.04693,7.750109999999999
+League Two,l2,Salford City,13,0.04082,7.750109999999999
+League Two,l2,Salford City,14,0.03421,7.750109999999999
+League Two,l2,Salford City,15,0.02894,7.750109999999999
+League Two,l2,Salford City,16,0.02277,7.750109999999999
+League Two,l2,Salford City,17,0.01703,7.750109999999999
+League Two,l2,Salford City,18,0.01309,7.750109999999999
+League Two,l2,Salford City,19,0.0086,7.750109999999999
+League Two,l2,Salford City,20,0.00567,7.750109999999999
+League Two,l2,Salford City,21,0.00342,7.750109999999999
+League Two,l2,Salford City,22,0.00227,7.750109999999999
+League Two,l2,Salford City,23,0.00113,7.750109999999999
+League Two,l2,Salford City,24,0.0005,7.750109999999999
+League Two,l2,Shrewsbury Town,1,0.00232,14.94452
+League Two,l2,Shrewsbury Town,2,0.00483,14.94452
+League Two,l2,Shrewsbury Town,3,0.00862,14.94452
+League Two,l2,Shrewsbury Town,4,0.01131,14.94452
+League Two,l2,Shrewsbury Town,5,0.01583,14.94452
+League Two,l2,Shrewsbury Town,6,0.01959,14.94452
+League Two,l2,Shrewsbury Town,7,0.02415,14.94452
+League Two,l2,Shrewsbury Town,8,0.02982,14.94452
+League Two,l2,Shrewsbury Town,9,0.0357,14.94452
+League Two,l2,Shrewsbury Town,10,0.04108,14.94452
+League Two,l2,Shrewsbury Town,11,0.04825,14.94452
+League Two,l2,Shrewsbury Town,12,0.05616,14.94452
+League Two,l2,Shrewsbury Town,13,0.06471,14.94452
+League Two,l2,Shrewsbury Town,14,0.06984,14.94452
+League Two,l2,Shrewsbury Town,15,0.07644,14.94452
+League Two,l2,Shrewsbury Town,16,0.07801,14.94452
+League Two,l2,Shrewsbury Town,17,0.07752,14.94452
+League Two,l2,Shrewsbury Town,18,0.07456,14.94452
+League Two,l2,Shrewsbury Town,19,0.06689,14.94452
+League Two,l2,Shrewsbury Town,20,0.05772,14.94452
+League Two,l2,Shrewsbury Town,21,0.05033,14.94452
+League Two,l2,Shrewsbury Town,22,0.03878,14.94452
+League Two,l2,Shrewsbury Town,23,0.02966,14.94452
+League Two,l2,Shrewsbury Town,24,0.01788,14.94452
+League Two,l2,Swindon Town,1,0.18238,5.167350000000001
+League Two,l2,Swindon Town,2,0.14546,5.167350000000001
+League Two,l2,Swindon Town,3,0.12044,5.167350000000001
+League Two,l2,Swindon Town,4,0.09886,5.167350000000001
+League Two,l2,Swindon Town,5,0.08019,5.167350000000001
+League Two,l2,Swindon Town,6,0.07038,5.167350000000001
+League Two,l2,Swindon Town,7,0.058,5.167350000000001
+League Two,l2,Swindon Town,8,0.04938,5.167350000000001
+League Two,l2,Swindon Town,9,0.04195,5.167350000000001
+League Two,l2,Swindon Town,10,0.0344,5.167350000000001
+League Two,l2,Swindon Town,11,0.02913,5.167350000000001
+League Two,l2,Swindon Town,12,0.0243,5.167350000000001
+League Two,l2,Swindon Town,13,0.01888,5.167350000000001
+League Two,l2,Swindon Town,14,0.01442,5.167350000000001
+League Two,l2,Swindon Town,15,0.01037,5.167350000000001
+League Two,l2,Swindon Town,16,0.00756,5.167350000000001
+League Two,l2,Swindon Town,17,0.00506,5.167350000000001
+League Two,l2,Swindon Town,18,0.00363,5.167350000000001
+League Two,l2,Swindon Town,19,0.00235,5.167350000000001
+League Two,l2,Swindon Town,20,0.0014,5.167350000000001
+League Two,l2,Swindon Town,21,0.00088,5.167350000000001
+League Two,l2,Swindon Town,22,0.00035,5.167350000000001
+League Two,l2,Swindon Town,23,0.0001,5.167350000000001
+League Two,l2,Swindon Town,24,0.00013,5.167350000000001
+League Two,l2,Tranmere Rovers,1,1e-05,20.17383
+League Two,l2,Tranmere Rovers,2,0.00015,20.17383
+League Two,l2,Tranmere Rovers,3,0.0003,20.17383
+League Two,l2,Tranmere Rovers,4,0.00052,20.17383
+League Two,l2,Tranmere Rovers,5,0.00083,20.17383
+League Two,l2,Tranmere Rovers,6,0.00133,20.17383
+League Two,l2,Tranmere Rovers,7,0.00245,20.17383
+League Two,l2,Tranmere Rovers,8,0.00334,20.17383
+League Two,l2,Tranmere Rovers,9,0.00455,20.17383
+League Two,l2,Tranmere Rovers,10,0.00621,20.17383
+League Two,l2,Tranmere Rovers,11,0.00913,20.17383
+League Two,l2,Tranmere Rovers,12,0.01196,20.17383
+League Two,l2,Tranmere Rovers,13,0.01747,20.17383
+League Two,l2,Tranmere Rovers,14,0.02164,20.17383
+League Two,l2,Tranmere Rovers,15,0.03028,20.17383
+League Two,l2,Tranmere Rovers,16,0.03922,20.17383
+League Two,l2,Tranmere Rovers,17,0.05069,20.17383
+League Two,l2,Tranmere Rovers,18,0.06613,20.17383
+League Two,l2,Tranmere Rovers,19,0.07932,20.17383
+League Two,l2,Tranmere Rovers,20,0.09552,20.17383
+League Two,l2,Tranmere Rovers,21,0.10954,20.17383
+League Two,l2,Tranmere Rovers,22,0.12699,20.17383
+League Two,l2,Tranmere Rovers,23,0.146,20.17383
+League Two,l2,Tranmere Rovers,24,0.17642,20.17383
+League Two,l2,Walsall,1,0.00047,17.51857
+League Two,l2,Walsall,2,0.00141,17.51857
+League Two,l2,Walsall,3,0.00208,17.51857
+League Two,l2,Walsall,4,0.00346,17.51857
+League Two,l2,Walsall,5,0.00519,17.51857
+League Two,l2,Walsall,6,0.00725,17.51857
+League Two,l2,Walsall,7,0.00994,17.51857
+League Two,l2,Walsall,8,0.01298,17.51857
+League Two,l2,Walsall,9,0.01662,17.51857
+League Two,l2,Walsall,10,0.02082,17.51857
+League Two,l2,Walsall,11,0.02778,17.51857
+League Two,l2,Walsall,12,0.03325,17.51857
+League Two,l2,Walsall,13,0.0409,17.51857
+League Two,l2,Walsall,14,0.05008,17.51857
+League Two,l2,Walsall,15,0.05918,17.51857
+League Two,l2,Walsall,16,0.07073,17.51857
+League Two,l2,Walsall,17,0.07954,17.51857
+League Two,l2,Walsall,18,0.08626,17.51857
+League Two,l2,Walsall,19,0.09022,17.51857
+League Two,l2,Walsall,20,0.08915,17.51857
+League Two,l2,Walsall,21,0.08585,17.51857
+League Two,l2,Walsall,22,0.08034,17.51857
+League Two,l2,Walsall,23,0.0706,17.51857
+League Two,l2,Walsall,24,0.0559,17.51857
+League Two,l2,York City,1,7e-05,19.82673
+League Two,l2,York City,2,0.00022,19.82673
+League Two,l2,York City,3,0.0005,19.82673
+League Two,l2,York City,4,0.00065,19.82673
+League Two,l2,York City,5,0.001,19.82673
+League Two,l2,York City,6,0.00196,19.82673
+League Two,l2,York City,7,0.00286,19.82673
+League Two,l2,York City,8,0.00386,19.82673
+League Two,l2,York City,9,0.00559,19.82673
+League Two,l2,York City,10,0.00793,19.82673
+League Two,l2,York City,11,0.01055,19.82673
+League Two,l2,York City,12,0.01416,19.82673
+League Two,l2,York City,13,0.01914,19.82673
+League Two,l2,York City,14,0.02575,19.82673
+League Two,l2,York City,15,0.03464,19.82673
+League Two,l2,York City,16,0.04422,19.82673
+League Two,l2,York City,17,0.05685,19.82673
+League Two,l2,York City,18,0.06933,19.82673
+League Two,l2,York City,19,0.08384,19.82673
+League Two,l2,York City,20,0.09895,19.82673
+League Two,l2,York City,21,0.1105,19.82673
+League Two,l2,York City,22,0.1236,19.82673
+League Two,l2,York City,23,0.13553,19.82673
+League Two,l2,York City,24,0.1483,19.82673

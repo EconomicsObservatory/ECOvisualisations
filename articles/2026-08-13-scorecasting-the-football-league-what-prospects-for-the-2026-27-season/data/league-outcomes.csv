@@ -1,0 +1,313 @@
+team,band,band_detail,probability,league,league_code,sort_prom,sort_playoffs,sort_extra_playoffs,sort_releg,band_order
+West Ham United,Automatic promotion,1st-2nd,0.87756,Championship,ch,0.87756,0.11868,0.00292,0.0,0
+Wolverhampton Wanderers,Automatic promotion,1st-2nd,0.5318,Championship,ch,0.5318,0.42372,0.02872,0.0,0
+Burnley,Automatic promotion,1st-2nd,0.35331,Championship,ch,0.35331,0.55505,0.05372,8e-05,0
+Southampton,Automatic promotion,1st-2nd,0.10656,Championship,ch,0.10656,0.57632,0.14005,0.00073,0
+Wrexham,Automatic promotion,1st-2nd,0.04708,Championship,ch,0.04708,0.49471,0.18038,0.00108,0
+Middlesbrough,Automatic promotion,1st-2nd,0.02645,Championship,ch,0.02645,0.35194,0.1826,0.00636,0
+Sheffield United,Automatic promotion,1st-2nd,0.02068,Championship,ch,0.02068,0.31805,0.18558,0.00741,0
+Millwall,Automatic promotion,1st-2nd,0.00934,Championship,ch,0.00934,0.2003,0.16231,0.01769,0
+Cardiff City,Automatic promotion,1st-2nd,0.00816,Championship,ch,0.00816,0.18262,0.1506,0.02253,0
+West Bromwich Albion,Automatic promotion,1st-2nd,0.00561,Championship,ch,0.00561,0.1578,0.13831,0.02813,0
+Blackburn Rovers,Automatic promotion,1st-2nd,0.0038,Championship,ch,0.0038,0.12333,0.12061,0.04082,0
+Bristol City,Automatic promotion,1st-2nd,0.00314,Championship,ch,0.00314,0.11066,0.11336,0.0479,0
+Norwich City,Automatic promotion,1st-2nd,0.00166,Championship,ch,0.00166,0.07386,0.08671,0.07593,0
+Birmingham City,Automatic promotion,1st-2nd,0.00098,Championship,ch,0.00098,0.05231,0.06931,0.09786,0
+Swansea City,Automatic promotion,1st-2nd,0.00073,Championship,ch,0.00073,0.05052,0.06715,0.10279,0
+Preston North End,Automatic promotion,1st-2nd,0.0008,Championship,ch,0.0008,0.04582,0.06072,0.11155,0
+Watford,Automatic promotion,1st-2nd,0.00077,Championship,ch,0.00077,0.04567,0.0641,0.10917,0
+Portsmouth,Automatic promotion,1st-2nd,0.00058,Championship,ch,0.00058,0.03626,0.05204,0.13514,0
+Derby County,Automatic promotion,1st-2nd,0.00023,Championship,ch,0.00023,0.02339,0.0388,0.16936,0
+Charlton Athletic,Automatic promotion,1st-2nd,0.0003,Championship,ch,0.0003,0.02024,0.03331,0.20269,0
+Queens Park Rangers,Automatic promotion,1st-2nd,0.00033,Championship,ch,0.00033,0.02073,0.03511,0.20049,0
+Stoke City,Automatic promotion,1st-2nd,0.00013,Championship,ch,0.00013,0.01688,0.03001,0.21963,0
+Lincoln City,Automatic promotion,1st-2nd,0.0,Championship,ch,0.0,0.00081,0.00283,0.62876,0
+Bolton Wanderers,Automatic promotion,1st-2nd,0.0,Championship,ch,0.0,0.00033,0.00075,0.7739,0
+West Ham United,Playoffs,3rd-6th,0.11868,Championship,ch,0.87756,0.11868,0.00292,0.0,1
+Wolverhampton Wanderers,Playoffs,3rd-6th,0.42372,Championship,ch,0.5318,0.42372,0.02872,0.0,1
+Burnley,Playoffs,3rd-6th,0.55505,Championship,ch,0.35331,0.55505,0.05372,8e-05,1
+Southampton,Playoffs,3rd-6th,0.57632,Championship,ch,0.10656,0.57632,0.14005,0.00073,1
+Wrexham,Playoffs,3rd-6th,0.49471,Championship,ch,0.04708,0.49471,0.18038,0.00108,1
+Middlesbrough,Playoffs,3rd-6th,0.35194,Championship,ch,0.02645,0.35194,0.1826,0.00636,1
+Sheffield United,Playoffs,3rd-6th,0.31805,Championship,ch,0.02068,0.31805,0.18558,0.00741,1
+Millwall,Playoffs,3rd-6th,0.2003,Championship,ch,0.00934,0.2003,0.16231,0.01769,1
+Cardiff City,Playoffs,3rd-6th,0.18262,Championship,ch,0.00816,0.18262,0.1506,0.02253,1
+West Bromwich Albion,Playoffs,3rd-6th,0.1578,Championship,ch,0.00561,0.1578,0.13831,0.02813,1
+Blackburn Rovers,Playoffs,3rd-6th,0.12333,Championship,ch,0.0038,0.12333,0.12061,0.04082,1
+Bristol City,Playoffs,3rd-6th,0.11066,Championship,ch,0.00314,0.11066,0.11336,0.0479,1
+Norwich City,Playoffs,3rd-6th,0.07386,Championship,ch,0.00166,0.07386,0.08671,0.07593,1
+Birmingham City,Playoffs,3rd-6th,0.05231,Championship,ch,0.00098,0.05231,0.06931,0.09786,1
+Swansea City,Playoffs,3rd-6th,0.05052,Championship,ch,0.00073,0.05052,0.06715,0.10279,1
+Preston North End,Playoffs,3rd-6th,0.04582,Championship,ch,0.0008,0.04582,0.06072,0.11155,1
+Watford,Playoffs,3rd-6th,0.04567,Championship,ch,0.00077,0.04567,0.0641,0.10917,1
+Portsmouth,Playoffs,3rd-6th,0.03626,Championship,ch,0.00058,0.03626,0.05204,0.13514,1
+Derby County,Playoffs,3rd-6th,0.02339,Championship,ch,0.00023,0.02339,0.0388,0.16936,1
+Charlton Athletic,Playoffs,3rd-6th,0.02024,Championship,ch,0.0003,0.02024,0.03331,0.20269,1
+Queens Park Rangers,Playoffs,3rd-6th,0.02073,Championship,ch,0.00033,0.02073,0.03511,0.20049,1
+Stoke City,Playoffs,3rd-6th,0.01688,Championship,ch,0.00013,0.01688,0.03001,0.21963,1
+Lincoln City,Playoffs,3rd-6th,0.00081,Championship,ch,0.0,0.00081,0.00283,0.62876,1
+Bolton Wanderers,Playoffs,3rd-6th,0.00033,Championship,ch,0.0,0.00033,0.00075,0.7739,1
+West Ham United,Playoff eliminators,7th-8th,0.00292,Championship,ch,0.87756,0.11868,0.00292,0.0,2
+Wolverhampton Wanderers,Playoff eliminators,7th-8th,0.02872,Championship,ch,0.5318,0.42372,0.02872,0.0,2
+Burnley,Playoff eliminators,7th-8th,0.05372,Championship,ch,0.35331,0.55505,0.05372,8e-05,2
+Southampton,Playoff eliminators,7th-8th,0.14005,Championship,ch,0.10656,0.57632,0.14005,0.00073,2
+Wrexham,Playoff eliminators,7th-8th,0.18038,Championship,ch,0.04708,0.49471,0.18038,0.00108,2
+Middlesbrough,Playoff eliminators,7th-8th,0.1826,Championship,ch,0.02645,0.35194,0.1826,0.00636,2
+Sheffield United,Playoff eliminators,7th-8th,0.18558,Championship,ch,0.02068,0.31805,0.18558,0.00741,2
+Millwall,Playoff eliminators,7th-8th,0.16231,Championship,ch,0.00934,0.2003,0.16231,0.01769,2
+Cardiff City,Playoff eliminators,7th-8th,0.1506,Championship,ch,0.00816,0.18262,0.1506,0.02253,2
+West Bromwich Albion,Playoff eliminators,7th-8th,0.13831,Championship,ch,0.00561,0.1578,0.13831,0.02813,2
+Blackburn Rovers,Playoff eliminators,7th-8th,0.12061,Championship,ch,0.0038,0.12333,0.12061,0.04082,2
+Bristol City,Playoff eliminators,7th-8th,0.11336,Championship,ch,0.00314,0.11066,0.11336,0.0479,2
+Norwich City,Playoff eliminators,7th-8th,0.08671,Championship,ch,0.00166,0.07386,0.08671,0.07593,2
+Birmingham City,Playoff eliminators,7th-8th,0.06931,Championship,ch,0.00098,0.05231,0.06931,0.09786,2
+Swansea City,Playoff eliminators,7th-8th,0.06715,Championship,ch,0.00073,0.05052,0.06715,0.10279,2
+Preston North End,Playoff eliminators,7th-8th,0.06072,Championship,ch,0.0008,0.04582,0.06072,0.11155,2
+Watford,Playoff eliminators,7th-8th,0.0641,Championship,ch,0.00077,0.04567,0.0641,0.10917,2
+Portsmouth,Playoff eliminators,7th-8th,0.05204,Championship,ch,0.00058,0.03626,0.05204,0.13514,2
+Derby County,Playoff eliminators,7th-8th,0.0388,Championship,ch,0.00023,0.02339,0.0388,0.16936,2
+Charlton Athletic,Playoff eliminators,7th-8th,0.03331,Championship,ch,0.0003,0.02024,0.03331,0.20269,2
+Queens Park Rangers,Playoff eliminators,7th-8th,0.03511,Championship,ch,0.00033,0.02073,0.03511,0.20049,2
+Stoke City,Playoff eliminators,7th-8th,0.03001,Championship,ch,0.00013,0.01688,0.03001,0.21963,2
+Lincoln City,Playoff eliminators,7th-8th,0.00283,Championship,ch,0.0,0.00081,0.00283,0.62876,2
+Bolton Wanderers,Playoff eliminators,7th-8th,0.00075,Championship,ch,0.0,0.00033,0.00075,0.7739,2
+West Ham United,Relegation,22nd-24th,0.0,Championship,ch,0.87756,0.11868,0.00292,0.0,4
+Wolverhampton Wanderers,Relegation,22nd-24th,0.0,Championship,ch,0.5318,0.42372,0.02872,0.0,4
+Burnley,Relegation,22nd-24th,8e-05,Championship,ch,0.35331,0.55505,0.05372,8e-05,4
+Southampton,Relegation,22nd-24th,0.00073,Championship,ch,0.10656,0.57632,0.14005,0.00073,4
+Wrexham,Relegation,22nd-24th,0.00108,Championship,ch,0.04708,0.49471,0.18038,0.00108,4
+Middlesbrough,Relegation,22nd-24th,0.00636,Championship,ch,0.02645,0.35194,0.1826,0.00636,4
+Sheffield United,Relegation,22nd-24th,0.00741,Championship,ch,0.02068,0.31805,0.18558,0.00741,4
+Millwall,Relegation,22nd-24th,0.01769,Championship,ch,0.00934,0.2003,0.16231,0.01769,4
+Cardiff City,Relegation,22nd-24th,0.02253,Championship,ch,0.00816,0.18262,0.1506,0.02253,4
+West Bromwich Albion,Relegation,22nd-24th,0.02813,Championship,ch,0.00561,0.1578,0.13831,0.02813,4
+Blackburn Rovers,Relegation,22nd-24th,0.04082,Championship,ch,0.0038,0.12333,0.12061,0.04082,4
+Bristol City,Relegation,22nd-24th,0.0479,Championship,ch,0.00314,0.11066,0.11336,0.0479,4
+Norwich City,Relegation,22nd-24th,0.07593,Championship,ch,0.00166,0.07386,0.08671,0.07593,4
+Birmingham City,Relegation,22nd-24th,0.09786,Championship,ch,0.00098,0.05231,0.06931,0.09786,4
+Swansea City,Relegation,22nd-24th,0.10279,Championship,ch,0.00073,0.05052,0.06715,0.10279,4
+Preston North End,Relegation,22nd-24th,0.11155,Championship,ch,0.0008,0.04582,0.06072,0.11155,4
+Watford,Relegation,22nd-24th,0.10917,Championship,ch,0.00077,0.04567,0.0641,0.10917,4
+Portsmouth,Relegation,22nd-24th,0.13514,Championship,ch,0.00058,0.03626,0.05204,0.13514,4
+Derby County,Relegation,22nd-24th,0.16936,Championship,ch,0.00023,0.02339,0.0388,0.16936,4
+Charlton Athletic,Relegation,22nd-24th,0.20269,Championship,ch,0.0003,0.02024,0.03331,0.20269,4
+Queens Park Rangers,Relegation,22nd-24th,0.20049,Championship,ch,0.00033,0.02073,0.03511,0.20049,4
+Stoke City,Relegation,22nd-24th,0.21963,Championship,ch,0.00013,0.01688,0.03001,0.21963,4
+Lincoln City,Relegation,22nd-24th,0.62876,Championship,ch,0.0,0.00081,0.00283,0.62876,4
+Bolton Wanderers,Relegation,22nd-24th,0.7739,Championship,ch,0.0,0.00033,0.00075,0.7739,4
+West Ham United,Mid-table,9th-21st,0.0008399999999999519,Championship,ch,0.87756,0.11868,0.00292,0.0,3
+Wolverhampton Wanderers,Mid-table,9th-21st,0.015759999999999996,Championship,ch,0.5318,0.42372,0.02872,0.0,3
+Burnley,Mid-table,9th-21st,0.037839999999999985,Championship,ch,0.35331,0.55505,0.05372,8e-05,3
+Southampton,Mid-table,9th-21st,0.17633999999999994,Championship,ch,0.10656,0.57632,0.14005,0.00073,3
+Wrexham,Mid-table,9th-21st,0.27675000000000005,Championship,ch,0.04708,0.49471,0.18038,0.00108,3
+Middlesbrough,Mid-table,9th-21st,0.43265,Championship,ch,0.02645,0.35194,0.1826,0.00636,3
+Sheffield United,Mid-table,9th-21st,0.46828000000000003,Championship,ch,0.02068,0.31805,0.18558,0.00741,3
+Millwall,Mid-table,9th-21st,0.61036,Championship,ch,0.00934,0.2003,0.16231,0.01769,3
+Cardiff City,Mid-table,9th-21st,0.63609,Championship,ch,0.00816,0.18262,0.1506,0.02253,3
+West Bromwich Albion,Mid-table,9th-21st,0.67015,Championship,ch,0.00561,0.1578,0.13831,0.02813,3
+Blackburn Rovers,Mid-table,9th-21st,0.7114400000000001,Championship,ch,0.0038,0.12333,0.12061,0.04082,3
+Bristol City,Mid-table,9th-21st,0.72494,Championship,ch,0.00314,0.11066,0.11336,0.0479,3
+Norwich City,Mid-table,9th-21st,0.7618400000000001,Championship,ch,0.00166,0.07386,0.08671,0.07593,3
+Birmingham City,Mid-table,9th-21st,0.77954,Championship,ch,0.00098,0.05231,0.06931,0.09786,3
+Swansea City,Mid-table,9th-21st,0.77881,Championship,ch,0.00073,0.05052,0.06715,0.10279,3
+Preston North End,Mid-table,9th-21st,0.78111,Championship,ch,0.0008,0.04582,0.06072,0.11155,3
+Watford,Mid-table,9th-21st,0.7802899999999999,Championship,ch,0.00077,0.04567,0.0641,0.10917,3
+Portsmouth,Mid-table,9th-21st,0.77598,Championship,ch,0.00058,0.03626,0.05204,0.13514,3
+Derby County,Mid-table,9th-21st,0.76822,Championship,ch,0.00023,0.02339,0.0388,0.16936,3
+Charlton Athletic,Mid-table,9th-21st,0.74346,Championship,ch,0.0003,0.02024,0.03331,0.20269,3
+Queens Park Rangers,Mid-table,9th-21st,0.74334,Championship,ch,0.00033,0.02073,0.03511,0.20049,3
+Stoke City,Mid-table,9th-21st,0.73335,Championship,ch,0.00013,0.01688,0.03001,0.21963,3
+Lincoln City,Mid-table,9th-21st,0.36760000000000004,Championship,ch,0.0,0.00081,0.00283,0.62876,3
+Bolton Wanderers,Mid-table,9th-21st,0.22502,Championship,ch,0.0,0.00033,0.00075,0.7739,3
+AFC Wimbledon,Automatic promotion,1st-2nd,1e-05,League One,l1,1e-05,0.00064,,0.50847,0
+Barnsley,Automatic promotion,1st-2nd,0.09754,League One,l1,0.09754,0.35562,,0.00141,0
+Blackpool,Automatic promotion,1st-2nd,0.027,League One,l1,0.027,0.18322,,0.00867,0
+Bradford City,Automatic promotion,1st-2nd,4e-05,League One,l1,4e-05,0.00151,,0.38754,0
+Bromley,Automatic promotion,1st-2nd,0.00222,League One,l1,0.00222,0.03248,,0.07558,0
+Burton Albion,Automatic promotion,1st-2nd,0.00073,League One,l1,0.00073,0.01395,,0.14998,0
+Cambridge United,Automatic promotion,1st-2nd,6e-05,League One,l1,6e-05,0.00298,,0.30243,0
+Doncaster Rovers,Automatic promotion,1st-2nd,0.00021,League One,l1,0.00021,0.00595,,0.23736,0
+Huddersfield Town,Automatic promotion,1st-2nd,0.07583,League One,l1,0.07583,0.32278,,0.00186,0
+Leicester City,Automatic promotion,1st-2nd,0.72297,League One,l1,0.72297,0.23186,,1e-05,0
+Leyton Orient,Automatic promotion,1st-2nd,0.0,League One,l1,0.0,0.0,,0.94032,0
+Luton Town,Automatic promotion,1st-2nd,0.26974,League One,l1,0.26974,0.4571,,0.00011,0
+Mansfield Town,Automatic promotion,1st-2nd,3e-05,League One,l1,3e-05,0.00128,,0.4139,0
+Milton Keynes Dons,Automatic promotion,1st-2nd,0.04832,League One,l1,0.04832,0.2592,,0.00413,0
+Notts County,Automatic promotion,1st-2nd,0.01389,League One,l1,0.01389,0.12556,,0.01555,0
+Oxford United,Automatic promotion,1st-2nd,0.10827,League One,l1,0.10827,0.37284,,0.00096,0
+Peterborough United,Automatic promotion,1st-2nd,0.00281,League One,l1,0.00281,0.04453,,0.05959,0
+Plymouth Argyle,Automatic promotion,1st-2nd,0.11134,League One,l1,0.11134,0.3834,,0.00084,0
+Reading,Automatic promotion,1st-2nd,0.00614,League One,l1,0.00614,0.07137,,0.03418,0
+Sheffield Wednesday,Automatic promotion,1st-2nd,0.00438,League One,l1,0.00438,0.06141,,0.03938,0
+Stevenage,Automatic promotion,1st-2nd,0.0,League One,l1,0.0,9.9999999999e-06,,0.81313,0
+Stockport County,Automatic promotion,1st-2nd,0.35616,League One,l1,0.35616,0.44639,,2e-05,0
+Wigan Athletic,Automatic promotion,1st-2nd,0.04688,League One,l1,0.04688,0.25478,,0.00369,0
+Wycombe Wanderers,Automatic promotion,1st-2nd,0.10543,League One,l1,0.10543,0.37114,,0.00089,0
+AFC Wimbledon,Playoffs,3rd-6th,0.00064,League One,l1,1e-05,0.00064,,0.50847,1
+Barnsley,Playoffs,3rd-6th,0.35562,League One,l1,0.09754,0.35562,,0.00141,1
+Blackpool,Playoffs,3rd-6th,0.18322,League One,l1,0.027,0.18322,,0.00867,1
+Bradford City,Playoffs,3rd-6th,0.00151,League One,l1,4e-05,0.00151,,0.38754,1
+Bromley,Playoffs,3rd-6th,0.03248,League One,l1,0.00222,0.03248,,0.07558,1
+Burton Albion,Playoffs,3rd-6th,0.01395,League One,l1,0.00073,0.01395,,0.14998,1
+Cambridge United,Playoffs,3rd-6th,0.00298,League One,l1,6e-05,0.00298,,0.30243,1
+Doncaster Rovers,Playoffs,3rd-6th,0.00595,League One,l1,0.00021,0.00595,,0.23736,1
+Huddersfield Town,Playoffs,3rd-6th,0.32278,League One,l1,0.07583,0.32278,,0.00186,1
+Leicester City,Playoffs,3rd-6th,0.23186,League One,l1,0.72297,0.23186,,1e-05,1
+Leyton Orient,Playoffs,3rd-6th,0.0,League One,l1,0.0,0.0,,0.94032,1
+Luton Town,Playoffs,3rd-6th,0.4571,League One,l1,0.26974,0.4571,,0.00011,1
+Mansfield Town,Playoffs,3rd-6th,0.00128,League One,l1,3e-05,0.00128,,0.4139,1
+Milton Keynes Dons,Playoffs,3rd-6th,0.2592,League One,l1,0.04832,0.2592,,0.00413,1
+Notts County,Playoffs,3rd-6th,0.12556,League One,l1,0.01389,0.12556,,0.01555,1
+Oxford United,Playoffs,3rd-6th,0.37284,League One,l1,0.10827,0.37284,,0.00096,1
+Peterborough United,Playoffs,3rd-6th,0.04453,League One,l1,0.00281,0.04453,,0.05959,1
+Plymouth Argyle,Playoffs,3rd-6th,0.3834,League One,l1,0.11134,0.3834,,0.00084,1
+Reading,Playoffs,3rd-6th,0.07137,League One,l1,0.00614,0.07137,,0.03418,1
+Sheffield Wednesday,Playoffs,3rd-6th,0.06141,League One,l1,0.00438,0.06141,,0.03938,1
+Stevenage,Playoffs,3rd-6th,9.9999999999e-06,League One,l1,0.0,9.9999999999e-06,,0.81313,1
+Stockport County,Playoffs,3rd-6th,0.44639,League One,l1,0.35616,0.44639,,2e-05,1
+Wigan Athletic,Playoffs,3rd-6th,0.25478,League One,l1,0.04688,0.25478,,0.00369,1
+Wycombe Wanderers,Playoffs,3rd-6th,0.37114,League One,l1,0.10543,0.37114,,0.00089,1
+AFC Wimbledon,Relegation,21st-24th,0.50847,League One,l1,1e-05,0.00064,,0.50847,4
+Barnsley,Relegation,21st-24th,0.00141,League One,l1,0.09754,0.35562,,0.00141,4
+Blackpool,Relegation,21st-24th,0.00867,League One,l1,0.027,0.18322,,0.00867,4
+Bradford City,Relegation,21st-24th,0.38754,League One,l1,4e-05,0.00151,,0.38754,4
+Bromley,Relegation,21st-24th,0.07558,League One,l1,0.00222,0.03248,,0.07558,4
+Burton Albion,Relegation,21st-24th,0.14998,League One,l1,0.00073,0.01395,,0.14998,4
+Cambridge United,Relegation,21st-24th,0.30243,League One,l1,6e-05,0.00298,,0.30243,4
+Doncaster Rovers,Relegation,21st-24th,0.23736,League One,l1,0.00021,0.00595,,0.23736,4
+Huddersfield Town,Relegation,21st-24th,0.00186,League One,l1,0.07583,0.32278,,0.00186,4
+Leicester City,Relegation,21st-24th,1e-05,League One,l1,0.72297,0.23186,,1e-05,4
+Leyton Orient,Relegation,21st-24th,0.94032,League One,l1,0.0,0.0,,0.94032,4
+Luton Town,Relegation,21st-24th,0.00011,League One,l1,0.26974,0.4571,,0.00011,4
+Mansfield Town,Relegation,21st-24th,0.4139,League One,l1,3e-05,0.00128,,0.4139,4
+Milton Keynes Dons,Relegation,21st-24th,0.00413,League One,l1,0.04832,0.2592,,0.00413,4
+Notts County,Relegation,21st-24th,0.01555,League One,l1,0.01389,0.12556,,0.01555,4
+Oxford United,Relegation,21st-24th,0.00096,League One,l1,0.10827,0.37284,,0.00096,4
+Peterborough United,Relegation,21st-24th,0.05959,League One,l1,0.00281,0.04453,,0.05959,4
+Plymouth Argyle,Relegation,21st-24th,0.00084,League One,l1,0.11134,0.3834,,0.00084,4
+Reading,Relegation,21st-24th,0.03418,League One,l1,0.00614,0.07137,,0.03418,4
+Sheffield Wednesday,Relegation,21st-24th,0.03938,League One,l1,0.00438,0.06141,,0.03938,4
+Stevenage,Relegation,21st-24th,0.81313,League One,l1,0.0,9.9999999999e-06,,0.81313,4
+Stockport County,Relegation,21st-24th,2e-05,League One,l1,0.35616,0.44639,,2e-05,4
+Wigan Athletic,Relegation,21st-24th,0.00369,League One,l1,0.04688,0.25478,,0.00369,4
+Wycombe Wanderers,Relegation,21st-24th,0.00089,League One,l1,0.10543,0.37114,,0.00089,4
+AFC Wimbledon,Mid-table,7th-20th,0.49088,League One,l1,1e-05,0.00064,,0.50847,3
+Barnsley,Mid-table,7th-20th,0.54543,League One,l1,0.09754,0.35562,,0.00141,3
+Blackpool,Mid-table,7th-20th,0.78111,League One,l1,0.027,0.18322,,0.00867,3
+Bradford City,Mid-table,7th-20th,0.6109100000000001,League One,l1,4e-05,0.00151,,0.38754,3
+Bromley,Mid-table,7th-20th,0.8897200000000001,League One,l1,0.00222,0.03248,,0.07558,3
+Burton Albion,Mid-table,7th-20th,0.83534,League One,l1,0.00073,0.01395,,0.14998,3
+Cambridge United,Mid-table,7th-20th,0.6945300000000001,League One,l1,6e-05,0.00298,,0.30243,3
+Doncaster Rovers,Mid-table,7th-20th,0.75648,League One,l1,0.00021,0.00595,,0.23736,3
+Huddersfield Town,Mid-table,7th-20th,0.59953,League One,l1,0.07583,0.32278,,0.00186,3
+Leicester City,Mid-table,7th-20th,0.04515999999999998,League One,l1,0.72297,0.23186,,1e-05,3
+Leyton Orient,Mid-table,7th-20th,0.059679999999999955,League One,l1,0.0,0.0,,0.94032,3
+Luton Town,Mid-table,7th-20th,0.27305,League One,l1,0.26974,0.4571,,0.00011,3
+Mansfield Town,Mid-table,7th-20th,0.58479,League One,l1,3e-05,0.00128,,0.4139,3
+Milton Keynes Dons,Mid-table,7th-20th,0.68835,League One,l1,0.04832,0.2592,,0.00413,3
+Notts County,Mid-table,7th-20th,0.845,League One,l1,0.01389,0.12556,,0.01555,3
+Oxford United,Mid-table,7th-20th,0.51793,League One,l1,0.10827,0.37284,,0.00096,3
+Peterborough United,Mid-table,7th-20th,0.89307,League One,l1,0.00281,0.04453,,0.05959,3
+Plymouth Argyle,Mid-table,7th-20th,0.50442,League One,l1,0.11134,0.3834,,0.00084,3
+Reading,Mid-table,7th-20th,0.88831,League One,l1,0.00614,0.07137,,0.03418,3
+Sheffield Wednesday,Mid-table,7th-20th,0.89483,League One,l1,0.00438,0.06141,,0.03938,3
+Stevenage,Mid-table,7th-20th,0.18686000000000003,League One,l1,0.0,9.9999999999e-06,,0.81313,3
+Stockport County,Mid-table,7th-20th,0.19743,League One,l1,0.35616,0.44639,,2e-05,3
+Wigan Athletic,Mid-table,7th-20th,0.69465,League One,l1,0.04688,0.25478,,0.00369,3
+Wycombe Wanderers,Mid-table,7th-20th,0.52254,League One,l1,0.10543,0.37114,,0.00089,3
+Accrington Stanley,Automatic promotion,1st-3rd,0.00069,League Two,l2,0.00069,0.00672,,0.27088,0
+Barnet,Automatic promotion,1st-3rd,0.52168,League Two,l2,0.52168,0.29195,,0.00012,0
+Bristol Rovers,Automatic promotion,1st-3rd,0.26624,League Two,l2,0.26624,0.32589,,0.00064,0
+Cheltenham Town,Automatic promotion,1st-3rd,0.05359,League Two,l2,0.05359,0.15908,,0.01407,0
+Chesterfield,Automatic promotion,1st-3rd,0.13149,League Two,l2,0.13149,0.25719,,0.00407,0
+Colchester United,Automatic promotion,1st-3rd,0.06747,League Two,l2,0.06747,0.18408,,0.01056,0
+Crawley Town,Automatic promotion,1st-3rd,0.00139,League Two,l2,0.00139,0.01109,,0.22109,0
+Crewe Alexandra,Automatic promotion,1st-3rd,0.11904,League Two,l2,0.11904,0.24581,,0.00472,0
+Exeter City,Automatic promotion,1st-3rd,0.1131,League Two,l2,0.1131,0.24154,,0.00448,0
+Fleetwood Town,Automatic promotion,1st-3rd,0.14578,League Two,l2,0.14578,0.26588,,0.00372,0
+Gillingham,Automatic promotion,1st-3rd,0.00135,League Two,l2,0.00135,0.01224,,0.19838,0
+Grimsby Town,Automatic promotion,1st-3rd,0.16827,League Two,l2,0.16827,0.28105,,0.0026,0
+Newport County,Automatic promotion,1st-3rd,0.00057,League Two,l2,0.00057,0.00559,,0.30828,0
+Northampton Town,Automatic promotion,1st-3rd,0.07388,League Two,l2,0.07388,0.19413,,0.00937,0
+Oldham Athletic,Automatic promotion,1st-3rd,0.08794,League Two,l2,0.08794,0.2141,,0.00747,0
+Port Vale,Automatic promotion,1st-3rd,0.11507,League Two,l2,0.11507,0.24299,,0.00495,0
+Rochdale,Automatic promotion,1st-3rd,0.00314,League Two,l2,0.00314,0.02138,,0.15104,0
+Rotherham United,Automatic promotion,1st-3rd,0.437,League Two,l2,0.437,0.31408,,0.00021,0
+Salford City,Automatic promotion,1st-3rd,0.22249,League Two,l2,0.22249,0.31011,,0.00155,0
+Shrewsbury Town,Automatic promotion,1st-3rd,0.01559,League Two,l2,0.01559,0.07065,,0.04631,0
+Swindon Town,Automatic promotion,1st-3rd,0.44962,League Two,l2,0.44962,0.30808,,0.00022,0
+Tranmere Rovers,Automatic promotion,1st-3rd,0.00039,League Two,l2,0.00039,0.00505,,0.32279,0
+Walsall,Automatic promotion,1st-3rd,0.00366,League Two,l2,0.00366,0.02538,,0.12814,0
+York City,Automatic promotion,1st-3rd,0.00056,League Two,l2,0.00056,0.00594,,0.28434,0
+Accrington Stanley,Playoffs,4th-7th,0.00672,League Two,l2,0.00069,0.00672,,0.27088,1
+Barnet,Playoffs,4th-7th,0.29195,League Two,l2,0.52168,0.29195,,0.00012,1
+Bristol Rovers,Playoffs,4th-7th,0.32589,League Two,l2,0.26624,0.32589,,0.00064,1
+Cheltenham Town,Playoffs,4th-7th,0.15908,League Two,l2,0.05359,0.15908,,0.01407,1
+Chesterfield,Playoffs,4th-7th,0.25719,League Two,l2,0.13149,0.25719,,0.00407,1
+Colchester United,Playoffs,4th-7th,0.18408,League Two,l2,0.06747,0.18408,,0.01056,1
+Crawley Town,Playoffs,4th-7th,0.01109,League Two,l2,0.00139,0.01109,,0.22109,1
+Crewe Alexandra,Playoffs,4th-7th,0.24581,League Two,l2,0.11904,0.24581,,0.00472,1
+Exeter City,Playoffs,4th-7th,0.24154,League Two,l2,0.1131,0.24154,,0.00448,1
+Fleetwood Town,Playoffs,4th-7th,0.26588,League Two,l2,0.14578,0.26588,,0.00372,1
+Gillingham,Playoffs,4th-7th,0.01224,League Two,l2,0.00135,0.01224,,0.19838,1
+Grimsby Town,Playoffs,4th-7th,0.28105,League Two,l2,0.16827,0.28105,,0.0026,1
+Newport County,Playoffs,4th-7th,0.00559,League Two,l2,0.00057,0.00559,,0.30828,1
+Northampton Town,Playoffs,4th-7th,0.19413,League Two,l2,0.07388,0.19413,,0.00937,1
+Oldham Athletic,Playoffs,4th-7th,0.2141,League Two,l2,0.08794,0.2141,,0.00747,1
+Port Vale,Playoffs,4th-7th,0.24299,League Two,l2,0.11507,0.24299,,0.00495,1
+Rochdale,Playoffs,4th-7th,0.02138,League Two,l2,0.00314,0.02138,,0.15104,1
+Rotherham United,Playoffs,4th-7th,0.31408,League Two,l2,0.437,0.31408,,0.00021,1
+Salford City,Playoffs,4th-7th,0.31011,League Two,l2,0.22249,0.31011,,0.00155,1
+Shrewsbury Town,Playoffs,4th-7th,0.07065,League Two,l2,0.01559,0.07065,,0.04631,1
+Swindon Town,Playoffs,4th-7th,0.30808,League Two,l2,0.44962,0.30808,,0.00022,1
+Tranmere Rovers,Playoffs,4th-7th,0.00505,League Two,l2,0.00039,0.00505,,0.32279,1
+Walsall,Playoffs,4th-7th,0.02538,League Two,l2,0.00366,0.02538,,0.12814,1
+York City,Playoffs,4th-7th,0.00594,League Two,l2,0.00056,0.00594,,0.28434,1
+Accrington Stanley,Relegation,23rd-24th,0.27088,League Two,l2,0.00069,0.00672,,0.27088,4
+Barnet,Relegation,23rd-24th,0.00012,League Two,l2,0.52168,0.29195,,0.00012,4
+Bristol Rovers,Relegation,23rd-24th,0.00064,League Two,l2,0.26624,0.32589,,0.00064,4
+Cheltenham Town,Relegation,23rd-24th,0.01407,League Two,l2,0.05359,0.15908,,0.01407,4
+Chesterfield,Relegation,23rd-24th,0.00407,League Two,l2,0.13149,0.25719,,0.00407,4
+Colchester United,Relegation,23rd-24th,0.01056,League Two,l2,0.06747,0.18408,,0.01056,4
+Crawley Town,Relegation,23rd-24th,0.22109,League Two,l2,0.00139,0.01109,,0.22109,4
+Crewe Alexandra,Relegation,23rd-24th,0.00472,League Two,l2,0.11904,0.24581,,0.00472,4
+Exeter City,Relegation,23rd-24th,0.00448,League Two,l2,0.1131,0.24154,,0.00448,4
+Fleetwood Town,Relegation,23rd-24th,0.00372,League Two,l2,0.14578,0.26588,,0.00372,4
+Gillingham,Relegation,23rd-24th,0.19838,League Two,l2,0.00135,0.01224,,0.19838,4
+Grimsby Town,Relegation,23rd-24th,0.0026,League Two,l2,0.16827,0.28105,,0.0026,4
+Newport County,Relegation,23rd-24th,0.30828,League Two,l2,0.00057,0.00559,,0.30828,4
+Northampton Town,Relegation,23rd-24th,0.00937,League Two,l2,0.07388,0.19413,,0.00937,4
+Oldham Athletic,Relegation,23rd-24th,0.00747,League Two,l2,0.08794,0.2141,,0.00747,4
+Port Vale,Relegation,23rd-24th,0.00495,League Two,l2,0.11507,0.24299,,0.00495,4
+Rochdale,Relegation,23rd-24th,0.15104,League Two,l2,0.00314,0.02138,,0.15104,4
+Rotherham United,Relegation,23rd-24th,0.00021,League Two,l2,0.437,0.31408,,0.00021,4
+Salford City,Relegation,23rd-24th,0.00155,League Two,l2,0.22249,0.31011,,0.00155,4
+Shrewsbury Town,Relegation,23rd-24th,0.04631,League Two,l2,0.01559,0.07065,,0.04631,4
+Swindon Town,Relegation,23rd-24th,0.00022,League Two,l2,0.44962,0.30808,,0.00022,4
+Tranmere Rovers,Relegation,23rd-24th,0.32279,League Two,l2,0.00039,0.00505,,0.32279,4
+Walsall,Relegation,23rd-24th,0.12814,League Two,l2,0.00366,0.02538,,0.12814,4
+York City,Relegation,23rd-24th,0.28434,League Two,l2,0.00056,0.00594,,0.28434,4
+Accrington Stanley,Mid-table,8th-22nd,0.72171,League Two,l2,0.00069,0.00672,,0.27088,3
+Barnet,Mid-table,8th-22nd,0.18624999999999992,League Two,l2,0.52168,0.29195,,0.00012,3
+Bristol Rovers,Mid-table,8th-22nd,0.40723,League Two,l2,0.26624,0.32589,,0.00064,3
+Cheltenham Town,Mid-table,8th-22nd,0.7732600000000001,League Two,l2,0.05359,0.15908,,0.01407,3
+Chesterfield,Mid-table,8th-22nd,0.6072500000000001,League Two,l2,0.13149,0.25719,,0.00407,3
+Colchester United,Mid-table,8th-22nd,0.7378899999999999,League Two,l2,0.06747,0.18408,,0.01056,3
+Crawley Town,Mid-table,8th-22nd,0.76643,League Two,l2,0.00139,0.01109,,0.22109,3
+Crewe Alexandra,Mid-table,8th-22nd,0.63043,League Two,l2,0.11904,0.24581,,0.00472,3
+Exeter City,Mid-table,8th-22nd,0.64088,League Two,l2,0.1131,0.24154,,0.00448,3
+Fleetwood Town,Mid-table,8th-22nd,0.5846199999999999,League Two,l2,0.14578,0.26588,,0.00372,3
+Gillingham,Mid-table,8th-22nd,0.78803,League Two,l2,0.00135,0.01224,,0.19838,3
+Grimsby Town,Mid-table,8th-22nd,0.5480799999999999,League Two,l2,0.16827,0.28105,,0.0026,3
+Newport County,Mid-table,8th-22nd,0.68556,League Two,l2,0.00057,0.00559,,0.30828,3
+Northampton Town,Mid-table,8th-22nd,0.72262,League Two,l2,0.07388,0.19413,,0.00937,3
+Oldham Athletic,Mid-table,8th-22nd,0.69049,League Two,l2,0.08794,0.2141,,0.00747,3
+Port Vale,Mid-table,8th-22nd,0.63699,League Two,l2,0.11507,0.24299,,0.00495,3
+Rochdale,Mid-table,8th-22nd,0.8244400000000001,League Two,l2,0.00314,0.02138,,0.15104,3
+Rotherham United,Mid-table,8th-22nd,0.24871,League Two,l2,0.437,0.31408,,0.00021,3
+Salford City,Mid-table,8th-22nd,0.46585,League Two,l2,0.22249,0.31011,,0.00155,3
+Shrewsbury Town,Mid-table,8th-22nd,0.86745,League Two,l2,0.01559,0.07065,,0.04631,3
+Swindon Town,Mid-table,8th-22nd,0.24207999999999996,League Two,l2,0.44962,0.30808,,0.00022,3
+Tranmere Rovers,Mid-table,8th-22nd,0.67177,League Two,l2,0.00039,0.00505,,0.32279,3
+Walsall,Mid-table,8th-22nd,0.84282,League Two,l2,0.00366,0.02538,,0.12814,3
+York City,Mid-table,8th-22nd,0.70916,League Two,l2,0.00056,0.00594,,0.28434,3
