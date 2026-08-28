@@ -1,0 +1,83 @@
+league,league_code,tier,gameweek,match,date,fav_pct,favourite,fav_venue,gap,home_pct,draw_pct,away_pct,xg
+Premier League,pl,1,2,Leeds United v Brentford,Sat 29 Aug,38.1,Brentford,Away,2.5,35.5,26.4,38.1,1.3 - 1.3
+Premier League,pl,1,2,Aston Villa v Arsenal,Sat 29 Aug,44.0,Arsenal,Away,11.4,32.5,23.5,44.0,1.4 - 1.7
+Premier League,pl,1,2,Chelsea v Brighton & Hove Albion,Sat 29 Aug,44.8,Chelsea,Home,15.8,44.8,26.2,29.0,1.4 - 1.1
+Premier League,pl,1,2,AFC Bournemouth v Everton,Sat 29 Aug,47.4,AFC Bournemouth,Home,21.4,47.4,26.5,26.1,1.5 - 1.0
+Premier League,pl,1,2,Coventry City v Hull City,Sat 29 Aug,48.1,Coventry City,Home,20.7,48.1,24.5,27.4,1.6 - 1.2
+Premier League,pl,1,2,Tottenham Hotspur v Newcastle United,Sat 29 Aug,51.1,Tottenham Hotspur,Home,25.6,51.1,23.4,25.5,1.8 - 1.2
+Premier League,pl,1,2,Sunderland v Fulham,Sat 29 Aug,56.8,Fulham,Away,36.7,20.1,23.1,56.8,1.0 - 1.8
+Premier League,pl,1,2,Crystal Palace v Manchester City,Fri 28 Aug,61.4,Manchester City,Away,45.5,15.9,22.7,61.4,0.8 - 1.8
+Premier League,pl,1,2,Manchester United v Ipswich Town,Sat 29 Aug,64.0,Manchester United,Home,48.6,64.0,20.6,15.4,2.0 - 0.9
+Premier League,pl,1,2,Liverpool v Nottingham Forest,Sat 29 Aug,71.4,Liverpool,Home,60.8,71.4,17.9,10.7,2.2 - 0.7
+Championship,ch,2,3,Charlton Athletic v Preston North End,Sat 29 Aug,39.0,Charlton Athletic,Home,5.1,39.0,27.1,33.9,1.3 - 1.2
+Championship,ch,2,3,Cardiff City v Sheffield United,Sat 29 Aug,39.4,Cardiff City,Home,6.4,39.4,27.5,33.0,1.3 - 1.1
+Championship,ch,2,3,Bolton Wanderers v Lincoln City,Sat 29 Aug,43.8,Bolton Wanderers,Home,13.8,43.8,26.2,30.0,1.5 - 1.1
+Championship,ch,2,3,Derby County v Swansea City,Sat 29 Aug,43.9,Derby County,Home,16.0,43.9,28.2,27.9,1.3 - 1.0
+Championship,ch,2,3,Middlesbrough v West Bromwich Albion,Sat 29 Aug,44.9,Middlesbrough,Home,18.1,44.9,28.3,26.8,1.3 - 0.9
+Championship,ch,2,3,Blackburn Rovers v Queens Park Rangers,Sat 29 Aug,48.1,Blackburn Rovers,Home,23.4,48.1,27.3,24.7,1.4 - 0.9
+Championship,ch,2,3,Bristol City v Portsmouth,Sat 29 Aug,49.0,Bristol City,Home,23.4,49.0,25.5,25.6,1.6 - 1.0
+Championship,ch,2,3,Southampton v Millwall,Sat 29 Aug,49.4,Southampton,Home,25.6,49.4,26.9,23.7,1.4 - 0.9
+Championship,ch,2,3,Norwich City v Burnley,Sat 29 Aug,55.2,Burnley,Away,34.1,21.1,23.8,55.2,1.0 - 1.7
+Championship,ch,2,3,Watford v West Ham United,Sat 29 Aug,57.3,West Ham United,Away,37.9,19.3,23.4,57.3,0.9 - 1.8
+Championship,ch,2,3,Wrexham v Birmingham City,Fri 28 Aug,60.0,Wrexham,Home,47.6,60.0,27.5,12.4,1.4 - 0.5
+Championship,ch,2,3,Wolves v Stoke City,Sat 29 Aug,65.7,Wolves,Home,52.6,65.7,21.3,13.1,1.9 - 0.7
+League One,l1,3,3,Cambridge United v Huddersfield Town,Sat 29 Aug,40.9,Huddersfield Town,Away,8.2,32.7,26.5,40.9,1.2 - 1.4
+League One,l1,3,3,Stevenage v Doncaster Rovers,Sat 29 Aug,40.9,Doncaster Rovers,Away,9.1,31.8,27.3,40.9,1.1 - 1.3
+League One,l1,3,3,Sheffield Wednesday v Bromley,Sat 29 Aug,48.3,Sheffield Wednesday,Home,24.0,48.3,27.5,24.2,1.4 - 0.9
+League One,l1,3,3,Milton Keynes Dons v Leicester City,Sat 29 Aug,49.9,Leicester City,Away,24.7,25.2,24.8,49.9,1.1 - 1.6
+League One,l1,3,3,Mansfield Town v Luton Town,Sat 29 Aug,51.1,Luton Town,Away,27.0,24.1,24.8,51.1,1.0 - 1.6
+League One,l1,3,3,Blackpool v Peterborough United,Sat 29 Aug,51.3,Blackpool,Home,25.8,51.3,23.3,25.5,1.8 - 1.2
+League One,l1,3,3,Stockport County v Wycombe Wanderers,Sat 29 Aug,52.1,Stockport County,Home,33.9,52.1,29.7,18.2,1.3 - 0.6
+League One,l1,3,3,Notts County v Burton Albion,Sat 29 Aug,55.2,Notts County,Home,32.3,55.2,21.9,22.9,2.0 - 1.2
+League One,l1,3,3,AFC Wimbledon v Wigan Athletic,Sat 29 Aug,55.3,Wigan Athletic,Away,35.2,20.1,24.6,55.3,0.9 - 1.6
+League One,l1,3,3,Oxford United v Reading,Sat 29 Aug,56.7,Oxford United,Home,35.7,56.7,22.2,21.1,1.9 - 1.1
+League One,l1,3,3,Leyton Orient v Barnsley,Sat 29 Aug,65.9,Barnsley,Away,51.8,14.1,20.0,65.9,0.8 - 2.1
+League One,l1,3,3,Plymouth Argyle v Bradford City,Sat 29 Aug,72.3,Plymouth Argyle,Home,62.2,72.3,17.6,10.1,2.3 - 0.7
+League Two,l2,4,3,Crawley Town v Bristol Rovers,Sat 29 Aug,38.7,Bristol Rovers,Away,4.7,33.9,27.4,38.7,1.2 - 1.3
+League Two,l2,4,3,Grimsby Town v Fleetwood Town,Sat 29 Aug,39.4,Grimsby Town,Home,5.3,39.4,26.6,34.0,1.3 - 1.2
+League Two,l2,4,3,Oldham Athletic v Swindon Town,Sat 29 Aug,40.2,Swindon Town,Away,4.2,35.9,23.9,40.2,1.5 - 1.6
+League Two,l2,4,3,Gillingham v Northampton Town,Sat 29 Aug,42.0,Northampton Town,Away,11.9,30.1,27.9,42.0,1.0 - 1.3
+League Two,l2,4,3,Port Vale v Crewe Alexandra,Sat 29 Aug,43.2,Port Vale,Home,14.5,43.2,28.1,28.7,1.3 - 1.0
+League Two,l2,4,3,Shrewsbury Town v Salford City,Sat 29 Aug,43.9,Salford City,Away,16.6,27.3,28.8,43.9,0.9 - 1.3
+League Two,l2,4,3,Newport County v Tranmere Rovers,Sat 29 Aug,47.3,Newport County,Home,20.3,47.3,25.7,27.0,1.5 - 1.1
+League Two,l2,4,3,Walsall v Accrington Stanley,Sat 29 Aug,47.6,Walsall,Home,22.8,47.6,27.6,24.8,1.4 - 0.9
+League Two,l2,4,3,Barnet v Cheltenham Town,Sat 29 Aug,48.1,Barnet,Home,21.1,48.1,24.9,27.0,1.6 - 1.1
+League Two,l2,4,3,York City v Exeter City,Sat 29 Aug,51.0,Exeter City,Away,31.6,19.4,29.6,51.0,0.7 - 1.3
+League Two,l2,4,3,Colchester United v Rochdale,Sat 29 Aug,51.8,Colchester United,Home,27.4,51.8,23.8,24.4,1.7 - 1.1
+League Two,l2,4,3,Rotherham United v Chesterfield,Sat 29 Aug,52.7,Rotherham United,Home,28.5,52.7,23.1,24.2,1.8 - 1.1
+National League,nl,5,4,Altrincham v Halifax Town,Fri 28 Aug,40.2,Altrincham,Home,9.6,40.2,29.1,30.7,1.2 - 1.0
+National League,nl,5,4,Gateshead v Sutton United,Fri 28 Aug,41.3,Gateshead,Home,5.7,41.3,23.0,35.6,1.7 - 1.6
+National League,nl,5,4,Wealdstone v Carlisle United,Fri 28 Aug,41.5,Carlisle United,Away,9.3,32.2,26.4,41.5,1.2 - 1.4
+National League,nl,5,4,Aldershot v Harrogate Town,Fri 28 Aug,42.0,Harrogate Town,Away,8.1,33.9,24.1,42.0,1.4 - 1.6
+National League,nl,5,4,Barrow v Yeovil Town,Fri 28 Aug,43.8,Barrow,Home,18.1,43.8,30.5,25.7,1.1 - 0.8
+National League,nl,5,4,Scunthorpe United v Solihull Moors,Fri 28 Aug,47.8,Scunthorpe United,Home,20.6,47.8,25.0,27.2,1.6 - 1.1
+National League,nl,5,4,Hartlepool United v Eastleigh,Fri 28 Aug,48.2,Hartlepool United,Home,22.6,48.2,26.2,25.6,1.5 - 1.0
+National League,nl,5,4,Southend United v Kidderminster Harriers,Fri 28 Aug,53.6,Southend United,Home,33.5,53.6,26.3,20.1,1.5 - 0.8
+National League,nl,5,4,AFC Hornchurch v Woking,Fri 28 Aug,54.2,Woking,Away,34.2,20.1,25.7,54.2,0.8 - 1.5
+National League,nl,5,4,AFC Fylde v Forest Green Rovers,Fri 28 Aug,55.9,Forest Green Rovers,Away,33.4,22.5,21.6,55.9,1.2 - 2.0
+National League,nl,5,4,Boreham Wood v Boston United,Thu 27 Aug,57.0,Boreham Wood,Home,38.0,57.0,24.0,19.0,1.7 - 0.8
+National League,nl,5,4,Tamworth v Worthing,Fri 28 Aug,64.6,Tamworth,Home,47.9,64.6,18.8,16.6,2.3 - 1.1
+National League North,nln,6,5,Hebburn Town v Kings Lynn,Sat 29 Aug,37.6,Kings Lynn,Away,0.6,37.0,25.4,37.6,1.4 - 1.4
+National League North,nln,6,5,Merthyr Tydfil v Chorley,Sat 29 Aug,39.1,Merthyr Tydfil,Home,1.3,39.1,23.0,37.9,1.7 - 1.7
+National League North,nln,6,5,Hereford v Chester City,Sat 29 Aug,42.4,Chester City,Away,9.0,33.4,24.2,42.4,1.4 - 1.6
+National League North,nln,6,5,Brackley Town v South Shields,Sat 29 Aug,42.7,Brackley Town,Home,14.2,42.7,28.8,28.5,1.2 - 1.0
+National League North,nln,6,5,Bedford Town v Spennymoor United,Sat 29 Aug,43.7,Bedford Town,Home,9.6,43.7,22.1,34.1,1.9 - 1.6
+National League North,nln,6,5,Marine v Radcliffe Borough,Sat 29 Aug,45.5,Marine,Home,13.6,45.5,22.5,31.9,1.8 - 1.5
+National League North,nln,6,5,Scarborough Athletic v Southport,Sat 29 Aug,46.9,Scarborough Athletic,Home,19.6,46.9,25.8,27.3,1.5 - 1.1
+National League North,nln,6,5,Oxford City v Buxton,Sat 29 Aug,48.2,Buxton,Away,18.9,29.3,22.4,48.2,1.5 - 1.9
+National League North,nln,6,5,Darlington v Macclesfield Town,Sat 29 Aug,53.2,Macclesfield Town,Away,27.5,25.7,21.1,53.2,1.4 - 2.1
+National League North,nln,6,5,Morecambe v Telford,Fri 28 Aug,60.9,Morecambe,Home,44.0,60.9,22.2,16.9,1.9 - 0.9
+National League North,nln,6,5,Spalding Utd v Worksop Town,Sat 29 Aug,76.1,Worksop Town,Away,65.9,10.2,13.6,76.1,1.0 - 3.0
+National League North,nln,6,5,Hednesford v Harborough T,Fri 28 Aug,90.9,Hednesford,Home,89.0,90.9,7.1,2.0,3.2 - 0.4
+National League South,nls,7,5,Billericay Town v Tonbridge,Sat 29 Aug,39.2,Tonbridge,Away,3.1,36.1,24.6,39.2,1.4 - 1.5
+National League South,nls,7,5,Farnborough Town v Ebbsfleet United,Sat 29 Aug,39.9,Farnborough Town,Home,3.9,39.9,24.1,36.0,1.6 - 1.5
+National League South,nls,7,5,Walton & Hersham v Dorking Wanderers,Sat 29 Aug,39.9,Dorking Wanderers,Away,1.8,38.1,22.0,39.9,1.8 - 1.8
+National League South,nls,7,5,Chelmsford City v Maidenhead United,Sat 29 Aug,42.7,Maidenhead United,Away,14.4,28.2,29.1,42.7,0.9 - 1.2
+National League South,nls,7,5,Dover Athletic v Braintree Town,Sat 29 Aug,43.4,Braintree Town,Away,12.7,30.7,25.9,43.4,1.2 - 1.4
+National League South,nls,7,5,Truro City v Dagenham & Redbridge,Sat 29 Aug,44.7,Dagenham & Redbridge,Away,18.2,26.4,28.9,44.7,0.9 - 1.3
+National League South,nls,7,5,AFC Totton v Chesham United,Sat 29 Aug,49.0,AFC Totton,Home,21.7,49.0,23.8,27.2,1.7 - 1.2
+National League South,nls,7,5,Hemel Hempstead v Weston-super-Mare,Sat 29 Aug,49.0,Weston-super-Mare,Away,22.8,26.2,24.8,49.0,1.1 - 1.6
+National League South,nls,7,5,Slough Town v Folkestone,Sat 29 Aug,51.9,Slough Town,Home,24.4,51.9,20.7,27.4,2.1 - 1.5
+National League South,nls,7,5,Horsham v Farnham Town,Sat 29 Aug,53.0,Farnham Town,Away,26.7,26.3,20.8,53.0,1.5 - 2.1
+National League South,nls,7,5,Maidstone United v Salisbury City,Sat 29 Aug,54.1,Maidstone United,Home,31.5,54.1,23.3,22.6,1.8 - 1.1
+National League South,nls,7,5,Torquay United v Hampton & Richmond,Sat 29 Aug,54.2,Torquay United,Home,29.7,54.2,21.4,24.4,2.1 - 1.3

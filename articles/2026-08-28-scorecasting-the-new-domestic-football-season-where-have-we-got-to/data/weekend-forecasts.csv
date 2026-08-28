@@ -1,0 +1,247 @@
+league,league_code,gameweek,match,outcome,pct,o,mid,ord,xg
+Premier League,pl,2,Crystal Palace v Manchester City (Fri),Home win,15.9,0,0.07952,739856,0.8 - 1.8
+Premier League,pl,2,Crystal Palace v Manchester City (Fri),Draw,22.7,1,0.27265,739856,0.8 - 1.8
+Premier League,pl,2,Crystal Palace v Manchester City (Fri),Away win,61.4,2,0.69312,739856,0.8 - 1.8
+Premier League,pl,2,AFC Bournemouth v Everton (Sat),Home win,47.4,0,0.23722,739857,1.5 - 1.0
+Premier League,pl,2,AFC Bournemouth v Everton (Sat),Draw,26.5,1,0.60696,739857,1.5 - 1.0
+Premier League,pl,2,AFC Bournemouth v Everton (Sat),Away win,26.1,2,0.86974,739857,1.5 - 1.0
+Premier League,pl,2,Aston Villa v Arsenal (Sat),Home win,32.5,0,0.16261,739857,1.4 - 1.7
+Premier League,pl,2,Aston Villa v Arsenal (Sat),Draw,23.5,1,0.44276,739857,1.4 - 1.7
+Premier League,pl,2,Aston Villa v Arsenal (Sat),Away win,44.0,2,0.78014,739857,1.4 - 1.7
+Premier League,pl,2,Chelsea v Brighton & Hove Albion (Sat),Home win,44.8,0,0.22403,739857,1.4 - 1.1
+Premier League,pl,2,Chelsea v Brighton & Hove Albion (Sat),Draw,26.2,1,0.57902,739857,1.4 - 1.1
+Premier League,pl,2,Chelsea v Brighton & Hove Albion (Sat),Away win,29.0,2,0.85499,739857,1.4 - 1.1
+Premier League,pl,2,Coventry City v Hull City (Sat),Home win,48.1,0,0.24058,739857,1.6 - 1.2
+Premier League,pl,2,Coventry City v Hull City (Sat),Draw,24.5,1,0.60375,739857,1.6 - 1.2
+Premier League,pl,2,Coventry City v Hull City (Sat),Away win,27.4,2,0.86316,739857,1.6 - 1.2
+Premier League,pl,2,Leeds United v Brentford (Sat),Home win,35.5,0,0.17761,739857,1.3 - 1.3
+Premier League,pl,2,Leeds United v Brentford (Sat),Draw,26.4,1,0.48725,739857,1.3 - 1.3
+Premier League,pl,2,Leeds United v Brentford (Sat),Away win,38.1,2,0.80964,739857,1.3 - 1.3
+Premier League,pl,2,Liverpool v Nottingham Forest (Sat),Home win,71.4,0,0.35705,739857,2.2 - 0.7
+Premier League,pl,2,Liverpool v Nottingham Forest (Sat),Draw,17.9,1,0.80376,739857,2.2 - 0.7
+Premier League,pl,2,Liverpool v Nottingham Forest (Sat),Away win,10.7,2,0.94671,739857,2.2 - 0.7
+Premier League,pl,2,Manchester United v Ipswich Town (Sat),Home win,64.0,0,0.31987,739857,2.0 - 0.9
+Premier League,pl,2,Manchester United v Ipswich Town (Sat),Draw,20.6,1,0.74293,739857,2.0 - 0.9
+Premier League,pl,2,Manchester United v Ipswich Town (Sat),Away win,15.4,2,0.92306,739857,2.0 - 0.9
+Premier League,pl,2,Sunderland v Fulham (Sat),Home win,20.1,0,0.10041,739857,1.0 - 1.8
+Premier League,pl,2,Sunderland v Fulham (Sat),Draw,23.1,1,0.31639,739857,1.0 - 1.8
+Premier League,pl,2,Sunderland v Fulham (Sat),Away win,56.8,2,0.71598,739857,1.0 - 1.8
+Premier League,pl,2,Tottenham Hotspur v Newcastle United (Sat),Home win,51.1,0,0.2554,739857,1.8 - 1.2
+Premier League,pl,2,Tottenham Hotspur v Newcastle United (Sat),Draw,23.4,1,0.628,739857,1.8 - 1.2
+Premier League,pl,2,Tottenham Hotspur v Newcastle United (Sat),Away win,25.5,2,0.8726,739857,1.8 - 1.2
+Championship,ch,3,Wrexham v Birmingham City (Fri),Home win,60.0,0,0.30024,739856,1.4 - 0.5
+Championship,ch,3,Wrexham v Birmingham City (Fri),Draw,27.5,1,0.7381,739856,1.4 - 0.5
+Championship,ch,3,Wrexham v Birmingham City (Fri),Away win,12.4,2,0.93786,739856,1.4 - 0.5
+Championship,ch,3,Blackburn Rovers v Queens Park Rangers (Sat),Home win,48.1,0,0.24044,739857,1.4 - 0.9
+Championship,ch,3,Blackburn Rovers v Queens Park Rangers (Sat),Draw,27.3,1,0.61713,739857,1.4 - 0.9
+Championship,ch,3,Blackburn Rovers v Queens Park Rangers (Sat),Away win,24.7,2,0.8767,739857,1.4 - 0.9
+Championship,ch,3,Bolton Wanderers v Lincoln City (Sat),Home win,43.8,0,0.2192,739857,1.5 - 1.1
+Championship,ch,3,Bolton Wanderers v Lincoln City (Sat),Draw,26.2,1,0.56915,739857,1.5 - 1.1
+Championship,ch,3,Bolton Wanderers v Lincoln City (Sat),Away win,30.0,2,0.84996,739857,1.5 - 1.1
+Championship,ch,3,Bristol City v Portsmouth (Sat),Home win,49.0,0,0.24483,739857,1.6 - 1.0
+Championship,ch,3,Bristol City v Portsmouth (Sat),Draw,25.5,1,0.61699,739857,1.6 - 1.0
+Championship,ch,3,Bristol City v Portsmouth (Sat),Away win,25.6,2,0.87216,739857,1.6 - 1.0
+Championship,ch,3,Cardiff City v Sheffield United (Sat),Home win,39.4,0,0.19717,739857,1.3 - 1.1
+Championship,ch,3,Cardiff City v Sheffield United (Sat),Draw,27.5,1,0.53199,739857,1.3 - 1.1
+Championship,ch,3,Cardiff City v Sheffield United (Sat),Away win,33.0,2,0.83483,739857,1.3 - 1.1
+Championship,ch,3,Charlton Athletic v Preston North End (Sat),Home win,39.0,0,0.19495,739857,1.3 - 1.2
+Championship,ch,3,Charlton Athletic v Preston North End (Sat),Draw,27.1,1,0.52531,739857,1.3 - 1.2
+Championship,ch,3,Charlton Athletic v Preston North End (Sat),Away win,33.9,2,0.83036,739857,1.3 - 1.2
+Championship,ch,3,Derby County v Swansea City (Sat),Home win,43.9,0,0.21959,739857,1.3 - 1.0
+Championship,ch,3,Derby County v Swansea City (Sat),Draw,28.2,1,0.58001,739857,1.3 - 1.0
+Championship,ch,3,Derby County v Swansea City (Sat),Away win,27.9,2,0.86042,739857,1.3 - 1.0
+Championship,ch,3,Middlesbrough v West Bromwich Albion (Sat),Home win,44.9,0,0.22462,739857,1.3 - 0.9
+Championship,ch,3,Middlesbrough v West Bromwich Albion (Sat),Draw,28.3,1,0.59052,739857,1.3 - 0.9
+Championship,ch,3,Middlesbrough v West Bromwich Albion (Sat),Away win,26.8,2,0.8659,739857,1.3 - 0.9
+Championship,ch,3,Norwich City v Burnley (Sat),Home win,21.1,0,0.10525,739857,1.0 - 1.7
+Championship,ch,3,Norwich City v Burnley (Sat),Draw,23.8,1,0.32926,739857,1.0 - 1.7
+Championship,ch,3,Norwich City v Burnley (Sat),Away win,55.2,2,0.72401,739857,1.0 - 1.7
+Championship,ch,3,Southampton v Millwall (Sat),Home win,49.4,0,0.24682,739857,1.4 - 0.9
+Championship,ch,3,Southampton v Millwall (Sat),Draw,26.9,1,0.6281,739857,1.4 - 0.9
+Championship,ch,3,Southampton v Millwall (Sat),Away win,23.7,2,0.88128,739857,1.4 - 0.9
+Championship,ch,3,Watford v West Ham United (Sat),Home win,19.3,0,0.09663,739857,0.9 - 1.8
+Championship,ch,3,Watford v West Ham United (Sat),Draw,23.4,1,0.31037,739857,0.9 - 1.8
+Championship,ch,3,Watford v West Ham United (Sat),Away win,57.3,2,0.71374,739857,0.9 - 1.8
+Championship,ch,3,Wolves v Stoke City (Sat),Home win,65.7,0,0.32836,739857,1.9 - 0.7
+Championship,ch,3,Wolves v Stoke City (Sat),Draw,21.3,1,0.76309,739857,1.9 - 0.7
+Championship,ch,3,Wolves v Stoke City (Sat),Away win,13.1,2,0.93474,739857,1.9 - 0.7
+League One,l1,3,AFC Wimbledon v Wigan Athletic (Sat),Home win,20.1,0,0.10029,739857,0.9 - 1.6
+League One,l1,3,AFC Wimbledon v Wigan Athletic (Sat),Draw,24.6,1,0.32381,739857,0.9 - 1.6
+League One,l1,3,AFC Wimbledon v Wigan Athletic (Sat),Away win,55.3,2,0.72352,739857,0.9 - 1.6
+League One,l1,3,Blackpool v Peterborough United (Sat),Home win,51.3,0,0.25628,739857,1.8 - 1.2
+League One,l1,3,Blackpool v Peterborough United (Sat),Draw,23.3,1,0.6289,739857,1.8 - 1.2
+League One,l1,3,Blackpool v Peterborough United (Sat),Away win,25.5,2,0.87263,739857,1.8 - 1.2
+League One,l1,3,Cambridge United v Huddersfield Town (Sat),Home win,32.7,0,0.1634,739857,1.2 - 1.4
+League One,l1,3,Cambridge United v Huddersfield Town (Sat),Draw,26.5,1,0.45913,739857,1.2 - 1.4
+League One,l1,3,Cambridge United v Huddersfield Town (Sat),Away win,40.9,2,0.79573,739857,1.2 - 1.4
+League One,l1,3,Leyton Orient v Barnsley (Sat),Home win,14.1,0,0.07051,739857,0.8 - 2.1
+League One,l1,3,Leyton Orient v Barnsley (Sat),Draw,20.0,1,0.24118,739857,0.8 - 2.1
+League One,l1,3,Leyton Orient v Barnsley (Sat),Away win,65.9,2,0.67067,739857,0.8 - 2.1
+League One,l1,3,Mansfield Town v Luton Town (Sat),Home win,24.1,0,0.12039,739857,1.0 - 1.6
+League One,l1,3,Mansfield Town v Luton Town (Sat),Draw,24.8,1,0.36482,739857,1.0 - 1.6
+League One,l1,3,Mansfield Town v Luton Town (Sat),Away win,51.1,2,0.74443,739857,1.0 - 1.6
+League One,l1,3,Milton Keynes Dons v Leicester City (Sat),Home win,25.2,0,0.12618,739857,1.1 - 1.6
+League One,l1,3,Milton Keynes Dons v Leicester City (Sat),Draw,24.8,1,0.37644,739857,1.1 - 1.6
+League One,l1,3,Milton Keynes Dons v Leicester City (Sat),Away win,49.9,2,0.75026,739857,1.1 - 1.6
+League One,l1,3,Notts County v Burton Albion (Sat),Home win,55.2,0,0.27593,739857,2.0 - 1.2
+League One,l1,3,Notts County v Burton Albion (Sat),Draw,21.9,1,0.66129,739857,2.0 - 1.2
+League One,l1,3,Notts County v Burton Albion (Sat),Away win,22.9,2,0.88537,739857,2.0 - 1.2
+League One,l1,3,Oxford United v Reading (Sat),Home win,56.7,0,0.28367,739857,1.9 - 1.1
+League One,l1,3,Oxford United v Reading (Sat),Draw,22.2,1,0.67841,739857,1.9 - 1.1
+League One,l1,3,Oxford United v Reading (Sat),Away win,21.1,2,0.89475,739857,1.9 - 1.1
+League One,l1,3,Plymouth Argyle v Bradford City (Sat),Home win,72.3,0,0.36146,739857,2.3 - 0.7
+League One,l1,3,Plymouth Argyle v Bradford City (Sat),Draw,17.6,1,0.81088,739857,2.3 - 0.7
+League One,l1,3,Plymouth Argyle v Bradford City (Sat),Away win,10.1,2,0.94942,739857,2.3 - 0.7
+League One,l1,3,Sheffield Wednesday v Bromley (Sat),Home win,48.3,0,0.24129,739857,1.4 - 0.9
+League One,l1,3,Sheffield Wednesday v Bromley (Sat),Draw,27.5,1,0.62018,739857,1.4 - 0.9
+League One,l1,3,Sheffield Wednesday v Bromley (Sat),Away win,24.2,2,0.87889,739857,1.4 - 0.9
+League One,l1,3,Stevenage v Doncaster Rovers (Sat),Home win,31.8,0,0.15888,739857,1.1 - 1.3
+League One,l1,3,Stevenage v Doncaster Rovers (Sat),Draw,27.3,1,0.45437,739857,1.1 - 1.3
+League One,l1,3,Stevenage v Doncaster Rovers (Sat),Away win,40.9,2,0.79549,739857,1.1 - 1.3
+League One,l1,3,Stockport County v Wycombe Wanderers (Sat),Home win,52.1,0,0.26053,739857,1.3 - 0.6
+League One,l1,3,Stockport County v Wycombe Wanderers (Sat),Draw,29.7,1,0.66931,739857,1.3 - 0.6
+League One,l1,3,Stockport County v Wycombe Wanderers (Sat),Away win,18.2,2,0.90878,739857,1.3 - 0.6
+League Two,l2,3,Barnet v Cheltenham Town (Sat),Home win,48.1,0,0.2405,739857,1.6 - 1.1
+League Two,l2,3,Barnet v Cheltenham Town (Sat),Draw,24.9,1,0.60559,739857,1.6 - 1.1
+League Two,l2,3,Barnet v Cheltenham Town (Sat),Away win,27.0,2,0.86509,739857,1.6 - 1.1
+League Two,l2,3,Colchester United v Rochdale (Sat),Home win,51.8,0,0.25895,739857,1.7 - 1.1
+League Two,l2,3,Colchester United v Rochdale (Sat),Draw,23.8,1,0.63684,739857,1.7 - 1.1
+League Two,l2,3,Colchester United v Rochdale (Sat),Away win,24.4,2,0.87789,739857,1.7 - 1.1
+League Two,l2,3,Crawley Town v Bristol Rovers (Sat),Home win,33.9,0,0.16969,739857,1.2 - 1.3
+League Two,l2,3,Crawley Town v Bristol Rovers (Sat),Draw,27.4,1,0.47638,739857,1.2 - 1.3
+League Two,l2,3,Crawley Town v Bristol Rovers (Sat),Away win,38.7,2,0.80669,739857,1.2 - 1.3
+League Two,l2,3,Gillingham v Northampton Town (Sat),Home win,30.1,0,0.15061,739857,1.0 - 1.3
+League Two,l2,3,Gillingham v Northampton Town (Sat),Draw,27.9,1,0.44066,739857,1.0 - 1.3
+League Two,l2,3,Gillingham v Northampton Town (Sat),Away win,42.0,2,0.79005,739857,1.0 - 1.3
+League Two,l2,3,Grimsby Town v Fleetwood Town (Sat),Home win,39.4,0,0.197,739857,1.3 - 1.2
+League Two,l2,3,Grimsby Town v Fleetwood Town (Sat),Draw,26.6,1,0.52675,739857,1.3 - 1.2
+League Two,l2,3,Grimsby Town v Fleetwood Town (Sat),Away win,34.0,2,0.82976,739857,1.3 - 1.2
+League Two,l2,3,Newport County v Tranmere Rovers (Sat),Home win,47.3,0,0.23632,739857,1.5 - 1.1
+League Two,l2,3,Newport County v Tranmere Rovers (Sat),Draw,25.7,1,0.60126,739857,1.5 - 1.1
+League Two,l2,3,Newport County v Tranmere Rovers (Sat),Away win,27.0,2,0.86494,739857,1.5 - 1.1
+League Two,l2,3,Oldham Athletic v Swindon Town (Sat),Home win,35.9,0,0.17956,739857,1.5 - 1.6
+League Two,l2,3,Oldham Athletic v Swindon Town (Sat),Draw,23.9,1,0.4788,739857,1.5 - 1.6
+League Two,l2,3,Oldham Athletic v Swindon Town (Sat),Away win,40.2,2,0.79924,739857,1.5 - 1.6
+League Two,l2,3,Port Vale v Crewe Alexandra (Sat),Home win,43.2,0,0.2162,739857,1.3 - 1.0
+League Two,l2,3,Port Vale v Crewe Alexandra (Sat),Draw,28.1,1,0.57273,739857,1.3 - 1.0
+League Two,l2,3,Port Vale v Crewe Alexandra (Sat),Away win,28.7,2,0.85652,739857,1.3 - 1.0
+League Two,l2,3,Rotherham United v Chesterfield (Sat),Home win,52.7,0,0.26364,739857,1.8 - 1.1
+League Two,l2,3,Rotherham United v Chesterfield (Sat),Draw,23.1,1,0.6426,739857,1.8 - 1.1
+League Two,l2,3,Rotherham United v Chesterfield (Sat),Away win,24.2,2,0.87895,739857,1.8 - 1.1
+League Two,l2,3,Shrewsbury Town v Salford City (Sat),Home win,27.3,0,0.13649,739857,0.9 - 1.3
+League Two,l2,3,Shrewsbury Town v Salford City (Sat),Draw,28.8,1,0.4168,739857,0.9 - 1.3
+League Two,l2,3,Shrewsbury Town v Salford City (Sat),Away win,43.9,2,0.78031,739857,0.9 - 1.3
+League Two,l2,3,Walsall v Accrington Stanley (Sat),Home win,47.6,0,0.23819,739857,1.4 - 0.9
+League Two,l2,3,Walsall v Accrington Stanley (Sat),Draw,27.6,1,0.6142,739857,1.4 - 0.9
+League Two,l2,3,Walsall v Accrington Stanley (Sat),Away win,24.8,2,0.87601,739857,1.4 - 0.9
+League Two,l2,3,York City v Exeter City (Sat),Home win,19.4,0,0.09698,739857,0.7 - 1.3
+League Two,l2,3,York City v Exeter City (Sat),Draw,29.6,1,0.34191,739857,0.7 - 1.3
+League Two,l2,3,York City v Exeter City (Sat),Away win,51.0,2,0.74493,739857,0.7 - 1.3
+National League,nl,4,Boreham Wood v Boston United (Thu),Home win,57.0,0,0.28503,739855,1.7 - 0.8
+National League,nl,4,Boreham Wood v Boston United (Thu),Draw,24.0,1,0.68985,739855,1.7 - 0.8
+National League,nl,4,Boreham Wood v Boston United (Thu),Away win,19.0,2,0.90482,739855,1.7 - 0.8
+National League,nl,4,AFC Fylde v Forest Green Rovers (Fri),Home win,22.5,0,0.11256,739856,1.2 - 2.0
+National League,nl,4,AFC Fylde v Forest Green Rovers (Fri),Draw,21.6,1,0.333,739856,1.2 - 2.0
+National League,nl,4,AFC Fylde v Forest Green Rovers (Fri),Away win,55.9,2,0.72043,739856,1.2 - 2.0
+National League,nl,4,AFC Hornchurch v Woking (Fri),Home win,20.1,0,0.10032,739856,0.8 - 1.5
+National League,nl,4,AFC Hornchurch v Woking (Fri),Draw,25.7,1,0.32916,739856,0.8 - 1.5
+National League,nl,4,AFC Hornchurch v Woking (Fri),Away win,54.2,2,0.72884,739856,0.8 - 1.5
+National League,nl,4,Aldershot v Harrogate Town (Fri),Home win,33.9,0,0.16955,739856,1.4 - 1.6
+National League,nl,4,Aldershot v Harrogate Town (Fri),Draw,24.1,1,0.45953,739856,1.4 - 1.6
+National League,nl,4,Aldershot v Harrogate Town (Fri),Away win,42.0,2,0.78998,739856,1.4 - 1.6
+National League,nl,4,Altrincham v Halifax Town (Fri),Home win,40.2,0,0.20123,739856,1.2 - 1.0
+National League,nl,4,Altrincham v Halifax Town (Fri),Draw,29.1,1,0.54787,739856,1.2 - 1.0
+National League,nl,4,Altrincham v Halifax Town (Fri),Away win,30.7,2,0.84664,739856,1.2 - 1.0
+National League,nl,4,Barrow v Yeovil Town (Fri),Home win,43.8,0,0.21897,739856,1.1 - 0.8
+National League,nl,4,Barrow v Yeovil Town (Fri),Draw,30.5,1,0.59032,739856,1.1 - 0.8
+National League,nl,4,Barrow v Yeovil Town (Fri),Away win,25.7,2,0.87135,739856,1.1 - 0.8
+National League,nl,4,Gateshead v Sutton United (Fri),Home win,41.3,0,0.20658,739856,1.7 - 1.6
+National League,nl,4,Gateshead v Sutton United (Fri),Draw,23.0,1,0.52835,739856,1.7 - 1.6
+National League,nl,4,Gateshead v Sutton United (Fri),Away win,35.6,2,0.82177,739856,1.7 - 1.6
+National League,nl,4,Hartlepool United v Eastleigh (Fri),Home win,48.2,0,0.24105,739856,1.5 - 1.0
+National League,nl,4,Hartlepool United v Eastleigh (Fri),Draw,26.2,1,0.61317,739856,1.5 - 1.0
+National League,nl,4,Hartlepool United v Eastleigh (Fri),Away win,25.6,2,0.87211,739856,1.5 - 1.0
+National League,nl,4,Scunthorpe United v Solihull Moors (Fri),Home win,47.8,0,0.23911,739856,1.6 - 1.1
+National League,nl,4,Scunthorpe United v Solihull Moors (Fri),Draw,25.0,1,0.60316,739856,1.6 - 1.1
+National League,nl,4,Scunthorpe United v Solihull Moors (Fri),Away win,27.2,2,0.86405,739856,1.6 - 1.1
+National League,nl,4,Southend United v Kidderminster Harriers (Fri),Home win,53.6,0,0.26786,739856,1.5 - 0.8
+National League,nl,4,Southend United v Kidderminster Harriers (Fri),Draw,26.3,1,0.66739,739856,1.5 - 0.8
+National League,nl,4,Southend United v Kidderminster Harriers (Fri),Away win,20.1,2,0.89953,739856,1.5 - 0.8
+National League,nl,4,Tamworth v Worthing (Fri),Home win,64.6,0,0.32287,739856,2.3 - 1.1
+National League,nl,4,Tamworth v Worthing (Fri),Draw,18.8,1,0.73962,739856,2.3 - 1.1
+National League,nl,4,Tamworth v Worthing (Fri),Away win,16.6,2,0.91675,739856,2.3 - 1.1
+National League,nl,4,Wealdstone v Carlisle United (Fri),Home win,32.2,0,0.16078,739856,1.2 - 1.4
+National League,nl,4,Wealdstone v Carlisle United (Fri),Draw,26.4,1,0.45349,739856,1.2 - 1.4
+National League,nl,4,Wealdstone v Carlisle United (Fri),Away win,41.5,2,0.79271,739856,1.2 - 1.4
+National League North,nln,5,Hednesford v Harborough T (Fri),Home win,90.9,0,0.45469,739856,3.2 - 0.4
+National League North,nln,5,Hednesford v Harborough T (Fri),Draw,7.1,1,0.94482,739856,3.2 - 0.4
+National League North,nln,5,Hednesford v Harborough T (Fri),Away win,2.0,2,0.99013,739856,3.2 - 0.4
+National League North,nln,5,Morecambe v Telford (Fri),Home win,60.9,0,0.30452,739856,1.9 - 0.9
+National League North,nln,5,Morecambe v Telford (Fri),Draw,22.2,1,0.71987,739856,1.9 - 0.9
+National League North,nln,5,Morecambe v Telford (Fri),Away win,16.9,2,0.91534,739856,1.9 - 0.9
+National League North,nln,5,Bedford Town v Spennymoor United (Sat),Home win,43.7,0,0.2187,739857,1.9 - 1.6
+National League North,nln,5,Bedford Town v Spennymoor United (Sat),Draw,22.1,1,0.54797,739857,1.9 - 1.6
+National League North,nln,5,Bedford Town v Spennymoor United (Sat),Away win,34.1,2,0.82927,739857,1.9 - 1.6
+National League North,nln,5,Brackley Town v South Shields (Sat),Home win,42.7,0,0.21341,739857,1.2 - 1.0
+National League North,nln,5,Brackley Town v South Shields (Sat),Draw,28.8,1,0.57075,739857,1.2 - 1.0
+National League North,nln,5,Brackley Town v South Shields (Sat),Away win,28.5,2,0.85735,739857,1.2 - 1.0
+National League North,nln,5,Darlington v Macclesfield Town (Sat),Home win,25.7,0,0.12859,739857,1.4 - 2.1
+National League North,nln,5,Darlington v Macclesfield Town (Sat),Draw,21.1,1,0.36255,739857,1.4 - 2.1
+National League North,nln,5,Darlington v Macclesfield Town (Sat),Away win,53.2,2,0.73396,739857,1.4 - 2.1
+National League North,nln,5,Hebburn Town v Kings Lynn (Sat),Home win,37.0,0,0.18499,739857,1.4 - 1.4
+National League North,nln,5,Hebburn Town v Kings Lynn (Sat),Draw,25.4,1,0.49691,739857,1.4 - 1.4
+National League North,nln,5,Hebburn Town v Kings Lynn (Sat),Away win,37.6,2,0.81193,739857,1.4 - 1.4
+National League North,nln,5,Hereford v Chester City (Sat),Home win,33.4,0,0.16696,739857,1.4 - 1.6
+National League North,nln,5,Hereford v Chester City (Sat),Draw,24.2,1,0.45502,739857,1.4 - 1.6
+National League North,nln,5,Hereford v Chester City (Sat),Away win,42.4,2,0.78806,739857,1.4 - 1.6
+National League North,nln,5,Marine v Radcliffe Borough (Sat),Home win,45.5,0,0.22772,739857,1.8 - 1.5
+National League North,nln,5,Marine v Radcliffe Borough (Sat),Draw,22.5,1,0.568,739857,1.8 - 1.5
+National League North,nln,5,Marine v Radcliffe Borough (Sat),Away win,31.9,2,0.84028,739857,1.8 - 1.5
+National League North,nln,5,Merthyr Tydfil v Chorley (Sat),Home win,39.1,0,0.19569,739857,1.7 - 1.7
+National League North,nln,5,Merthyr Tydfil v Chorley (Sat),Draw,23.0,1,0.50628,739857,1.7 - 1.7
+National League North,nln,5,Merthyr Tydfil v Chorley (Sat),Away win,37.9,2,0.81059,739857,1.7 - 1.7
+National League North,nln,5,Oxford City v Buxton (Sat),Home win,29.3,0,0.14672,739857,1.5 - 1.9
+National League North,nln,5,Oxford City v Buxton (Sat),Draw,22.4,1,0.40552,739857,1.5 - 1.9
+National League North,nln,5,Oxford City v Buxton (Sat),Away win,48.2,2,0.7588,739857,1.5 - 1.9
+National League North,nln,5,Scarborough Athletic v Southport (Sat),Home win,46.9,0,0.23462,739857,1.5 - 1.1
+National League North,nln,5,Scarborough Athletic v Southport (Sat),Draw,25.8,1,0.59813,739857,1.5 - 1.1
+National League North,nln,5,Scarborough Athletic v Southport (Sat),Away win,27.3,2,0.8635,739857,1.5 - 1.1
+National League North,nln,5,Spalding Utd v Worksop Town (Sat),Home win,10.2,0,0.05112,739857,1.0 - 3.0
+National League North,nln,5,Spalding Utd v Worksop Town (Sat),Draw,13.6,1,0.17037,739857,1.0 - 3.0
+National League North,nln,5,Spalding Utd v Worksop Town (Sat),Away win,76.1,2,0.61925,739857,1.0 - 3.0
+National League South,nls,5,AFC Totton v Chesham United (Sat),Home win,49.0,0,0.24483,739857,1.7 - 1.2
+National League South,nls,5,AFC Totton v Chesham United (Sat),Draw,23.8,1,0.60862,739857,1.7 - 1.2
+National League South,nls,5,AFC Totton v Chesham United (Sat),Away win,27.2,2,0.86379,739857,1.7 - 1.2
+National League South,nls,5,Billericay Town v Tonbridge (Sat),Home win,36.1,0,0.18069,739857,1.4 - 1.5
+National League South,nls,5,Billericay Town v Tonbridge (Sat),Draw,24.6,1,0.48455,739857,1.4 - 1.5
+National League South,nls,5,Billericay Town v Tonbridge (Sat),Away win,39.2,2,0.80385,739857,1.4 - 1.5
+National League South,nls,5,Chelmsford City v Maidenhead United (Sat),Home win,28.2,0,0.14125,739857,0.9 - 1.2
+National League South,nls,5,Chelmsford City v Maidenhead United (Sat),Draw,29.1,1,0.42787,739857,0.9 - 1.2
+National League South,nls,5,Chelmsford City v Maidenhead United (Sat),Away win,42.7,2,0.78662,739857,0.9 - 1.2
+National League South,nls,5,Dover Athletic v Braintree Town (Sat),Home win,30.7,0,0.15355,739857,1.2 - 1.4
+National League South,nls,5,Dover Athletic v Braintree Town (Sat),Draw,25.9,1,0.43675,739857,1.2 - 1.4
+National League South,nls,5,Dover Athletic v Braintree Town (Sat),Away win,43.4,2,0.7832,739857,1.2 - 1.4
+National League South,nls,5,Farnborough Town v Ebbsfleet United (Sat),Home win,39.9,0,0.19947,739857,1.6 - 1.5
+National League South,nls,5,Farnborough Town v Ebbsfleet United (Sat),Draw,24.1,1,0.51928,739857,1.6 - 1.5
+National League South,nls,5,Farnborough Town v Ebbsfleet United (Sat),Away win,36.0,2,0.81982,739857,1.6 - 1.5
+National League South,nls,5,Hemel Hempstead v Weston-super-Mare (Sat),Home win,26.2,0,0.13106,739857,1.1 - 1.6
+National League South,nls,5,Hemel Hempstead v Weston-super-Mare (Sat),Draw,24.8,1,0.38589,739857,1.1 - 1.6
+National League South,nls,5,Hemel Hempstead v Weston-super-Mare (Sat),Away win,49.0,2,0.75483,739857,1.1 - 1.6
+National League South,nls,5,Horsham v Farnham Town (Sat),Home win,26.3,0,0.1314,739857,1.5 - 2.1
+National League South,nls,5,Horsham v Farnham Town (Sat),Draw,20.8,1,0.36661,739857,1.5 - 2.1
+National League South,nls,5,Horsham v Farnham Town (Sat),Away win,53.0,2,0.73521,739857,1.5 - 2.1
+National League South,nls,5,Maidstone United v Salisbury City (Sat),Home win,54.1,0,0.27057,739857,1.8 - 1.1
+National League South,nls,5,Maidstone United v Salisbury City (Sat),Draw,23.3,1,0.65769,739857,1.8 - 1.1
+National League South,nls,5,Maidstone United v Salisbury City (Sat),Away win,22.6,2,0.88712,739857,1.8 - 1.1
+National League South,nls,5,Slough Town v Folkestone (Sat),Home win,51.9,0,0.25927,739857,2.1 - 1.5
+National League South,nls,5,Slough Town v Folkestone (Sat),Draw,20.7,1,0.62215,739857,2.1 - 1.5
+National League South,nls,5,Slough Town v Folkestone (Sat),Away win,27.4,2,0.86289,739857,2.1 - 1.5
+National League South,nls,5,Torquay United v Hampton & Richmond (Sat),Home win,54.2,0,0.27093,739857,2.1 - 1.3
+National League South,nls,5,Torquay United v Hampton & Richmond (Sat),Draw,21.4,1,0.64874,739857,2.1 - 1.3
+National League South,nls,5,Torquay United v Hampton & Richmond (Sat),Away win,24.4,2,0.8778,739857,2.1 - 1.3
+National League South,nls,5,Truro City v Dagenham & Redbridge (Sat),Home win,26.4,0,0.13209,739857,0.9 - 1.3
+National League South,nls,5,Truro City v Dagenham & Redbridge (Sat),Draw,28.9,1,0.40875,739857,0.9 - 1.3
+National League South,nls,5,Truro City v Dagenham & Redbridge (Sat),Away win,44.7,2,0.77666,739857,0.9 - 1.3
+National League South,nls,5,Walton & Hersham v Dorking Wanderers (Sat),Home win,38.1,0,0.19052,739857,1.8 - 1.8
+National League South,nls,5,Walton & Hersham v Dorking Wanderers (Sat),Draw,22.0,1,0.49084,739857,1.8 - 1.8
+National League South,nls,5,Walton & Hersham v Dorking Wanderers (Sat),Away win,39.9,2,0.80031,739857,1.8 - 1.8
