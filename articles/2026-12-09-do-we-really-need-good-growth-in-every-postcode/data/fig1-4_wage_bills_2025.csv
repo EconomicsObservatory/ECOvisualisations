@@ -1,0 +1,409 @@
+lad08_code,district,region,authority_2025,workplace_wage_bill_gbp_m,resident_wage_bill_gbp_m,estimated_from_2010_shares,resident_figure_imputed
+17UB,Amber Valley,East Midlands,Amber Valley,1530.3,2015.2,False,True
+37UB,Ashfield,East Midlands,Ashfield,1853.9,1719.0,False,False
+37UC,Bassetlaw,East Midlands,Bassetlaw,2085.7,1702.4,False,False
+31UB,Blaby,East Midlands,Blaby,2457.4,1585.4,False,False
+17UC,Bolsover,East Midlands,Bolsover,1003.0,1148.0,False,False
+32UB,Boston,East Midlands,Boston,756.2,891.1,False,False
+37UD,Broxtowe,East Midlands,Broxtowe,1015.0,1703.0,False,False
+31UC,Charnwood,East Midlands,Charnwood,2604.3,3061.5,False,False
+17UD,Chesterfield,East Midlands,Chesterfield,1927.8,1519.2,False,False
+34UB,Corby,East Midlands,North Northamptonshire,1173.6,1057.9,True,False
+34UC,Daventry,East Midlands,West Northamptonshire,945.4,1738.3,True,False
+00FK,Derby,East Midlands,Derby,5499.3,3870.7,False,False
+17UF,Derbyshire Dales,East Midlands,Derbyshire Dales,846.9,983.2,False,False
+32UC,East Lindsey,East Midlands,East Lindsey,1157.2,1340.5,False,False
+34UD,East Northamptonshire,East Midlands,North Northamptonshire,775.9,1780.0,True,False
+17UG,Erewash,East Midlands,Erewash,1143.9,1645.0,False,False
+37UE,Gedling,East Midlands,Gedling,743.3,1840.6,False,False
+31UD,Harborough,East Midlands,Harborough,1118.2,1902.4,False,False
+17UH,High Peak,East Midlands,High Peak,977.7,1562.7,False,False
+31UE,Hinckley and Bosworth,East Midlands,Hinckley and Bosworth,1792.6,1945.2,False,False
+34UE,Kettering,East Midlands,North Northamptonshire,1505.4,1925.1,True,False
+00FN,Leicester,East Midlands,Leicester,5206.8,4409.5,False,False
+32UD,Lincoln,East Midlands,Lincoln,2041.1,1510.3,False,False
+37UF,Mansfield,East Midlands,Mansfield,1006.9,1278.6,False,False
+31UG,Melton,East Midlands,Melton,413.3,623.0,False,False
+37UG,Newark and Sherwood,East Midlands,Newark and Sherwood,1300.4,1695.5,False,False
+17UJ,North East Derbyshire,East Midlands,North East Derbyshire,917.9,1737.8,False,False
+32UE,North Kesteven,East Midlands,North Kesteven,1444.6,2044.0,False,False
+31UH,North West Leicestershire,East Midlands,North West Leicestershire,1928.2,1802.9,False,False
+34UF,Northampton,East Midlands,West Northamptonshire,4507.0,3702.0,True,False
+00FY,Nottingham,East Midlands,Nottingham,5520.3,3135.7,False,False
+31UJ,Oadby and Wigston,East Midlands,Oadby and Wigston,434.2,1082.2,False,False
+37UJ,Rushcliffe,East Midlands,Rushcliffe,1671.6,2356.9,False,False
+00FP,Rutland,East Midlands,Rutland,596.8,790.0,False,False
+17UK,South Derbyshire,East Midlands,South Derbyshire,1040.0,2145.3,False,False
+32UF,South Holland,East Midlands,South Holland,1208.1,1505.0,False,False
+32UG,South Kesteven,East Midlands,South Kesteven,1690.8,2163.9,False,False
+34UG,South Northamptonshire,East Midlands,West Northamptonshire,1002.3,1771.1,True,False
+34UH,Wellingborough,East Midlands,North Northamptonshire,1171.8,1311.8,True,False
+32UH,West Lindsey,East Midlands,West Lindsey,960.0,1650.7,False,False
+42UB,Babergh,East of England,Babergh,844.3,1387.4,False,False
+22UB,Basildon,East of England,Basildon,2922.6,3280.6,False,False
+09UD,Bedford,East of England,Bedford,2931.4,3396.3,False,False
+22UC,Braintree,East of England,Braintree,1563.6,2556.5,False,False
+33UB,Breckland,East of England,Breckland,1446.7,1904.0,False,False
+22UD,Brentwood,East of England,Brentwood,936.5,1735.5,False,False
+33UC,Broadland,East of England,Broadland,1908.8,2310.6,False,False
+26UB,Broxbourne,East of England,Broxbourne,751.0,1672.7,False,False
+12UB,Cambridge,East of England,Cambridge,6778.4,3417.9,False,False
+22UE,Castle Point,East of England,Castle Point,433.4,1297.8,False,False
+22UF,Chelmsford,East of England,Chelmsford,2826.8,3196.9,False,False
+22UG,Colchester,East of England,Colchester,2978.5,3322.9,False,False
+26UC,Dacorum,East of England,Dacorum,3107.5,2817.7,False,False
+12UC,East Cambridgeshire,East of England,East Cambridgeshire,1069.1,2022.4,False,False
+26UD,East Hertfordshire,East of England,East Hertfordshire,1685.4,3726.8,False,False
+22UH,Epping Forest,East of England,Epping Forest,1395.7,2533.6,False,False
+12UD,Fenland,East of England,Fenland,1118.6,1568.6,False,False
+42UC,Forest Heath,East of England,West Suffolk,762.9,844.6,True,False
+33UD,Great Yarmouth,East of England,Great Yarmouth,1173.2,1349.5,False,False
+22UJ,Harlow,East of England,Harlow,1121.5,1367.0,False,False
+26UE,Hertsmere,East of England,Hertsmere,1539.2,1893.5,False,False
+12UE,Huntingdonshire,East of England,Huntingdonshire,3006.0,3638.2,False,False
+42UD,Ipswich,East of England,Ipswich,2563.7,2453.4,False,False
+33UE,King's Lynn and West Norfolk,East of England,King's Lynn and West Norfolk,1741.7,2122.7,False,False
+00KA,Luton,East of England,Luton,2350.3,2678.0,False,False
+22UK,Maldon,East of England,Maldon,512.9,1158.6,False,False
+09UC,Mid Bedfordshire,East of England,Central Bedfordshire,2428.8,3251.4,True,False
+42UE,Mid Suffolk,East of England,Mid Suffolk,1428.5,1791.1,False,False
+26UF,North Hertfordshire,East of England,North Hertfordshire,1441.4,3203.4,False,False
+33UF,North Norfolk,East of England,North Norfolk,781.0,1162.3,False,False
+33UG,Norwich,East of England,Norwich,2974.2,2690.4,False,False
+00JA,Peterborough,East of England,Peterborough,3398.0,2937.0,False,False
+22UL,Rochford,East of England,Rochford,642.3,1431.5,False,False
+09UE,South Bedfordshire,East of England,Central Bedfordshire,1340.2,2613.4,True,False
+12UG,South Cambridgeshire,East of England,South Cambridgeshire,4599.1,4636.7,False,False
+33UH,South Norfolk,East of England,South Norfolk,2560.7,2754.1,False,False
+00KF,Southend-on-Sea,East of England,Southend-on-Sea,1414.3,2871.3,False,False
+26UG,St Albans,East of England,St Albans,2126.8,3652.6,False,False
+42UF,St Edmundsbury,East of England,West Suffolk,1944.5,2181.2,True,False
+26UH,Stevenage,East of England,Stevenage,2906.3,1655.6,False,False
+42UG,Suffolk Coastal,East of England,East Suffolk,2223.7,2017.8,True,False
+22UN,Tendring,East of England,Tendring,1142.3,1976.4,False,False
+26UJ,Three Rivers,East of England,Three Rivers,1655.7,2120.5,False,False
+00KG,Thurrock,East of England,Thurrock,1877.4,2855.1,False,False
+22UQ,Uttlesford,East of England,Uttlesford,1359.9,2006.6,False,False
+26UK,Watford,East of England,Watford,1707.9,2022.5,False,False
+42UH,Waveney,East of England,East Suffolk,1476.0,1429.8,True,False
+26UL,Welwyn Hatfield,East of England,Welwyn Hatfield,3217.5,2074.2,False,False
+00AB,Barking and Dagenham,London,Barking and Dagenham,1567.5,2844.0,False,False
+00AC,Barnet,London,Barnet,3156.2,7176.8,False,False
+00AD,Bexley,London,Bexley,2169.7,4487.2,False,False
+00AE,Brent,London,Brent,3346.0,5706.1,False,False
+00AF,Bromley,London,Bromley,2932.4,7461.7,False,False
+00AG,Camden,London,Camden,21729.3,5199.7,False,False
+00AA,City of London,London,City of London,49619.6,493.2,False,True
+00AH,Croydon,London,Croydon,3939.9,7439.2,False,False
+00AJ,Ealing,London,Ealing,3501.9,6634.7,False,False
+00AK,Enfield,London,Enfield,3212.8,5060.0,False,False
+00AL,Greenwich,London,Greenwich,3228.7,6735.0,False,False
+00AM,Hackney,London,Hackney,5104.4,5137.8,False,False
+00AN,Hammersmith and Fulham,London,Hammersmith and Fulham,5595.1,4796.4,False,False
+00AP,Haringey,London,Haringey,1640.4,4755.1,False,False
+00AQ,Harrow,London,Harrow,1771.1,5154.8,False,False
+00AR,Havering,London,Havering,2572.1,4584.8,False,False
+00AS,Hillingdon,London,Hillingdon,9199.0,5547.6,False,False
+00AT,Hounslow,London,Hounslow,5516.4,5036.7,False,False
+00AU,Islington,London,Islington,10587.4,6565.8,False,False
+00AW,Kensington and Chelsea,London,Kensington and Chelsea,3668.5,3636.8,False,False
+00AX,Kingston upon Thames,London,Kingston upon Thames,2876.9,3497.8,False,False
+00AY,Lambeth,London,Lambeth,5245.6,7743.1,False,False
+00AZ,Lewisham,London,Lewisham,2595.8,6485.0,False,False
+00BA,Merton,London,Merton,2165.5,5163.2,False,False
+00BB,Newham,London,Newham,5327.7,6086.3,False,False
+00BC,Redbridge,London,Redbridge,2047.1,4841.7,False,False
+00BD,Richmond upon Thames,London,Richmond upon Thames,2307.4,4519.4,False,False
+00BE,Southwark,London,Southwark,13548.8,7669.7,False,False
+00BF,Sutton,London,Sutton,2036.0,4101.1,False,False
+00BG,Tower Hamlets,London,Tower Hamlets,22832.0,7356.5,False,False
+00BH,Waltham Forest,London,Waltham Forest,1456.2,4970.1,False,False
+00BJ,Wandsworth,London,Wandsworth,5169.1,8616.9,False,False
+00BK,Westminster,London,Westminster,39267.6,4561.7,False,False
+35UB,Alnwick,North East,Northumberland,242.5,492.5,True,False
+35UC,Berwick-upon-Tweed,North East,Northumberland,228.8,260.7,True,False
+35UD,Blyth Valley,North East,Northumberland,657.5,1187.5,True,False
+35UE,Castle Morpeth,North East,Northumberland,1111.3,829.5,True,False
+20UB,Chester-le-Street,North East,County Durham,324.8,939.5,True,False
+00EH,Darlington,North East,Darlington,1578.5,1674.4,False,False
+20UD,Derwentside,North East,County Durham,623.5,1152.8,True,False
+20UE,Durham,North East,County Durham,2149.2,1225.3,True,False
+20UF,Easington,North East,County Durham,712.0,1102.3,True,False
+00CH,Gateshead,North East,Gateshead,2972.3,2701.2,False,False
+00EB,Hartlepool,North East,Hartlepool,766.9,1047.7,False,False
+00EC,Middlesbrough,North East,Middlesbrough,1463.7,1576.4,False,False
+00CJ,Newcastle upon Tyne,North East,Newcastle upon Tyne,6589.5,3738.6,False,False
+00CK,North Tyneside,North East,North Tyneside,2494.3,3440.8,False,False
+00EE,Redcar and Cleveland,North East,Redcar and Cleveland,1207.1,1504.5,False,False
+20UG,Sedgefield,North East,County Durham,988.5,1178.0,True,False
+00CL,South Tyneside,North East,South Tyneside,1136.1,1738.4,False,False
+00EF,Stockton-on-Tees,North East,Stockton-on-Tees,2636.0,2813.8,False,False
+00CM,Sunderland,North East,Sunderland,3030.1,3442.6,False,False
+20UH,Teesdale,North East,County Durham,250.4,367.2,True,False
+35UF,Tynedale,North East,Northumberland,377.2,992.4,True,False
+35UG,Wansbeck,North East,Northumberland,469.2,777.6,True,False
+20UJ,Wear Valley,North East,County Durham,517.0,816.1,True,False
+16UB,Allerdale,North West,Cumberland,1017.7,1652.5,True,False
+16UC,Barrow-in-Furness,North West,Westmorland and Furness,957.2,1208.4,True,False
+00EX,Blackburn with Darwen,North West,Blackburn with Darwen,2202.4,1866.4,False,False
+00EY,Blackpool,North West,Blackpool,1656.4,1560.7,False,False
+00BL,Bolton,North West,Bolton,2996.7,3675.7,False,False
+30UD,Burnley,North West,Burnley,1079.4,1101.2,False,False
+00BM,Bury,North West,Bury,1938.5,2776.3,False,False
+16UD,Carlisle,North West,Cumberland,2047.5,1888.8,True,False
+13UB,Chester,North West,Cheshire West and Chester,2575.6,2382.5,True,False
+30UE,Chorley,North West,Chorley,1362.4,2164.6,False,False
+13UC,Congleton,North West,Cheshire East,1236.1,1757.8,True,False
+16UE,Copeland,North West,Cumberland,1809.6,1557.2,True,False
+13UD,Crewe and Nantwich,North West,Cheshire East,2685.1,2274.3,True,False
+16UF,Eden,North West,Westmorland and Furness,862.5,854.8,True,False
+13UE,Ellesmere Port & Neston,North West,Cheshire West and Chester,1131.7,1422.3,True,False
+30UF,Fylde,North West,Fylde,1394.4,1336.5,False,False
+00ET,Halton,North West,Halton,2403.5,2020.9,False,False
+30UG,Hyndburn,North West,Hyndburn,864.1,1023.9,False,False
+00BX,Knowsley,North West,Knowsley,3566.9,2183.3,False,False
+30UH,Lancaster,North West,Lancaster,1707.6,1796.8,False,False
+00BY,Liverpool,North West,Liverpool,9825.2,7442.3,False,False
+13UG,Macclesfield,North West,Cheshire East,3845.0,3858.0,True,False
+00BN,Manchester,North West,Manchester,18457.0,8446.6,False,False
+00BP,Oldham,North West,Oldham,2476.2,3032.3,False,False
+30UJ,Pendle,North West,Pendle,652.1,1025.6,False,False
+30UK,Preston,North West,Preston,3776.6,2370.8,False,False
+30UL,Ribble Valley,North West,Ribble Valley,1287.8,1238.7,False,False
+00BQ,Rochdale,North West,Rochdale,2528.7,3092.2,False,False
+30UM,Rossendale,North West,Rossendale,489.0,1057.4,False,False
+00BR,Salford,North West,Salford,5918.7,4667.1,False,False
+00CA,Sefton,North West,Sefton,2281.8,4118.3,False,False
+16UG,South Lakeland,North West,Westmorland and Furness,1821.8,1830.5,True,False
+30UN,South Ribble,North West,South Ribble,1693.9,1941.6,False,False
+00BZ,St. Helens,North West,St. Helens,1552.0,2991.4,False,False
+00BS,Stockport,North West,Stockport,3632.2,5039.0,False,False
+00BT,Tameside,North West,Tameside,1813.2,3200.6,False,False
+00BU,Trafford,North West,Trafford,4263.6,5089.8,False,False
+13UH,Vale Royal,North West,Cheshire West and Chester,1817.8,2506.4,True,False
+00EU,Warrington,North West,Warrington,5217.2,3920.4,False,False
+30UP,West Lancashire,North West,West Lancashire,1428.8,2006.2,False,False
+00BW,Wigan,North West,Wigan,3204.4,5148.7,False,False
+00CB,Wirral,North West,Wirral,2964.8,4741.2,False,False
+30UQ,Wyre,North West,Wyre,893.6,1620.1,False,False
+00QA,Aberdeen City,Scotland,Aberdeen City,5745.5,4378.5,False,False
+00QB,Aberdeenshire,Scotland,Aberdeenshire,3743.1,4662.7,False,False
+00QC,Angus,Scotland,Angus,863.1,1453.9,False,False
+00QD,Argyll & Bute,Scotland,Argyll and Bute,1241.6,1196.6,False,False
+00QP,City of Edinburgh,Scotland,City of Edinburgh,15165.3,10481.8,False,False
+00QF,Clackmannanshire,Scotland,Clackmannanshire,665.8,895.6,False,False
+00QH,Dumfries & Galloway,Scotland,Dumfries and Galloway,2028.6,2191.0,False,False
+00QJ,Dundee City,Scotland,Dundee City,2784.4,2379.1,False,False
+00QK,East Ayrshire,Scotland,East Ayrshire,1087.9,1652.6,False,False
+00QL,East Dunbartonshire,Scotland,East Dunbartonshire,1601.4,2505.5,False,False
+00QM,East Lothian,Scotland,East Lothian,1224.4,2450.1,False,False
+00QN,East Renfrewshire,Scotland,East Renfrewshire,1222.3,2287.1,False,False
+00RJ,Eilean Siar,Scotland,Na h-Eileanan Siar,340.3,348.5,False,False
+00QQ,Falkirk,Scotland,Falkirk,2220.7,2654.4,False,False
+00QR,Fife,Scotland,Fife,4728.3,6061.8,False,False
+00QS,Glasgow City,Scotland,Glasgow City,15795.5,10577.6,False,False
+00QT,Highland,Scotland,Highland,3719.5,3851.3,False,False
+00QU,Inverclyde,Scotland,Inverclyde,679.0,964.8,False,False
+00QW,Midlothian,Scotland,Midlothian,1598.7,2080.7,False,False
+00QX,Moray,Scotland,Moray,1100.9,1110.0,False,False
+00QY,North Ayrshire,Scotland,North Ayrshire,1421.9,1825.1,False,False
+00QZ,North Lanarkshire,Scotland,North Lanarkshire,4721.0,5679.7,False,False
+00RA,Orkney Islands,Scotland,Orkney Islands,400.1,418.2,False,False
+00RB,Perth & Kinross,Scotland,Perth and Kinross,2823.4,3063.4,False,False
+00RC,Renfrewshire,Scotland,Renfrewshire,2600.9,3384.4,False,False
+00QE,Scottish Borders,Scotland,Scottish Borders,1316.1,1664.6,False,False
+00RD,Shetland Islands,Scotland,Shetland Islands,459.1,485.1,False,False
+00RE,South Ayrshire,Scotland,South Ayrshire,1527.9,1753.1,False,False
+00RF,South Lanarkshire,Scotland,South Lanarkshire,3995.3,6174.9,False,False
+00RG,Stirling,Scotland,Stirling,1801.6,1953.2,False,False
+00QG,West Dunbartonshire,Scotland,West Dunbartonshire,1028.9,1371.9,False,False
+00RH,West Lothian,Scotland,West Lothian,3179.2,3508.0,False,False
+45UB,Adur,South East,Adur,637.5,927.7,False,False
+45UC,Arun,South East,Arun,1274.4,2263.9,False,False
+29UB,Ashford,South East,Ashford,1807.9,2241.1,False,False
+11UB,Aylesbury Vale,South East,Buckinghamshire,2595.6,3601.7,True,False
+24UB,Basingstoke and Deane,South East,Basingstoke and Deane,3316.1,3973.3,False,False
+00MA,Bracknell Forest,South East,Bracknell Forest,2370.9,2739.4,False,False
+00ML,Brighton and Hove,South East,Brighton and Hove,4988.9,5029.6,False,False
+29UC,Canterbury,South East,Canterbury,2055.4,2306.2,False,False
+38UB,Cherwell,South East,Cherwell,3104.4,3206.6,False,False
+45UD,Chichester,South East,Chichester,1895.5,1693.7,False,False
+11UC,Chiltern,South East,Buckinghamshire,1235.2,2110.6,True,False
+45UE,Crawley,South East,Crawley,2856.9,1970.8,False,False
+29UD,Dartford,South East,Dartford,1997.0,2500.4,False,False
+29UE,Dover,South East,Dover,1099.0,1509.9,False,False
+24UC,East Hampshire,South East,East Hampshire,1467.9,2645.0,False,False
+21UC,Eastbourne,South East,Eastbourne,1114.4,1346.4,False,False
+24UD,Eastleigh,South East,Eastleigh,2643.8,3169.5,False,False
+43UB,Elmbridge,South East,Elmbridge,3039.7,3319.1,False,False
+43UC,Epsom and Ewell,South East,Epsom and Ewell,1081.5,1844.9,False,False
+24UE,Fareham,South East,Fareham,2040.2,2217.3,False,False
+24UF,Gosport,South East,Gosport,648.6,1373.5,False,False
+29UG,Gravesham,South East,Gravesham,1160.8,1808.2,False,False
+43UD,Guildford,South East,Guildford,3676.4,3316.7,False,False
+24UG,Hart,South East,Hart,1014.2,2351.0,False,False
+21UD,Hastings,South East,Hastings,1017.1,1189.0,False,False
+24UH,Havant,South East,Havant,1123.8,1698.6,False,False
+45UF,Horsham,South East,Horsham,1985.7,2803.9,False,False
+00MW,Isle of Wight,South East,Isle of Wight,1216.8,1518.9,False,False
+21UF,Lewes,South East,Lewes,1123.9,1531.4,False,False
+29UH,Maidstone,South East,Maidstone,2516.0,3173.0,False,False
+00LC,Medway,South East,Medway,3168.4,4783.6,False,False
+45UG,Mid Sussex,South East,Mid Sussex,2020.3,3521.7,False,False
+00MG,Milton Keynes,South East,Milton Keynes,7182.3,5600.8,False,False
+43UE,Mole Valley,South East,Mole Valley,2575.4,1630.1,False,False
+24UJ,New Forest,South East,New Forest,2373.0,2792.1,False,False
+38UC,Oxford,South East,Oxford,4929.4,2787.1,False,False
+00MR,Portsmouth,South East,Portsmouth,3078.1,2738.9,False,False
+00MC,Reading,South East,Reading,4922.0,3603.6,False,False
+43UF,Reigate and Banstead,South East,Reigate and Banstead,2748.1,3273.9,False,False
+21UG,Rother,South East,Rother,721.8,1116.5,False,False
+43UG,Runnymede,South East,Runnymede,2186.5,1897.4,False,False
+24UL,Rushmoor,South East,Rushmoor,2162.4,2058.3,False,False
+29UK,Sevenoaks,South East,Sevenoaks,1399.6,2185.7,False,False
+29UL,Shepway (Folkestone),South East,Folkestone and Hythe,1195.0,1642.8,False,False
+00MD,Slough,South East,Slough,2814.6,2636.8,False,False
+11UE,South Bucks,South East,Buckinghamshire,1122.9,1235.3,True,False
+38UD,South Oxfordshire,South East,South Oxfordshire,2206.1,3673.5,False,False
+00MS,Southampton,South East,Southampton,4313.3,4106.7,False,False
+43UH,Spelthorne,South East,Spelthorne,1037.8,2032.5,False,False
+43UJ,Surrey Heath,South East,Surrey Heath,1914.9,2232.7,False,False
+29UM,Swale,South East,Swale,1661.1,2566.4,False,False
+43UK,Tandridge,South East,Tandridge,1024.4,1627.1,False,False
+24UN,Test Valley,South East,Test Valley,2131.0,2725.5,False,False
+29UN,Thanet,South East,Thanet,1384.1,1739.8,False,False
+29UP,Tonbridge and Malling,South East,Tonbridge and Malling,2123.3,2567.4,False,False
+29UQ,Tunbridge Wells,South East,Tunbridge Wells,1321.4,2352.5,False,False
+38UE,Vale of White Horse,South East,Vale of White Horse,3092.9,3541.1,False,False
+43UL,Waverley,South East,Waverley,1509.7,2996.0,False,False
+21UH,Wealden,South East,Wealden,1365.9,2636.5,False,False
+00MB,West Berkshire,South East,West Berkshire,3545.7,3268.5,False,False
+38UF,West Oxfordshire,South East,West Oxfordshire,1939.1,2341.5,False,False
+24UP,Winchester,South East,Winchester,4127.4,3078.2,False,False
+00ME,Windsor and Maidenhead,South East,Windsor and Maidenhead,2965.5,3390.1,False,False
+43UM,Woking,South East,Woking,1839.8,2009.3,False,False
+00MF,Wokingham,South East,Wokingham,3232.6,4529.0,False,False
+45UH,Worthing,South East,Worthing,1709.5,1812.1,False,False
+11UF,Wycombe,South East,Buckinghamshire,3139.4,3635.7,True,False
+00HA,Bath and North East Somerset,South West,Bath and North East Somerset,3569.6,3483.9,False,False
+00HN,Bournemouth,South West,"Bournemouth, Christchurch and Poole",2747.4,2979.4,True,False
+00HB,Bristol,South West,Bristol,12930.8,9446.1,False,False
+15UB,Caradon,South West,Cornwall,494.5,1243.6,True,False
+15UC,Carrick,South West,Cornwall,1512.7,1400.2,True,False
+23UB,Cheltenham,South West,Cheltenham,2416.4,2287.4,False,False
+19UC,Christchurch,South West,"Bournemouth, Christchurch and Poole",513.1,737.8,True,False
+23UC,Cotswold,South West,Cotswold,1259.9,1342.4,False,False
+18UB,East Devon,South West,East Devon,1408.0,1949.9,False,False
+19UD,East Dorset,South West,Dorset,987.2,1257.7,True,False
+18UC,Exeter,South West,Exeter,3004.8,2038.2,False,False
+23UD,Forest of Dean,South West,Forest of Dean,600.3,1196.4,False,False
+23UE,Gloucester,South West,Gloucester,2045.8,2055.8,False,False
+46UB,Kennet,South West,Wiltshire,850.1,1319.5,True,False
+15UD,Kerrier,South West,Cornwall,1050.5,1170.1,True,False
+40UB,Mendip,South West,Somerset,1243.7,1761.0,True,False
+18UD,Mid Devon,South West,Mid Devon,790.5,1063.3,False,False
+15UE,North Cornwall,South West,Cornwall,896.7,816.9,True,False
+18UE,North Devon,South West,North Devon,1049.6,1097.4,False,False
+19UE,North Dorset,South West,Dorset,756.3,1056.5,True,False
+00HC,North Somerset,South West,North Somerset,3007.4,4206.2,False,False
+46UC,North Wiltshire,South West,Wiltshire,2138.1,2482.8,True,False
+15UF,Penwith,South West,Cornwall,490.0,521.6,True,False
+00HG,Plymouth,South West,Plymouth,4289.2,3914.5,False,False
+00HP,Poole,South West,"Bournemouth, Christchurch and Poole",2735.1,2383.3,True,False
+19UG,Purbeck,South West,Dorset,534.9,664.2,True,False
+15UG,Restormel,South West,Cornwall,1095.6,1315.7,True,False
+46UD,Salisbury,South West,Wiltshire,1916.4,2256.2,True,False
+40UC,Sedgemoor,South West,Somerset,1098.4,1787.3,True,False
+00HD,South Gloucestershire,South West,South Gloucestershire,6621.2,5833.3,False,False
+18UG,South Hams,South West,South Hams,1018.2,1118.0,False,False
+40UD,South Somerset,South West,Somerset,2405.2,2526.8,True,False
+23UF,Stroud,South West,Stroud,1562.4,1814.5,False,False
+00HX,Swindon,South West,Swindon,4328.8,4477.8,False,False
+40UE,Taunton Deane,South West,Somerset,2313.6,1888.4,True,False
+18UH,Teignbridge,South West,Teignbridge,1289.4,1787.0,False,False
+23UG,Tewkesbury,South West,Tewkesbury,2211.2,1696.2,False,False
+00HH,Torbay,South West,Torbay,1412.5,1763.1,False,False
+18UK,Torridge,South West,Torridge,576.3,787.5,False,False
+18UL,West Devon,South West,West Devon,460.9,604.0,False,False
+19UH,West Dorset,South West,Dorset,1280.1,1261.2,True,False
+40UF,West Somerset,South West,Somerset,444.6,339.4,True,False
+46UF,West Wiltshire,South West,Wiltshire,1572.5,2279.8,True,False
+19UJ,Weymouth and Portland,South West,Dorset,593.1,790.9,True,False
+00PL,Blaenau Gwent,Wales,Blaenau Gwent,497.0,898.8,False,False
+00PB,Bridgend,Wales,Bridgend,2052.0,2355.9,False,False
+00PK,Caerphilly,Wales,Caerphilly,1416.2,2579.1,False,False
+00PT,Cardiff,Wales,Cardiff,8848.5,5936.3,False,False
+00NU,Carmarthenshire,Wales,Carmarthenshire,2152.7,2682.4,False,False
+00NQ,Ceredigion,Wales,Ceredigion,921.6,965.3,False,False
+00NE,Conwy,Wales,Conwy,1271.5,1797.3,False,False
+00NG,Denbighshire,Wales,Denbighshire,1520.6,1349.2,False,False
+00NJ,Flintshire,Wales,Flintshire,2158.1,2443.2,False,False
+00NC,Gwynedd,Wales,Gwynedd,1650.5,1557.1,False,False
+00NA,Isle of Anglesey,Wales,Isle of Anglesey,730.4,960.3,False,False
+00PH,Merthyr Tydfil,Wales,Merthyr Tydfil,751.8,1042.0,False,False
+00PP,Monmouthshire,Wales,Monmouthshire,1260.7,1829.5,False,False
+00NZ,Neath Port Talbot,Wales,Neath Port Talbot,1529.1,2008.7,False,False
+00PR,Newport,Wales,Newport,3101.7,2460.6,False,False
+00NS,Pembrokeshire,Wales,Pembrokeshire,1358.7,1579.8,False,False
+00NN,Powys,Wales,Powys,997.3,1444.2,False,False
+00PF,Rhondda Cynon Taf,Wales,Rhondda Cynon Taf,2587.9,3372.8,False,False
+00NX,Swansea,Wales,Swansea,4098.2,3882.2,False,False
+00PD,The Vale of Glamorgan,Wales,Vale of Glamorgan,1294.3,2178.2,False,False
+00PM,Torfaen,Wales,Torfaen,1408.2,1639.4,False,False
+00NL,Wrexham,Wales,Wrexham,2182.5,1934.4,False,False
+00CN,Birmingham,West Midlands,Birmingham,16651.7,12626.9,False,False
+39UB,Bridgnorth,West Midlands,Shropshire,295.8,747.7,True,False
+47UB,Bromsgrove,West Midlands,Bromsgrove,1004.2,2029.1,False,False
+41UB,Cannock Chase,West Midlands,Cannock Chase,1428.3,1449.5,False,False
+00CQ,Coventry,West Midlands,Coventry,5873.7,4987.4,False,False
+00CR,Dudley,West Midlands,Dudley,3609.9,4648.6,False,False
+41UC,East Staffordshire,West Midlands,East Staffordshire,2144.7,1769.6,False,False
+00GA,Herefordshire,West Midlands,Herefordshire,2395.8,2764.3,False,False
+41UD,Lichfield,West Midlands,Lichfield,1694.9,1817.9,False,False
+47UC,Malvern Hills,West Midlands,Malvern Hills,773.3,1063.6,False,False
+41UE,Newcastle-under-Lyme,West Midlands,Newcastle-under-Lyme,1367.0,1993.6,False,False
+39UC,North Shropshire,West Midlands,Shropshire,714.1,1023.6,True,False
+44UB,North Warwickshire,West Midlands,North Warwickshire,1827.9,1099.0,False,False
+44UC,Nuneaton and Bedworth,West Midlands,Nuneaton and Bedworth,1454.5,2291.0,False,False
+39UD,Oswestry,West Midlands,Shropshire,338.2,479.3,True,False
+47UD,Redditch,West Midlands,Redditch,1296.8,1280.4,False,False
+44UD,Rugby,West Midlands,Rugby,1973.9,2110.7,False,False
+00CS,Sandwell,West Midlands,Sandwell,3977.0,3743.1,False,False
+39UE,Shrewsbury and Atcham,West Midlands,Shropshire,1871.8,1566.9,True,False
+00CT,Solihull,West Midlands,Solihull,4998.0,3965.6,False,False
+39UF,South Shropshire,West Midlands,Shropshire,415.1,600.7,True,False
+41UF,South Staffordshire,West Midlands,South Staffordshire,1221.4,1813.0,False,False
+41UG,Stafford,West Midlands,Stafford,2060.8,2309.8,False,False
+41UH,Staffordshire Moorlands,West Midlands,Staffordshire Moorlands,699.5,1635.7,False,False
+00GL,Stoke-on-Trent,West Midlands,Stoke-on-Trent,4155.3,3405.2,False,False
+44UE,Stratford-on-Avon,West Midlands,Stratford-on-Avon,3760.9,2733.3,False,False
+41UK,Tamworth,West Midlands,Tamworth,744.3,1299.3,False,False
+00GF,Telford and Wrekin,West Midlands,Telford and Wrekin,2915.1,2855.2,False,False
+00CU,Walsall,West Midlands,Walsall,3183.2,3489.8,False,False
+44UF,Warwick,West Midlands,Warwick,3283.7,3451.1,False,False
+00CW,Wolverhampton,West Midlands,Wolverhampton,3295.0,3506.4,False,False
+47UE,Worcester,West Midlands,Worcester,2099.8,2219.1,False,False
+47UF,Wychavon,West Midlands,Wychavon,2222.6,2241.6,False,False
+47UG,Wyre Forest,West Midlands,Wyre Forest,829.6,1446.9,False,False
+00CC,Barnsley,Yorkshire and The Humber,Barnsley,2877.5,3706.6,False,False
+00CX,Bradford,Yorkshire and The Humber,Bradford,5762.8,6456.1,False,False
+00CY,Calderdale,Yorkshire and The Humber,Calderdale,2240.3,3049.7,False,False
+36UB,Craven,Yorkshire and The Humber,North Yorkshire,778.3,914.7,True,False
+00CE,Doncaster,Yorkshire and The Humber,Doncaster,3504.5,3825.9,False,False
+00FB,East Riding of Yorkshire,Yorkshire and The Humber,East Riding of Yorkshire,4122.9,5569.6,False,False
+36UC,Hambleton,Yorkshire and The Humber,North Yorkshire,1097.0,1416.4,True,False
+36UD,Harrogate,Yorkshire and The Humber,North Yorkshire,2433.9,2588.6,True,False
+00FA,Kingston upon Hull,Yorkshire and The Humber,Kingston upon Hull,4042.6,3459.5,False,False
+00CZ,Kirklees,Yorkshire and The Humber,Kirklees,5384.8,6733.4,False,False
+00DA,Leeds,Yorkshire and The Humber,Leeds,17514.3,13254.0,False,False
+00FC,North East Lincolnshire,Yorkshire and The Humber,North East Lincolnshire,1743.2,2056.4,False,False
+00FD,North Lincolnshire,Yorkshire and The Humber,North Lincolnshire,2412.2,2575.5,False,False
+36UE,Richmondshire,Yorkshire and The Humber,North Yorkshire,379.2,628.5,True,False
+00CF,Rotherham,Yorkshire and The Humber,Rotherham,2875.9,3627.6,False,False
+36UF,Ryedale,Yorkshire and The Humber,North Yorkshire,673.8,596.9,True,False
+36UG,Scarborough,Yorkshire and The Humber,North Yorkshire,1253.9,1479.0,True,False
+36UH,Selby,Yorkshire and The Humber,North Yorkshire,1102.1,1705.4,True,False
+00CG,Sheffield,Yorkshire and The Humber,Sheffield,9531.4,9057.1,False,False
+00DB,Wakefield,Yorkshire and The Humber,Wakefield,5366.9,5336.3,False,False
+00FF,York,Yorkshire and The Humber,York,3681.7,3328.1,False,False
+15UH,Isles of Scilly,,,,,False,False
