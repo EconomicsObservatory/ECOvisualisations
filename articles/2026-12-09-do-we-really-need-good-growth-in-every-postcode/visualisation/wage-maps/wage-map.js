@@ -12,6 +12,7 @@
  *                            auto follows the page: dark when the background behind the
  *                            chart is dark, and it updates if the page theme changes
  *                   ramp   = heat (default) | blue
+ *                   frame  = card (default) | none     (none: no card background, border or corners)
  *
  * Rendering is plain canvas 2D: an oblique orthographic view of the projected map,
  * each area extruded by its wage bill. Walls that face the viewer are drawn with
@@ -63,7 +64,10 @@
     SW: 'South West', WA: 'Wales', SC: 'Scotland',
   };
   const VIEWS = {
-    gb: { kicker: 'Great Britain', inName: 'Great Britain', codes: null, n: 10, aspect: 1.02, mAspect: 1.32, yaw: -6 },
+    // side: on wide screens, text sits alongside the map rather than above and below it.
+    // drop: areas not drawn (still counted in the totals). Shetland would add ~15% to the height.
+    gb: { kicker: 'Great Britain', inName: 'Great Britain', codes: null, n: 10, aspect: 1.02, mAspect: 0.98, yaw: -6,
+      side: true, sideAspect: 0.76, drop: ['00RD'] },
     gse: { kicker: 'Greater South East', inName: 'the Greater South East', codes: ['LN', 'SE', 'EE'], n: 8, aspect: 0.74, mAspect: 0.98, yaw: -8 },
     north: { kicker: 'North of England', inName: 'the North of England', codes: ['NE', 'NW', 'YH'], n: 8, aspect: 0.86, mAspect: 0.98, yaw: -8 },
     midlands: { kicker: 'Midlands', inName: 'the Midlands', codes: ['EM', 'WM'], n: 8, aspect: 0.7, mAspect: 0.95, yaw: -8 },
@@ -160,6 +164,28 @@
 .wm3d .wm-legend line{stroke:var(--ink3)}
 .wm3d .wm-notes{font-size:11.5px;color:var(--ink3);margin:8px 2px 0;line-height:1.45}
 .wm3d .wm-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wm3d.wm-side .wm-head{position:absolute;z-index:3;left:0;top:0;width:var(--side-w);flex-direction:column;
+ align-items:flex-start;flex-wrap:nowrap;gap:12px;padding:18px 0 0 18px;pointer-events:none}
+.wm3d.wm-side .wm-title{font-size:17.5px}
+.wm3d.wm-side .wm-sub{font-size:12.5px}
+.wm3d.wm-side .wm-seg{pointer-events:auto;flex-direction:column;align-items:stretch;border-radius:12px}
+.wm3d.wm-side .wm-seg button{padding:6px 12px;font-size:12.5px;border-radius:9px}
+.wm3d.wm-side .wm-foot{position:static;padding:0}
+.wm3d.wm-side .wm-kpi{position:absolute;z-index:3;left:18px;bottom:16px;width:calc(var(--side-w) - 24px);
+ flex-direction:column;align-items:flex-start;gap:6px;pointer-events:none}
+.wm3d.wm-side .wm-kpi .n{font-size:32px}
+.wm3d.wm-side .wm-kpi .t{font-size:12.5px}
+.wm3d.wm-side .wm-legend{position:absolute;z-index:3;right:16px;top:16px;width:190px;min-width:0;flex:none;pointer-events:none}
+.wm3d.wm-side .wm-hint{left:auto;right:14px}
+/* data-frame="none": no card, the map sits straight on the page like ECO's other charts */
+.wm3d[data-frame="none"] .wm-card{background:none;border:0;border-radius:0;overflow:visible}
+.wm3d[data-frame="none"] .wm-head{padding-left:0;padding-right:0}
+.wm3d[data-frame="none"] .wm-foot{padding-left:0;padding-right:0}
+.wm3d[data-frame="none"].wm-side .wm-head{padding-left:0}
+.wm3d[data-frame="none"].wm-side .wm-kpi{left:0}
+.wm3d[data-frame="none"].wm-side .wm-legend{right:0}
+.wm3d[data-frame="none"] .wm-hint{left:0}
+.wm3d[data-frame="none"].wm-side .wm-hint{left:auto;right:0}
 @media (max-width:560px){
  .wm3d .wm-head{padding:13px 13px 0}
  .wm3d .wm-title{font-size:18px}
@@ -343,6 +369,7 @@
     st.kpiN = el('span', 'n', kpi);
     st.kpiT = el('span', 't', kpi);
     const leg = el('div', 'wm-legend', foot);
+    st.legEl = leg;
     st.legT = el('div', 'lt', leg);
     st.legSvg = d3.select(leg).append('svg');
     st.sr = el('div', 'wm-sr', card);
@@ -355,9 +382,12 @@
     st.F = st.data.feats.map((f) => Object.create(f));
     const feats = st.F;
     const codes = st.view.codes;
-    st.items = feats.filter((f) => !codes || codes.includes(f.region)).map((f) => f.i);
+    const drop = new Set(st.view.drop || []);
+    const region = feats.filter((f) => !codes || codes.includes(f.region));
+    st.items = region.filter((f) => !drop.has(f.id)).map((f) => f.i);
     const inView = new Set(st.items);
-    st.context = feats.filter((f) => !inView.has(f.i)).map((f) => f.i);
+    const inRegion = new Set(region.map((f) => f.i));
+    st.context = feats.filter((f) => !inRegion.has(f.i)).map((f) => f.i);
     st.pairs = st.data.pairs.filter((p) => inView.has(p.a) && inView.has(p.b));
 
     // Value accessors for the chosen metric.
@@ -380,7 +410,7 @@
     st.outline = projectGeo(topojson.merge(st.data.topo, geoms), st.data.proj);
 
     // Labelled areas: the biggest workplace wage bills in the view.
-    const ranked = st.items.map((i) => feats[i]).filter((f) => f.w != null).sort((a, b) => b.w - a.w);
+    const ranked = region.filter((f) => f.w != null).sort((a, b) => b.w - a.w); // dropped areas still count
     st.top = ranked.slice(0, st.view.n);
     const sum = (arr, k) => arr.reduce((t, f) => t + f[k], 0);
     st.tot = { w: sum(ranked, 'w'), s: sum(ranked, 's') };
@@ -419,9 +449,14 @@
   function resize(st) {
     const W = st.root.clientWidth || 700;
     const narrow = W < 560;
-    const aspect = narrow ? st.view.mAspect : st.view.aspect;
-    const H = Math.round(clamp(W * aspect, 360, 820));
-    st.W = W; st.H = H; st.narrow = narrow;
+    const side = !!st.view.side && W >= 640;
+    const aspect = side ? st.view.sideAspect : narrow ? st.view.mAspect : st.view.aspect;
+    const H = Math.round(clamp(W * aspect, side ? 460 : 360, side ? 640 : 820));
+    st.W = W; st.H = H; st.narrow = narrow; st.side = side;
+    st.sideW = Math.round(clamp(W * 0.3, 220, 270));
+    st.root.classList.toggle('wm-side', side);
+    st.root.style.setProperty('--side-w', st.sideW + 'px');
+    st.legendBottom = side ? st.legEl.offsetTop + st.legEl.offsetHeight : 0;
     st.dpr = Math.min(window.devicePixelRatio || 1, 2);
     st.stage.style.height = H + 'px';
     st.canvas.width = Math.round(W * st.dpr);
@@ -476,8 +511,10 @@
   function fit(st, cy, sy, sp) {
     const feats = st.F;
     const lw = st.top ? Math.max(...st.top.slice(0, 6).map((f) => f._lw)) : 80;
-    const gL = st.narrow ? 6 : Math.min(150, st.W * 0.19);
-    const gR = st.narrow ? clamp(lw + 24, 70, st.W * 0.34) : gL;
+    const lwAll = st.top ? Math.max(...st.top.map((f) => f._lw)) : 80;
+    let gL = Math.min(150, st.W * 0.19), gR = gL;
+    if (st.side) { gL = st.sideW + 8; gR = clamp(lwAll + 34, 110, st.W * 0.26); } // text left, labels right
+    else if (st.narrow) { gL = 6; gR = clamp(lw + 24, 70, st.W * 0.34); }
     const padT = 14, padB = 12;
     let xmin = Infinity, xmax = -Infinity, ymin = Infinity, ymax = -Infinity;
     st.items.forEach((i) => {
@@ -663,6 +700,8 @@
     if (!st.top) return;
     const { W, H } = st;
     const n = st.narrow ? Math.min(5, st.top.length) : st.top.length;
+    const oneCol = st.narrow || st.side;
+    const yTop = st.side ? st.legendBottom + 14 : 22;
     const gap = st.narrow ? 26 : 31;
     let mx0 = Infinity, mx1 = -Infinity;
     st.items.forEach((i) => { const b = st.F[i].bb; mx0 = Math.min(mx0, b[0]); mx1 = Math.max(mx1, b[2]); });
@@ -673,15 +712,15 @@
       const hmax = Math.max(hpx(st, st.val(f, 0)), hpx(st, st.val(f, 1)));
       f._ay = f.sy - hmax;
       f._ty = f._ay;
-      (!st.narrow && f.sx < (mx0 + mx1) / 2 ? left : right).push(f);
+      (!oneCol && f.sx < (mx0 + mx1) / 2 ? left : right).push(f);
     });
     const place = (arr) => { // stack in a column: push down, pull back up from the bottom
       arr.sort((a, b) => a._ty - b._ty);
-      arr.forEach((f, j) => { f._ly = Math.max(f._ty, j ? arr[j - 1]._ly + gap : 22); });
+      arr.forEach((f, j) => { f._ly = Math.max(f._ty, j ? arr[j - 1]._ly + gap : yTop); });
       for (let j = arr.length - 1; j >= 0; j--) {
         arr[j]._ly = Math.min(arr[j]._ly, j < arr.length - 1 ? arr[j + 1]._ly - gap : H - 28);
       }
-      arr.forEach((f, j) => { f._ly = Math.max(f._ly, j ? arr[j - 1]._ly + gap : 22); });
+      arr.forEach((f, j) => { f._ly = Math.max(f._ly, j ? arr[j - 1]._ly + gap : yTop); });
       // Swap neighbouring labels whose leader lines would cross.
       const slots = arr.map((f) => f._ly);
       const X = arr === left ? Lx0 : Rx0;
@@ -697,7 +736,7 @@
     };
     const lw = Math.max(40, ...left.map((f) => f._lw)), rw = Math.max(40, ...right.map((f) => f._lw));
     const Lx0 = clamp(mx0 - 16, lw + 12, W / 2 - 30);
-    const Rx0 = st.narrow ? W - rw - 10 : clamp(mx1 + 16, W / 2 + 30, W - rw - 12);
+    const Rx0 = st.narrow ? W - rw - 10 : clamp(mx1 + 16, W / 2 + (st.side ? 0 : 30), W - rw - 12);
     place(left); place(right);
     left.forEach((f) => { f._side = -1; f._lx = Lx0; });
     right.forEach((f) => { f._side = 1; f._lx = Rx0; });
